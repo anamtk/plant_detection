@@ -31,21 +31,28 @@ model{
   }
   for(s in 1:Ntaxa){
     for(d in 1:2){
-      for(l in 1:Nlife){
+      for(f in 1:Nlife){
       # Probability of reported presence given true presence = 1 - pr.abs.error
-      p.repeat[s,d,l] = 1 - pr.abs.err[s,d,l]
+      p.repeat[s,d,f] = 1 - pr.abs.err[s,d,f]
       
       # On logit scale, species x duration x lifeform 
       # prob abs error is expressed as baseline
       # logit-scale species-level abs error modified by a duration x lifeform effect
       # delta:
-      logit(pr.abs.err[s,d,l]) = (logit.pr.abs.error[s] + delta[d,l])
-      #logit(pr.abs.err[s,d,l]) = (logit.pr.abs.error[s] + delta[d,l])*keep[s,d,l]
+      logit(pr.abs.err[s,d,f]) = (logit.pr.abs.error[s] + delta[d,f])
+      #logit(pr.abs.err[s,d,f]) = (logit.pr.abs.error[s] + delta[d,f])*keep[s,d,f]
+        ## KO: If want to use the "keep" option so you can track pr abs errors for observed combos, 
+        ## could track pr.abs.track:
+        pr.abs.track[g,d,f] = pr.abs.err[g,d,f]*keep[g,d,f]
     }
     }
   }
   
   for(s in 1:Ntaxa){ #for all taxa, including spp
+    ## KO: I think this loop should only loop through species (e.g., 1:Nspp), where
+    ## 1:Nspp are all unique species, and (Npp+1):Ntaxa are all the "spp" taxa. 
+    ## E.g., something seems off here because logit.pr.abs.error[s] is used directly 
+    ## above (line 42).
     logit.pr.abs.error[s] ~ dnorm(logit.pr.abs.err.genus[genID[s]], tau.genus)
     pr.abs.error.species[s] = ilogit(logit.pr.abs.error[s])
   }
@@ -53,6 +60,12 @@ model{
   #make sure this is right - this way I won't have to order species in order of whether they have
   #a species ID or not this way
   for(s in 1:Ntaxa){ #set pr.abs.error to be for the genus level if just spp.
+    ## KO: Just want to make I understand what's going on here. If to_species = 1, then 
+    ## this means that taxa s is at the species level, otherwise, was reported at 
+    ## genus level (spp.), right? See my note above (around line 53); I think we
+    ## need to use this kind of ifelse code to define logit.pr.abs.error, as it's this
+    ## term that is being directly used in the logistic model on line 42. And,
+    ## pr.abs.error.genus is never defined, so confused as to why this model works.
     pr.abs.error[s] <- ifelse(to_species[s] == 1, 
                               pr.abs.error.species[s], 
                               pr.abs.error.genus[genID[s]])
