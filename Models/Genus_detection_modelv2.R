@@ -32,16 +32,19 @@ model{
   }
   for(g in 1:Ngen){
     for(d in 1:2){ 
-      for(l in 1:Nlife){ 
+      for(f in 1:Nlife){ 
       # Probability of reported presence given true presence = 1 - pr.abs.error
-      p.repeat[g,d,l] = 1 - pr.abs.err[g,d,l]
+      p.repeat[g,d,f] = 1 - pr.abs.err[g,d,f]
       
       # On logit scale, genus x duration x lifeform prob abs error is expressed as baseline
       # logit-scale genus-level abs error (reference = short duration), modified 
       # by an effect (delta) for duration and lifeform:
-      logit(pr.abs.err[g,d,l]) = logit(pr.abs.error[g]) + delta[d,l]
+      logit(pr.abs.err[g,d,f]) = logit(pr.abs.error[g]) + delta[d,f]
       #add new data that is 1-0 that is keep indicator (if that genus x duration x lifeform occurs)
-      #logit(pr.abs.err[g,d,l]) = (logit(pr.abs.error[g]) + delta[d,l])*keep[g,d,l]
+      #logit(pr.abs.err[g,d,f]) = (logit(pr.abs.error[g]) + delta[d,l])*keep[g,d,f]
+        ## KO: If want to use the "keep" option so you can track pr abs errors for observed combos, 
+        ## could track pr.abs.track:
+        pr.abs.track[g,d,f] = pr.abs.err[g,d,f]
     }
     }
     # Prior for genus-level prob of false absence
@@ -49,35 +52,28 @@ model{
   }
   
   #DERIVED QUANTITIES
-  #average overall detection error rate
+  #overall detection error rate, expected value across all genera for reference duration x lifeform
   E.p <- a.p/(a.p+b.p)
   
   #Group-level detection errors
   for(d in 1:2){
-    for(l in 1:Nlife){
-      logit(E.p.all[d,l]) <- logit(E.p) + delta[d,l]
+    for(f in 1:Nlife){
+      logit(E.p.all[d,f]) <- logit(E.p) + delta[d,f]
     }
   }
   
   #PRIORS
-  #Priors for genus-level beta parameters
+  #Priors for root nodes describing distribution of genus-level probabilities
   a.p ~ dunif(0, 100)
   b.p ~ dunif(0, 100)
  
-  #baseline level:
+  #reference duration x lifeform level:
   delta[1,1] <- 0
   
-  for(d in 1:1){
-    for(l in 2:Nlife){
-      delta[d,l] ~ dnorm(0, 0.001)
+    for(f in 2:Nlife){
+      delta[1,f] ~ dnorm(0, 0.001)
     }
-  }
-
-  #priors for delta effect for duration x lifeform
-  for(d in 2:2){
-    for(l in 1:Nlife){
-      delta[d,l] ~ dnorm(0, 0.001)
+    for(f in 1:Nlife){
+      delta[2,f] ~ dnorm(0, 0.001)
     }
-  }
-  
 }
