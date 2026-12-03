@@ -1,0 +1,484 @@
+Id,Code,SpeciesName,GenusName,ScientificName,Family,CommonName,GrowthFormFk,GrowthForm,NativeStatusFk,NativeStatus,NumberofFoliarObservations
+1,ABRELL,elliptica,Abronia,Abronia elliptica,Nyctaginaceae,fragrant white sand verbena,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,32
+2,ACAGRE,greggii,Acacia,Acacia greggii,Fabaceae,catclaw acacia,Tree,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1438
+6,ACENEG,negundo,Acer,Acer negundo,Aceraceae,boxelder,Tree,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+7,ACHHYM,hymenoides,Achnatherum,Achnatherum hymenoides,Poaceae,Indian ricegrass,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,309
+10,ACHSPE,speciosum,Achnatherum,Achnatherum speciosum,Poaceae,desert needlegrass,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,231
+13,ACOWRI,wrightii,Acourtia,Acourtia wrightii,Asteraceae,brownfoot,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,8
+15,ACRREP,repens,Acroptilon,Acroptilon repens,Asteraceae,hardheads ,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,7
+16,ADEPOR,porophylloides,Adenophyllum,Adenophyllum porophylloides,Asteraceae,San Filipe dogweed,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,18
+17,AGAUTA,utahensis,Agave,Agave utahensis,Asparagaceae,Utah agave,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,38
+20,AGAVE,spp.,Agave,Agave spp.,Asparagaceae,,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+21,AGREXA,exarata,Agrostis,Agrostis exarata,Poaceae,spike bentgrass,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,27
+22,AGRGIG,gigantea,Agrostis,Agrostis gigantea,Poaceae,redtop,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,298
+25,AGROS2,spp.,Agrostis,Agrostis spp.,Poaceae,,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Not Applicable,VegetationSurvey.Data.SpeciesNativeStatus,82
+26,AGRSTO,stolonifera,Agrostis,Agrostis stolonifera,Poaceae,creeping bentgrass,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,1015
+30,ALHMAU,maurorum,Alhagi,Alhagi maurorum,Fabaceae,camelthorn,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,3089
+33,ALLINC,incarnata,Allionia,Allionia incarnata,Nyctaginaceae,trailing windmills,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,53
+34,ALOWRI,wrightii,Aloysia,Aloysia wrightii,Verbanaceae,Wright's beebrush,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,30
+36,AMAALB,albus,Amaranthus,Amaranthus albus,Amaranthaceae,prostrate pigweed,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,18
+37,AMARA,spp.,Amaranthus,Amaranthus spp.,Amaranthaceae,,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Not Applicable,VegetationSurvey.Data.SpeciesNativeStatus,6
+38,AMBACA,acanthicarpa,Ambrosia,Ambrosia acanthicarpa,Asteraceae,flatspine bur ragweed,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,52
+41,AMBRO,spp.,Ambrosia,Ambrosia spp.,,,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,9
+42,AMBTOM,tomentosa,Ambrosia,Ambrosia tomentosa,Asteraceae,skeletonleaf bur ragweed,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,6
+43,AMSTOM,tomentosa,Amsonia,Amsonia tomentosa,Apocynaceae,wooly bluestar,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,4
+44,ANDGER,gerardii,Andropogon,Andropogon gerardii,Poaceae,big bluestem,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,10
+45,ANDGLO,glomeratus,Andropogon,Andropogon glomeratus,Poaceae,bushy bluestem,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,381
+47,APOCAN,cannabinum,Apocynum,Apocynum cannabinum,Apocynaceae,Indianhemp,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,512
+50,AQUATIC,,Aquatic Plant,Aquatic Plant ,,,Not Applicable,VegetationSurvey.Data.SpeciesGrowthForm,Not Applicable,VegetationSurvey.Data.SpeciesNativeStatus,1
+51,ARABI2,spp.,Arabis,Arabis spp.,Brassicaceae,,Not Applicable,VegetationSurvey.Data.SpeciesGrowthForm,Not Applicable,VegetationSurvey.Data.SpeciesNativeStatus,2
+52,ARGNEO,neomexicana,Argythamnia,Argythamnia neomexicana,Euphorbiaceae,New Mexico silverbush,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,25
+53,ARIADS,adscensionis,Aristida,Aristida adscensionis,Poaceae,six weeks threeawn,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,13
+54,ARIARI,arizonica,Aristida,Aristida arizonica,Poaceae,Arizona threeawn,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,829
+57,ARIPUR,purpurea,Aristida,Aristida purpurea,Poaceae,purple threeawn,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,2068
+60,ARIST,spp.,Aristida,Aristida spp.,Poaceae,,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,141
+62,ARITER,ternipes,Aristida,Aristida ternipes,Poaceae,spidergrass,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,54
+63,ARTDRA,dracunculus,Artemisia,Artemisia dracunculus,Asteraceae,tarragon,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,34
+65,ARTFRI,frigida,Artemisia,Artemisia frigida,Asteraceae,prairie sagewort,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,3
+67,ARTLUD,ludoviciana,Artemisia,Artemisia ludoviciana,Asteraceae,white sagebrush,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,2158
+71,ARTTRI,tridentata,Artemisia,Artemisia tridentata,Asteraceae,big sagebrush,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,5
+72,ASTCOC,cochisensis,Astrolepsis,Astrolepsis cochisensis,Pteridaceae,Cochise scaly cloakfern,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,2
+74,ASTER,spp,Aster,Aster spp,Asteraceae,,Not Applicable,VegetationSurvey.Data.SpeciesGrowthForm,Not Applicable,VegetationSurvey.Data.SpeciesNativeStatus,9
+75,ASTRA,spp,Astragalus,Astragalus spp,Fabaceae,,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,20
+77,ATRCAN,canescens,Atriplex,Atriplex canescens,Chenopodiaceae,fourwing saltbush,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,92
+80,ATRGAR,garrettii,Atriplex,Atriplex garrettii,Chenopodiaceae,Garrett's saltbush,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,3
+81,ATRIP,spp.,Atriplex,Atriplex spp.,Chenopodiaceae,,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,4
+82,BACBRA,brachyphylla,Baccharis,Baccharis brachyphylla,Asteraceae,shortleaf baccharis,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,32
+84,BACCH,spp.,Baccharis,Baccharis spp.,Asteraceae,,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,14
+86,BACEMO,emoryi,Baccharis,Baccharis emoryi,Asteraceae,Emory's baccharis,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,9746
+92,BACSAL,salicifolia,Baccharis,Baccharis salicifolia,Asteraceae,mule-fat,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,2246
+96,BACSAR,sarothroides,Baccharis,Baccharis sarothroides,Asteraceae,desertbroom,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,2882
+100,BACSER,sergiloides,Baccharis,Baccharis sergiloides,Asteraceae,desert baccharis,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,449
+104,BEBJUN,juncea,Bebbia,Bebbia juncea,Asteraceae,sweetbush,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,657
+108,BERINC,incana,Bernardia,Bernardia incana,Euphorbiaceae,hoary myrtlecroton,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,6
+115,BOECOU,coulteri,Boerhavia,Boerhavia coulteri,Nyctaginaceae,Coulter's spiderling,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,3
+116,BOERH2,spp.,Boerhavia,Boerhavia spp.,Nyctaginaceae,,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,30
+117,BOEINT,intermedia,Boerhavia,Boerhavia intermedia,Nyctaginaceae,fivewing spiderling,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,10
+118,BOEPER,perennans,Boechera,Boechera perennans,Brassicaceae,,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,29
+120,BOESPI,spicata,Boerhavia,Boerhavia spicata,Nyctaginaceae,creeping spiderling,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,14
+121,BOETOR,torreyana,Boerhavia,Boerhavia torreyana,Nyctaginaceae,creeping spiderling,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,8
+122,BOEWRI,wrightii,Boerhavia,Boerhavia wrightii,Nyctaginaceae,largebract spiderling,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,35
+123,BORAG,,Boraginaceae,Boraginaceae ,Boraginaceae,,Not Applicable,VegetationSurvey.Data.SpeciesGrowthForm,Not Applicable,VegetationSurvey.Data.SpeciesNativeStatus,3
+124,BOTBAR,barbinodis,Bothriochloa,Bothriochloa barbinodis,Poaceae,cane bluestem,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1349
+127,BOTLAG,laguroides,Bothriochloa,Bothriochloa laguroides,Poaceae,silver beardgrass,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,713
+134,BOUARI,aristidoides,Bouteloua,Bouteloua aristidoides,Poaceae,needle grama,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,132
+135,BOUBAR,barbata,Bouteloua,Bouteloua barbata,Poaceae,sixweeks grama,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,434
+138,BOUCUR,curtipendula,Bouteloua,Bouteloua curtipendula,Poaceae,sideoats grama,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,49
+140,BRASS,unknown,Brassicaceae,Brassicaceae unknown,Brassicaceae,,Not Applicable,VegetationSurvey.Data.SpeciesGrowthForm,Not Applicable,VegetationSurvey.Data.SpeciesNativeStatus,42
+141,BRASS2,sp.,Brassica,Brassica sp.,Brassicaceae,,Not Applicable,VegetationSurvey.Data.SpeciesGrowthForm,Not Applicable,VegetationSurvey.Data.SpeciesNativeStatus,6
+142,BRIATR,atractyloides,Brickellia,Brickellia atractyloides,Asteraceae,spearleaf brickellbush,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,14
+144,BRICAL,californica,Brickellia,Brickellia californica,Asteraceae,California brickellbush,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,15
+145,BRICK,spp.,Brickellia,Brickellia spp.,,,Not Applicable,VegetationSurvey.Data.SpeciesGrowthForm,Not Applicable,VegetationSurvey.Data.SpeciesNativeStatus,3
+147,BRICOU,coulteri,Brickellia,Brickellia coulteri,Asteraceae,Coulter's brickellbush,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,22
+149,BRILON,longifolia,Brickellia,Brickellia longifolia,Asteraceae,longleaf brickellbush,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1939
+153,BRIMIC,microphylla,Brickellia,Brickellia microphylla,Asteraceae,littleleaf brickellbush,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+155,BROCAT,catharticus,Bromus,Bromus catharticus,Poaceae,rescuegrass,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,120
+158,BRODIA,diandrus,Bromus,Bromus diandrus,Poaceae,ripgut brome,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,4140
+161,BROJAP,japonicus,Bromus,Bromus japonicus,Poaceae,field brome,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,6
+162,BROMU,spp,Bromus,Bromus spp,Poaceae,,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Not Applicable,VegetationSurvey.Data.SpeciesNativeStatus,732
+164,BRORUB,rubens,Bromus,Bromus rubens,Poaceae,red brome,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,5999
+167,BROTEC,tectorum,Bromus,Bromus tectorum,Poaceae,cheatgrass,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,188
+169,BSC,,, ,,,Not Applicable,VegetationSurvey.Data.SpeciesGrowthForm,Not Applicable,VegetationSurvey.Data.SpeciesNativeStatus,5
+170,CALLON,longipes,Calystegia,Calystegia longipes,Convolvulaceae,Paiute false bindweed,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+171,CAMWAL,walkeri,Camissonia,Camissonia walkeri,Onagraceae,Walker's suncup,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,6
+172,CAREMO,emoryi,Carex,Carex emoryi,Cyperaceae,Emory's sedge,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,961
+176,CAREX,spp.,Carex,Carex spp.,Cyperaceae,,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,99
+178,CASLIN,linariifolia,Castilleja,Castilleja linariifolia,Scrophulariaceae,Wyoming Indian paintbrush,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+180,CELRET,reticulata,Celtis,Celtis reticulata,Ulmaceae,netleaf hackberry,Tree,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,102
+185,CHAARI,arizonica,Chamaesyce,Chamaesyce arizonica,Euphorbiaceae,Arizona sandmat,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,46
+186,CHAGLY,glyptosperma,Chamaesyce,Chamaesyce glyptosperma,Euphorbiaceae,ribseed sandmat,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,30
+188,CHAMA15,spp.,Chamaesyce,Chamaesyce spp.,Euphorbiaceae,,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,61
+190,CHAMIC,micromera,Chamaesyce,Chamaesyce micromera,Euphorbiaceae,Sonoran sandmat,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,59
+191,CHENO,spp.,Chenopodium,Chenopodium spp.,,,Not Applicable,VegetationSurvey.Data.SpeciesGrowthForm,Not Applicable,VegetationSurvey.Data.SpeciesNativeStatus,2
+192,CHEPAR,parryi,Cheilanthes,Cheilanthes parryi,Pteridaceae,Parry's lipfern,Fern,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,30
+193,CHLSPI,spinosa,Chloracantha,Chloracantha spinosa,Asteraceae,spiny chloracantha,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,2120
+197,CHRLIN,linifolius,Chrysothamnus,Chrysothamnus linifolius,Asteraceae,spearleaf rabbitbrush ,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,20
+200,CIRSI,spp,Cirsium,Cirsium spp,Asteraceae,,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Not Applicable,VegetationSurvey.Data.SpeciesNativeStatus,2
+201,CLACAL,californicum,Cladium,Cladium californicum,Cyperaceae,California sawgrass,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,3
+203,CONCAN,canadensis,Conyza,Conyza canadensis,Asteraceae,Canadian horseweed,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,673
+206,CONVO,spp.,Convolvulus,Convolvulus spp.,Convolvulaceae,,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Not Applicable,VegetationSurvey.Data.SpeciesNativeStatus,5
+207,CORAME,americanum,Corispermum,Corispermum americanum,Amaranthaceae,American bugseed,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,28
+209,CRYPT,spp,Cryptantha,Cryptantha spp,Boraginaceae,,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,44
+211,CRYRAC,racemosa,Cryptantha,Cryptantha racemosa,Boraginaceae,bushy cryptantha,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,21
+213,CUCFOE,foetidissima,Cucurbita,Cucurbita foetidissima,Curcurbitaceae,Missouria gourd,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+214,CYLACA,acanthocarpa,Cylindropuntia,Cylindropuntia acanthocarpa,Cactaceae,buck-horn cholla,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,5
+215,CYLWHI,whipplei,Cylindropuntia,Cylindropuntia whipplei,Cactaceae,Whipple cholla,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,2
+216,CYNDAC,dactylon,Cynodon,Cynodon dactylon,Poaceae,Bermudagrass,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,7471
+217,CYNDAC/DISSPI,Distichlis spicata,Cynodon dactylon,Cynodon dactylon Distichlis spicata,,,Not Applicable,VegetationSurvey.Data.SpeciesGrowthForm,Not Applicable,VegetationSurvey.Data.SpeciesNativeStatus,65
+220,CYPER,spp.,Cyperus,Cyperus spp.,Cyperaceae,,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+221,CYPSQU,squarrosus,Cyperus,Cyperus squarrosus,Cyperaceae,bearded flatsedge,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,3
+222,DASPUL,pulchella,Dasyochloa,Dasyochloa pulchella,Poaceae,low woollygrass,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,66
+224,DATWRI,wrightii,Datura,Datura wrightii,Solanaceae,sacred thorn-apple,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,576
+228,DESCU,sp.,Descurainia,Descurainia sp.,Brassicaceae,,Not Applicable,VegetationSurvey.Data.SpeciesGrowthForm,Not Applicable,VegetationSurvey.Data.SpeciesNativeStatus,61
+230,DICCAN,canescens,Dicoria,Dicoria canescens,Asteraceae,desert twinbugs,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,501
+234,DIGCAL,californica,Digitaria,Digitaria californica,Poaceae,Arizona cottoncup,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,10
+235,DIGSAN,sanguinalis,Digitaria,Digitaria sanguinalis,Poaceae,hairy crabgrass,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,6
+237,DISSPI,spicata,Distichlis,Distichlis spicata,Poaceae,saltgrass,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,292
+239,ECHCOC,coccineus,Echinocereus,Echinocereus coccineus,Cactaceae,scarlet hedgehog cactus,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+240,ECHCRU,crus-galli,Echinochloa,Echinochloa crus-galli,Poaceae,barnyardgrass,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,25
+241,ECHENG,engelmanii,Echinocereus,Echinocereus engelmanii,Cactaceae,Engelmann's hedgehog cactus,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,27
+242,ECHPOL,polycephalus,Echinocactus,Echinocactus polycephalus,Cactaceae,cottontop cactus,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,3
+243,ELEANG,angustifolia,Elaeagnus,Elaeagnus angustifolia,Elaeagnaceae,Russian olive,Tree,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,11
+244,ELEPAL,palustris,Eleocharis,Eleocharis palustris,Cyperaceae,common spikerush,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,42
+246,ELYCAN,canadensis,Elymus,Elymus canadensis,Poaceae,Canada wildrye,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,203
+250,ELYELY,elymoides,Elymus,Elymus elymoides,Poaceae,squirreltail,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,34
+252,ELYTRA,trachycaulus,Elymus,Elymus trachycaulus,Poaceae,slender wheatgrass,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,95
+255,ENCFAR,farinosa,Encelia,Encelia farinosa,Asteraceae,brittlebush,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1207
+259,ENCRES,resinifera,Encelia,Encelia resinifera,Asteraceae,sticky brittlebush,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,4
+261,ENNDES,desvauxii,Enneapogon,Enneapogon desvauxii,Poaceae,nineawn pappusgrass,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,21
+266,EPHED,spp.,Ephedra,Ephedra spp.,Ephedraceae,,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,6
+267,EPHNEV,nevadensis,Ephedra,Ephedra nevadensis,Ephedraceae,Nevada jointfir,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,18
+269,EPHTOR,torreyi,Ephedra,Ephedra torreyi,Ephedraceae,Torrey's jointfir,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,218
+272,EPHVIR,viridis,Ephedra,Ephedra viridis,Ephedraceae,mormon tea,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,49
+275,EPICIL,ciliatum,Epilobium,Epilobium ciliatum,Onagraceae,fringed willowherb,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,20
+276,EPIGIG,gigantea,Epipactis,Epipactis gigantea,Orchidaceae,stream orchid,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,46
+277,EQUARV,arvense,Equisetum,Equisetum arvense,Equisetaceae,field horsetail,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,349
+279,EQUFER,ferrissii,Equisetum,Equisetum ferrissii,Equisetaceae,horsetail,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,7895
+286,EQUIS,spp,Equisetum,Equisetum spp,Equisetaceae,,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,50
+287,ERACIL,cilianensis,Eragrostis,Eragrostis cilianensis,Poaceae,stinkgrass,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,18
+288,ERACUR,curvula,Eragrostis,Eragrostis curvula,Poaceae,weeping lovegrass,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,231
+292,ERALEH,lehmanniana,Eragrostis,Eragrostis lehmanniana,Poaceae,Lehmann lovegrass,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,2
+293,ERAPEC,pectinacea,Eragrotsis,Eragrotsis pectinacea,Poaceae,tufted lovegrass,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,9
+295,ERIDEF,deflexum,Eriogonum,Eriogonum deflexum,Polygonaceae,flatcrown buckwheat,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,9
+297,ERIDIV,divergens,Erigeron,Erigeron divergens,Asteraceae,spreading fleabane,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,122
+298,ERIFAS,fasciculatum,Eriogonum,Eriogonum fasciculatum,Polygonaceae,Eastern Mojave buckwheat,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,14
+300,ERIFLA,flagellaris,Erigeron,Erigeron flagellaris,Asteraceae,trailing fleabane,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,5
+302,ERIGE2,spp.,Erigeron,Erigeron spp.,Asteraceae,,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,14
+303,ERIHEE,heermannii,Eriogonum,Eriogonum heermannii,Polygonaceae,Heermann's buckwheat,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+304,ERIINF,inflatum,Eriogonum,Eriogonum inflatum,Polygonaceae,desert trumpet,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,12
+306,ERILOB,lobatus,Erigeron,Erigeron lobatus,Asteraceae,lobed fleabane,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,188
+307,ERINAU,nauseosa,Ericameria,Ericameria nauseosa,Asteraceae,rubber rabbitbrush,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,17
+309,ERIOG,spp.,Eriogonum,Eriogonum spp.,Polygonaceae,,Not Applicable,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,9
+310,ERIWRI,wrightii,Eriogonum,Eriogonum wrightii,Polygonaceae,bastardsage,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,41
+312,EROCIC,cicutarium,Erodium,Erodium cicutarium,Geraniaceae,redstem stork's bill,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,17
+313,ESCVIV,vivipara,Escobaria,Escobaria vivipara,Cactaceae,spinystar,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,4
+314,EUCURE,urens,Eucnide,Eucnide urens,Loasaceae,desert stingbush,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,3
+315,EUPAAR,aaron-rossii,Euphorbia,Euphorbia aaron-rossii,Euphorbiaceae,Marble Canyon spurge,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,3
+317,EUPHO,spp.,Euphorbia,Euphorbia spp.,Euphorbiaceae,,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Not Applicable,VegetationSurvey.Data.SpeciesNativeStatus,2
+318,EUTOCC,occidentalis,Euthamia,Euthamia occidentalis,Asteraceae,western goldentop,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,2246
+322,FALPAR,paradoxa,Fallugia,Fallugia paradoxa,Rosaceae,Apache plume,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,180
+327,FERCYL,cylindraceus,Ferocactus,Ferocactus cylindraceus,Cactaceae,California barrel cactus,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,6
+328,FESTHU,thurberi,Festuca,Festuca thurberi,Poaceae,Thurber's fescue,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+329,FRAANO,anomala,Fraxinus,Fraxinus anomala,Oleaceae,singleleaf ash,Tree,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,7
+332,FUNCYN,cynanchoides,Funastrum,Funastrum cynanchoides,Asclepiadaceae,fringed twinevine,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,999
+336,GALIU,spp.,Galium,Galium spp.,Rubiaceae,,Not Applicable,VegetationSurvey.Data.SpeciesGrowthForm,Not Applicable,VegetationSurvey.Data.SpeciesNativeStatus,4
+337,GALSTE,stellatum,Galium,Galium stellatum,Rubiaceae,starry bedstraw,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,103
+339,GLYLEP,lepidota,Glycyrrhiza,Glycyrrhiza lepidota,Fabaceae,American licorice,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,7
+340,GUTIE,spp,Gutierrezia,Gutierrezia spp,Asteraceae,,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,842
+342,GUTMIC,microcephala,Gutierrezia,Gutierrezia microcephala,Asteraceae,threadleaf snakeweed,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,327
+345,GUTSAR,sarothrae,Gutierrezia,Gutierrezia sarothrae,Asteraceae,broom snakeweed,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,662
+348,HEDDRU,drummondii,Hedeoma,Hedeoma drummondii,Lamiaceae,Drummond's false pennyroyal,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+349,HEDEO,spp,Hedeoma,Hedeoma spp,Lamiaceae,,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,5
+352,HEDNAN,nana,Hedeoma,Hedeoma nana,Lamiaceae,dwarf false pennyroyal,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,21
+353,HESCOM,comata,Hesperostipa,Hesperostipa comata,Poaceae,needle and thread ,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,10
+355,HETVIL,villosa,Heterotheca,Heterotheca villosa,Asteraceae,hairy false goldenaster,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,15
+357,HILAR,spp.,Hilaria,Hilaria spp.,Poaceae,,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,2
+358,HILJAM,jamesii,Hilaria,Hilaria jamesii,Poaceae,James' galleta,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,15
+359,HILRIG,rigida,Hilaria,Hilaria rigida,Poaceae,big galleta,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,111
+361,HOFPLU,pluriseta,Hofmeisteria,Hofmeisteria pluriseta,Asteraceae,bush arrowleaf,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,14
+362,HOPOBT,obtusa,Hopia,Hopia obtusa,Poaceae,vine mesquite,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,516
+365,HORJUB,jubatum,Hordeum,Hordeum jubatum,Poaceae,foxtail barley,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,16
+366,IMPBRE,brevifolia,Imperata,Imperata brevifolia,Poaceae,California satintail,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,258
+368,ISOACR,acradenia,Isocoma,Isocoma acradenia,Asteraceae,alkali goldenbush,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,2551
+372,JUNACU,acutus,Juncus,Juncus acutus,Juncaceae,spiny rush,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,2
+373,JUNARC,arcticus,Juncus,Juncus arcticus,Juncaceae,arctic rush,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,516
+376,JUNART,articulatus,Juncus,Juncus articulatus,Juncaceae,jointleaf rush,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,600
+379,JUNBUF,bufonius,Juncus,Juncus bufonius,Juncaceae,toad rush,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,2
+380,JUNCU,spp.,Juncus,Juncus spp.,Juncaceae,,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,84
+382,JUNMEX,mexicanus,Juncus,Juncus mexicanus,Juncaceae,Mexican rush,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,5
+383,JUNNEV,nevadensis,Juncus,Juncus nevadensis,Juncaceae,Sierra rush,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+384,JUNTOR,torreyi,Juncus,Juncus torreyi,Juncaceae,Torrey's rush,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,115
+386,JUNXIP,xiphioides,Juncus,Juncus xiphioides,Juncaceae,irisleaf rush,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,3
+387,KALCAL,californica,Kallstroemia,Kallstroemia californica,Zygophyllaceae,California caltrop,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,6
+389,LACSER,serriola,Lactuca,Lactuca serriola,Asteraceae,prickly lettuce,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,7
+390,LACTU,spp.,Lactuca,Lactuca spp.,Asteraceae,,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Not Applicable,VegetationSurvey.Data.SpeciesNativeStatus,4
+391,LAPOCC,occidentalis,Lappula,Lappula occidentalis,Boraginaceae,flatspine stickseed,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,3
+392,LARTRI,tridentata,Larrea,Larrea tridentata,Zygophyllaceae,creosote bush,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,10
+395,LEPDEN,densiflorum,Lepidium,Lepidium densiflorum,Brassicaceae,common pepperweed,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,50
+396,LEPFRE,fremontii,Lepidium,Lepidium fremontii,Brassicaceae,desert pepperweed,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,294
+399,LEPID,spp.,Lepidium,Lepidium spp.,Brassicaceae,,Not Applicable,VegetationSurvey.Data.SpeciesGrowthForm,Not Applicable,VegetationSurvey.Data.SpeciesNativeStatus,24
+400,LEPLAT,latifolium,Lepidium,Lepidium latifolium,Brassicaceae,broadleaved pepperweed,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,103
+404,LEPMON,montanum,Lepidium,Lepidium montanum,Brassicaceae,mountain pepperweed,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,295
+406,LESPUR,purpurea,Lesquerella,Lesquerella purpurea,Brassicaceae,rose bladderpod,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,4
+409,LOTWRI,wrightii,Lotus,Lotus wrightii,Fabaceae,Wright's deervetch,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+411,LYCPAL,pallida,Lycium,Lycium pallida,Solanaceae,pale desert-thorn,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,5
+415,MACHA,spp,Machaeranthera,Machaeranthera spp,Asteraceae,,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Not Applicable,VegetationSurvey.Data.SpeciesNativeStatus,1
+419,MALLEP,leprosa,Malvella,Malvella leprosa,Malvaceae,alkali mallow,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,25
+420,MAMGRA,grahamii,Mammillaria,Mammillaria grahamii,Cactaceae,Graham's nipple cactus,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,165
+421,MAUANT,antirrhiniflora,Maurandella,Maurandella antirrhiniflora,Scrophulariaceae,roving sailor,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,55
+424,MEDIC,spp.,Medicago,Medicago spp.,Fabaceae,,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,5
+425,MELIL,sp.,Melilotus,Melilotus sp.,Fabaceae,,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,3
+426,MELOFF,officinalis,Melilotus,Melilotus officinalis,Fabaceae,sweetclover,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,714
+429,MENARV,arvensis,Mentha,Mentha arvensis,Lamiaceae,wild mint,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,114
+430,MENMUL,multiflora,Mentzelia,Mentzelia multiflora,Loasaceae,adonis blazingstar,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+431,MIRAB,spp,Mirabilis,Mirabilis spp,Nyctaginaceae,,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,6
+432,MIRLAV,laevis var. villosa,Mirabilis,Mirabilis laevis var. villosa,Nyctaginaceae,wishbone-bush,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,38
+433,MIRMUL,multiflora,Mirabilis,Mirabilis multiflora,Nyctaginaceae,Colorado four o' clock,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,15
+434,MOSS,,, ,Bryophyte,,Not Applicable,VegetationSurvey.Data.SpeciesGrowthForm,Not Applicable,VegetationSurvey.Data.SpeciesNativeStatus,1
+435,MUHAPP,appressa,Muhlenbergia,Muhlenbergia appressa,Poaceae,Devils Canyon muhly,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,45
+436,MUHASP,asperifolia,Muhlenbergia,Muhlenbergia asperifolia,Poaceae,scratchgrass,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1484
+440,MUHLE,spp,Muhlenbergia,Muhlenbergia spp,Poaceae,,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Not Applicable,VegetationSurvey.Data.SpeciesNativeStatus,1
+441,MUHMIC,microsperma,Muhlenbergia,Muhlenbergia microsperma,Poaceae,littleseed muhly,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,33
+443,MUHPAU,pauciflora,Muhlenbergia,Muhlenbergia pauciflora,Poaceae,New Mexico muhly,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,2
+444,MUHPOR,porteri,Muhlenbergia,Muhlenbergia porteri,Poaceae,bush muhly,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,244
+447,NASOFF,officinale,Nasturtium,Nasturtium officinale,Brassicaceae,watercress,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,18
+448,NICGLA,glauca,Nicotiana,Nicotiana glauca,Solanaceae,tree tobacco,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,1
+449,NICOBT,obtusifolia,Nicotiana,Nicotiana obtusifolia,Solanaceae,desert tobacco,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,13
+450,NICTRI,trigonophylla,Nicotiana,Nicotiana trigonophylla,Solanaceae,desert tobacco,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,2
+451,NOLMIC,microcarpa,Nolina,Nolina microcarpa,Asparagaceae,sacahuista - beargrass,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,15
+453,NYCTA,,Nyctaginaceae,Nyctaginaceae ,Nyctaginaceae,,Not Applicable,VegetationSurvey.Data.SpeciesGrowthForm,Not Applicable,VegetationSurvey.Data.SpeciesNativeStatus,2
+454,OENCUR,curtiflora,Oenothera,Oenothera curtiflora,Onagraceae,velvetweed,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,22
+456,OENELA,elata,Oenothera,Oenothera elata,Onagraceae,Hooker's evening primrose,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,146
+459,OENOT,spp,Oenothera,Oenothera spp,Onagraceae,,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,9
+461,OENPAL,pallida,Oenothera,Oenothera pallida,Onagraceae,pale evening primrose,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,184
+464,OPUBAS,basilaris,Opuntia,Opuntia basilaris,Cactaceae,beavertail pricklypear,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,39
+465,OPUNT,spp,Opuntia,Opuntia spp,Cactaceae,,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,141
+467,OPUPHA,phaeacantha,Opuntia,Opuntia phaeacantha,Cactaceae,tulip pricklypear,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,4
+469,OROBA,spp,Orobanche,Orobanche spp,Orobanchaceae,,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,4
+470,PANCAP,capillare,Panicum,Panicum capillare,Poaceae,witchgrass,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,48
+472,PARPEN,pensylvanica,Parietaria,Parietaria pensylvanica,Urticaceae,Pennsylvania pellitory,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+473,PARVIT,vitaceae,Parthenocissus,Parthenocissus vitaceae,Vitaceae,woodbine,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,43
+475,PASDIL,dilatatum,Paspalum,Paspalum dilatatum,Poaceae,dallisgrass,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,20
+477,PASSMI,smithii,Pascopyrum,Pascopyrum smithii,Poaceae,western wheatgrass,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+478,PECPAP,papposa,Pectis,Pectis papposa,Asteraceae,manybristle chinchweed,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,3
+480,PEREMO,emoryi,Perityle,Perityle emoryi,Asteraceae,Emory's rockdaisy,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,9
+481,PHOCAL,californicum,Phoradendron,Phoradendron californicum,Viscaceae,mesquite mistletoe,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,13
+483,PHRAUS,australis,Phragmites,Phragmites australis,Poaceae,common reed,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,3245
+487,PIPMIL,milliceum,Piptatherum,Piptatherum milliceum,Poaceae,smilograss,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,1377
+490,PLALAN,lanceolata,Plantago,Plantago lanceolata,Plantaginaceae,narrowleaf plantain,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,277
+493,PLAMAJ,major,Plantago,Plantago major,Plantaginaceae,common plantain,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,89
+494,PLAOVA,ovata,Plantago,Plantago ovata,Plantaginaceae,desert Indianwheat,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,40
+495,PLAPAT,patagonica,Plantago,Plantago patagonica,Plantaginaceae,wooly plantain,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,37
+496,PLUSER,sericea,Pluchea,Pluchea sericea,Asteraceae,arrowweed,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,10086
+500,POA,spp.,Poa,Poa spp.,Poaceae,,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Not Applicable,VegetationSurvey.Data.SpeciesNativeStatus,31
+501,POAANN,annua,Poa,Poa annua,Poaceae,annual bluegrass,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,2
+502,POALON,longiligula,Poa,Poa longiligula,Poaceae,longtongue muttongrass,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,28
+504,POAPRA,pratensis,Poa,Poa pratensis,Poaceae,Kentucky bluegrass,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,105
+506,POLINT,interruptus,Polypogon,Polypogon interruptus,Poaceae,ditch rabbitsfoot grass,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,40
+508,POLMON,monspeliensis,Polypogon,Polypogon monspeliensis,Poaceae,annual rabbitsfoot grass,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,231
+510,POLVIR,viridis,Polypogon,Polypogon viridis,Poaceae,beardless rabbitsfoot grass,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,629
+513,POPFRE,fremontii,Populus,Populus fremontii,Salicaceae,Fremont cottonwood,Tree,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,10
+514,PORGRA,gracile,Porophyllum,Porophyllum gracile,Asteraceae,slender poreleaf,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,470
+516,PORHAL,halimoides,Portulaca,Portulaca halimoides,Portulacaceae,silkcotton purslane,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,9
+517,POROLE,oleracea,Portulaca,Portulaca oleracea,Portulacaceae,little hogweed,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,20
+518,POTEN,spp.,Potentilla,Potentilla spp.,Rosaceae,,Not Applicable,VegetationSurvey.Data.SpeciesGrowthForm,Not Applicable,VegetationSurvey.Data.SpeciesNativeStatus,2
+519,PROGLA,glandulosa,Prosopis,Prosopis glandulosa,Fabaceae,honey mesquite ,Tree,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1275
+523,PSECAN,canescens,Pseudognaphalium,Pseudognaphalium canescens,Asteraceae,Wright's cudweed,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,12
+525,PSELUT,luteoalbum,Pseudognaphalium,Pseudognaphalium luteoalbum,Asteraceae,Jersey cudweed,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,114
+526,PSESTR,stramineum,Pseudognaphalium,Pseudognaphalium stramineum,Asteraceae,cottonbatting plant,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,88
+529,PSEUD43,sp.,Pseudognaphalium,Pseudognaphalium sp.,Asteraceae,,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,58
+530,PURSTA,stansburiana,Purshia,Purshia stansburiana,Rosaceae,Stansbury cliffrose,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,5
+532,PURSUB,subintegra,Purshia,Purshia subintegra,Rosaceae,Arizona cliffrose,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,3
+534,QUETUR,turbinella,Quercus,Quercus turbinella,Fagaceae,Sonoran scrub oak,Tree,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,4
+535,RANCYM,cymbalaria,Ranunculus,Ranunculus cymbalaria,Ranunculaceae,alkali buttercup,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,12
+536,RANUN,spp.,Ranunculus,Ranunculus spp.,Ranunculaceae,,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Not Applicable,VegetationSurvey.Data.SpeciesNativeStatus,2
+537,RHUTRI,trilobata,Rhus,Rhus trilobata,Anacardiaceae,skunkbush sumac,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,5
+538,RUMCRI,crispus,Rumex,Rumex crispus,Polygonaceae,curly dock,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,2
+539,SALEXI,exigua,Salix,Salix exigua,Salicaceae,narrowleaf willow - coyote willow,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,4087
+543,SALGOO,gooddingii,Salix,Salix gooddingii,Salicaceae,Goodding's willow,Tree,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,30
+546,SALIX,spp,Salix,Salix spp,Salicaceae,,Not Applicable,VegetationSurvey.Data.SpeciesGrowthForm,Not Applicable,VegetationSurvey.Data.SpeciesNativeStatus,3
+547,SALTRA,tragus,Salsola,Salsola tragus,Amaranthaceae,prickly Russian thistle,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,756
+551,SANABE,abertii,Sanvitalia,Sanvitalia abertii,Asteraceae,Abert's creeping zinnia,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,2
+552,SCHACU,acutus,Schoenoplectus,Schoenoplectus acutus,Cyperaceae,hardstem bulrush,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,19
+553,SCHAME,americanus,Schoenoplectus,Schoenoplectus americanus,Cyperaceae,chairmaker's bulrush,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,30
+554,SCHARA,arabicus,Schismus,Schismus arabicus,Poaceae,Arabian schismus,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,332
+555,SCHARU,arundinaceus,Schedonorus,Schedonorus arundinaceus,Poaceae,tall fescue,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,4289
+559,SCHOE6,spp,Schoenoplectus,Schoenoplectus spp,Cyperaceae,,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,49
+560,SCHPUN,pungens,Schoenoplectus,Schoenoplectus pungens,Cyperaceae,common threesquare,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,141
+563,SCHSCO,scoparium,Schizachyrium,Schizachyrium scoparium,Poaceae,little bluestem,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,76
+565,SCIRP,spp,Scirpus,Scirpus spp,Cyperaceae,,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Not Applicable,VegetationSurvey.Data.SpeciesNativeStatus,4
+566,SENCOV,covesii,Senna,Senna covesii,Fabaceae,Coues' cassia ,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,50
+567,SETAR,spp,Setaria,Setaria spp,Poaceae,,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,1
+568,SETGRI,grisebachii,Setaria,Setaria grisebachii,Poaceae,Grisebach's bristlegrass,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,4
+570,SETLEU,leucopila,Setaria,Setaria leucopila,Poaceae,streambed bristlegrass,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,18
+571,SHEROT,rotundifolia,Shepherdia,Shepherdia rotundifolia,Elaeagnaceae,roundleaf buffaloberry,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,2
+572,SISDEM,demissum,Sisyrinchium,Sisyrinchium demissum,Iridaceae,stiff blue-eyed grass,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,26
+574,SOLMIS,missouriensis,Solidago,Solidago missouriensis,Asteraceae,Missouri goldenrod,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+575,SONARV,arvensis,Sonchus,Sonchus arvensis,Asteraceae,field sowthistle,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,2
+576,SONASP,asper,Sonchus,Sonchus asper,Asteraceae,spiny sowthistle,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,26
+577,SONCH,spp.,Sonchus,Sonchus spp.,Asteraceae,,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,209
+579,SONOLE,oleraceus,Sonchus,Sonchus oleraceus,Asteraceae,common sowthistle,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,31
+581,SPHAE,spp,Sphaeralcea,Sphaeralcea spp,Malvaceae,,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,9
+583,SPHAMB,ambigua,Sphaeralcea,Sphaeralcea ambigua,Malvaceae,desert globemallow,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,32
+585,SPHGRO,grossulariifolia,Sphaeralcea,Sphaeralcea grossulariifolia,Malvaceae,gooseberryleaf globemallow,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,22
+586,SPHOBT,obtusata,Sphenopholis,Sphenopholis obtusata,Poaceae,prairie wedgescale,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,4
+587,SPHPAR,parvifolia,Sphaeralcea,Sphaeralcea parvifolia,Malvaceae,small-leaf globemallow,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,4
+588,SPOAIR,airoides,Sporobolus,Sporobolus airoides,Poaceae,alkali sacaton,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,27
+590,SPOCON,contractus,Sporobolus,Sporobolus contractus,Poaceae,spike dropseed,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,684
+593,SPOCRY,cryptandrus,Sporobolus,Sporobolus cryptandrus,Poaceae,sand dropseed,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,809
+594,SPOCRY/FLE,Sporobolus flexuosus,Sporobolus cryptandrus,Sporobolus cryptandrus Sporobolus flexuosus,Poaceae,,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,81
+598,SPOFLE,flexuosus,Sporobolus,Sporobolus flexuosus,Poaceae,mesa dropseed,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,2450
+601,SPOGIG,gigantea,Sporobolus,Sporobolus gigantea,Poaceae,giant dropseed,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,193
+604,SPORO,spp.,Sprorobolus,Sprorobolus spp.,Poaceae,,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1407
+609,STAPIN,pinnata,Stanleya,Stanleya pinnata,Brassicaceae,desert princesplume,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,229
+612,STEPAU,pauciflora,Stephanomeria,Stephanomeria pauciflora,Asteraceae,brownplume wirelettuce,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,757
+617,STIPA,spp,Stipa,Stipa spp,Poaceae,,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,4
+618,SUAED,spp.,Suaeda,Suaeda spp.,Amaranthaceae,,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+619,SUASUF,suffrutescens,Suaeda,Suaeda suffrutescens,Amaranthaceae,desert seepweed,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,3
+621,SYMDIV,divaricatum,Symphyotrichum,Symphyotrichum divaricatum,Asteraceae,southern annual saltmarsh aster,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,8
+622,SYMSUB,subulatum,Symphyotrichum,Symphyotrichum subulatum,Asteraceae,southern annual saltmarsh aster,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,85
+625,TAMAR2,sp.,Tamarix,Tamarix sp.,Tamaricaceae,salt cedar,Tree,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,13529
+634,TAROFF,officinale,Taraxacum,Taraxacum officinale,Asteraceae,common dandelion,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,38
+637,THYPEN,pentachaeta,Thymophylla,Thymophylla pentachaeta,Asteraceae,fiveneedle pricklyleaf,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,222
+639,TIQLAT,latior,Tiquilia,Tiquilia latior,Boraginaceae,matted crinklemat,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,51
+640,TRICAL,californica,Trixis,Trixis californica,Asteraceae,American threefold,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,24
+642,TRIMUT,muticus,Tridens,Tridens muticus,Poaceae,slim tridens,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,116
+644,TRITER,terrestris,Tribulus,Tribulus terrestris,Zygophyllaceae,puncturevine,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,5
+645,TYPHA,spp,Typha,Typha spp,Typhaceae,,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,56
+647,TYPLAT,latifolia,Typha,Typha latifolia,Typhaceae,broadleaf cattail,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,17
+650,UNK-DICOT,Unknown dicotyledon,, Unknown dicotyledon,,,Not Applicable,VegetationSurvey.Data.SpeciesGrowthForm,Not Applicable,VegetationSurvey.Data.SpeciesNativeStatus,210
+652,UNK-FORB,Unknown forb,, Unknown forb,,,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Not Applicable,VegetationSurvey.Data.SpeciesNativeStatus,272
+654,UNK-GRASS,Unknown grass,, Unknown grass,,,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Not Applicable,VegetationSurvey.Data.SpeciesNativeStatus,483
+662,VERAME,americana,Veronica,Veronica americana,Scrophulariaceae,American speedwell,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,27
+663,VERANA,anagallis-aquatica,Veronica,Veronica anagallis-aquatica,Scrophulariaceae,water speedwell,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,34
+664,VERBRA,bracteata,Verbena,Verbena bracteata,Verbenaceae,bigbract verbena,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,4
+665,VICLUD,ludoviciana,Vicia,Vicia ludoviciana,Fabaceae,Louisiana vetch,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+666,VULOCT,octoflora,Vulpia,Vulpia octoflora,Poaceae,sixweeks fescue,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,293
+667,WISREF,refracta,Wislizenia,Wislizenia refracta,Capparaceae,spectacle fruit,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+668,XANSPI,spinulosum,Xanthisma,Xanthisma spinulosum,Asteraceae,lacy tansyaster,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,152
+670,XANSTR,strumarium,Xanthium,Xanthium strumarium,Asteraceae,rough cocklebur,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,72
+672,XYLTOR,tortifolia,Xylorhiza,Xylorhiza tortifolia,Asteraceae,Mojave woodyaster,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,3
+674,YUCANG,angustissima,Yucca,Yucca angustissima,Asparagaceae,narrowleaf yucca,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,5
+675,YUCELA,elata,Yucca,Yucca elata,Asparagaceae,soaptree yucca,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,3
+678,ZELARI,arizonica,Zeltnera,Zeltnera arizonica,Gentianaceae,Arizona centaury,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,37
+679,ZELCAL,calycosa,Zeltnera,Zeltnera calycosa,Gentianaceae,Arizona centaury,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,4
+680,ZELEXA,exaltata,Zeltnera,Zeltnera exaltata,Gentianaceae,desert centaury,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,105
+681,MYRGRA,gracilis,Myriopteris,Myriopteris gracilis,Pteridaceae,slender lip fern,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,7
+2684,ACHARI,aridum,Achnatherum,Achnatherum aridum,Poaceae,mormon needle grass,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+2686,AMBPSI,psilostachya,Ambrosia,Ambrosia psilostachya,Asteraceae,perennial ragweed,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+2688,ARIWAT,watsonii,Aristolochia,Aristolochia watsonii,Aristolochiaceae,Watson's dutchman's pipe,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,2
+2689,ATROBO,obovata,Atriplex,Atriplex obovata,Chenopodiaceae,mound saltbush,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,8
+2692,BOUTRI,trifida,Bouteloua,Bouteloua trifida,Poaceae,red gramma,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,2
+2694,CHAALB,albomarginata,Chamaesyce,Chamaesyce albomarginata,Euphorbiaceae,white margin sandmat,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,10
+2697,CHAREV,revoluta,Chamaesyce,Chamaesyce revoluta,Euphorbiaceae,thread stem sandmat,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+2698,CHASER,serpillifolia,Chamaesyce,Chamaesyce serpillifolia,Euphorbiaceae,thyme leaf sandmat,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,12
+2704,ENCFRU,frutescens,Encelia,Encelia frutescens,Asteraceae,button brittlebush,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,5
+2705,ENCVIR,virginensis,Encelia,Encelia virginensis,Asteraceae,virgin river brittlebush,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,7
+2706,EPHFAS,fasiculata,Ephedra,Ephedra fasiculata,Ephedraceae,Arizona jointfir,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,102
+2710,FORPUB,pubescens,Forestiera,Forestiera pubescens,Oleaceae,desert olive,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,50
+2714,HELANN,annus,Helianthus,Helianthus annus,Asteraceae,common sunflower,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+2715,HETCON,contortus,Heteropogon,Heteropogon contortus,Poaceae,tanglehead,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,5
+2717,MIRBIG,bigelovii,Mirabilis,Mirabilis bigelovii,Nyctaginaceae,wishbone-bush,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,2
+2721,PHYCRA,crassifolia,Physalis,Physalis crassifolia,Solanaceae,ground cheery,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,18
+2722,POAFEN,fendleriana,Poa,Poa fendleriana,Poaceae,mutton grass,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,11
+2724,PSOFRE,fremontii,Psorothamnus,Psorothamnus fremontii,Fabaceae,Fremont's dalea,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,3
+2727,SOLVEL,velutina,Solidago,Solidago velutina,Asteraceae,three-nerve goldenrod,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,3
+2732,UNK_GRAM,Graminoid,Unknown,Unknown Graminoid,,,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Not Applicable,VegetationSurvey.Data.SpeciesNativeStatus,24
+2735,CAMIS,sp.,Camissonia,Camissonia sp.,Onagraceae,,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,8
+2736,CHAFEN,fendleri,Chamaesyce,Chamaesyce fendleri,Euphorbiaceae,Fendler's sandmat,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,7
+2737,DESPIN,pinnata,Descurainia,Descurainia pinnata,Brassicaceae,western tansy mustard,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,65
+2738,ECHCOL,colona,Echinochloa,Echinochloa colona,Poaceae,jungle rice,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,1
+2739,ECHIN3,sp.,Echinocereus,Echinocereus sp.,Cactaceae,,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,4
+2748,SACRAV,ravennae,Saccharum,Saccharum ravennae,Poaceae,ravenna grass,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,3
+2750,SISIRI,irio,Sisymbrium,Sisymbrium irio,Brassicaceae,London rocket,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,5
+2752,CLEOM,spp,Cleome,Cleome spp,Cleomaceae,,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Not Applicable,VegetationSurvey.Data.SpeciesNativeStatus,1
+2753,LYCFRE,fremontii,Lycium,Lycium fremontii,Solanaceae,Fremont's desert thorn,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+2754,KRAERE,erecta,Krameria,Krameria erecta,Krameriaceae,little leaf ratany,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,4
+2755,PELTRU,truncata,Pellaea,Pellaea truncata,Pteridaceae,spiny cliffbrake,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+2756,HESWHI,whippeli,Hesperoyucca,Hesperoyucca whippeli,Agavaceae,our lord's candle,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+2757,OPUENG,engelmannii,Opuntia,Opuntia engelmannii,Cactaceae,Engelmann's prickly pear,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+2759,PEUSCH,schottii,Peucephyllum,Peucephyllum schottii,Asteraceae,Schotti's pygmy cedar,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+2760,CERORB,orbiculata,Cercis,Cercis orbiculata,Fabaceae,California redbud,Tree,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,6
+2761,STEPH,sp.,Stephanomeria,Stephanomeria sp.,Asteraceae,,Not Applicable,VegetationSurvey.Data.SpeciesGrowthForm,Not Applicable,VegetationSurvey.Data.SpeciesNativeStatus,1
+2762,MUHRIG,rigens,Muhlenbergia,Muhlenbergia rigens,Poaceae,deer grass,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,2
+2763,UNK,Unknown,, Unknown,,,Not Applicable,VegetationSurvey.Data.SpeciesGrowthForm,Not Applicable,VegetationSurvey.Data.SpeciesNativeStatus,663
+2764,UNK-SHRUB,Unknown shrub,, Unknown shrub,,,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Not Applicable,VegetationSurvey.Data.SpeciesNativeStatus,1
+2771,PHACRE,crenulata,Phacelia,Phacelia crenulata,Boraginaceae,notch leaved phacelia,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,6
+2775,ASCLAT,latifolia,Asclepias,Asclepias latifolia,Asclepiadaceae,broad leaf milkweed,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,3
+2778,CHRVIS,viscidiflorus,Chrysothamnus,Chrysothamnus viscidiflorus,Asteraceae,Green rabbitbrush,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,11
+2780,ELYMU,sp,Elymus,Elymus sp,Poaceae,,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Not Applicable,VegetationSurvey.Data.SpeciesNativeStatus,4
+2781,UNK-AF,,, ,,,Not Applicable,VegetationSurvey.Data.SpeciesGrowthForm,Not Applicable,VegetationSurvey.Data.SpeciesNativeStatus,42
+2792,ELEOC,spp.,Eleocharis,Eleocharis spp.,Cyperaceae,spikerush,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+2797,TIQCAN,canescens,Tiquilia,Tiquilia canescens,Boraginaceae,woody crinklemat,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,4
+2800,HORBRA,brachyantherum,Hordeum,Hordeum brachyantherum,Poaceae,meadow barley,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,2
+2805,LORSAL,salicina,Lorandersonia,Lorandersonia salicina,Asteraceae,willow false geesewood,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,7
+2808,CHAERI,ericoides,Chaetopappa,Chaetopappa ericoides,Asteraceae,Rose Heath,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,2
+2811,DRABA,sp.,Draba,Draba sp.,Brassicaceae,,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Not Applicable,VegetationSurvey.Data.SpeciesNativeStatus,9
+2812,STYMIC,micropoides,Stylocline,Stylocline micropoides,Asteraceae,woolly head neststraw,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,40
+2814,SYMPH4,sp.,Symphyotrichum,Symphyotrichum sp.,Asteraceae,,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Not Applicable,VegetationSurvey.Data.SpeciesNativeStatus,1
+2815,THAMON,montana,Thamnosma,Thamnosma montana,Rutaceae,turpentine broom,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+2816,SILEN,sp.,Silene,Silene sp.,Caryophyllaceae,,Not Applicable,VegetationSurvey.Data.SpeciesGrowthForm,Not Applicable,VegetationSurvey.Data.SpeciesNativeStatus,2
+2818,CHOTEN,tenella,Chorispora,Chorispora tenella,Brassicaceae,blue mustard,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,0
+2820,OPUPOL,polyacantha,Opuntia,Opuntia polyacantha,Cactaceae,hair spine prickly pear,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+2828,DICACU,acuminatum,Dichanthelium,Dichanthelium acuminatum,Poaceae,tapered witch grass,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,13
+2831,OROCOO,cooperi,Orobanche,Orobanche cooperi,Orobanchaceae,desert broomrape,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,13
+2833,ZIZOBT,obtusifolia,Ziziphus,Ziziphus obtusifolia,Rhamnaceae,gray thorn,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,5
+2834,AMBDUM,dumosa,Ambrosia,Ambrosia dumosa,Asteraceae,white bursage,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+2836,CANHOL,holocantha,Canotia,Canotia holocantha,Celastraceae,crucifixition thorn,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,3
+2837,ZELTN,sp,Zeltnera,Zeltnera sp,Gentianaceae,,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+2838,OROLUD,ludoviciana,Orobanche,Orobanche ludoviciana,Orobanchaceae,Louisiana broomrape,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+2839,CRYGRA,gracilis,Cryptantha,Cryptantha gracilis,Boraginaceae,narrow stem cat's eye,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,10
+2842,XANGRA,gracile,Xanthisma,Xanthisma gracile,Asteraceae,grass leaf sleepy daisy,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,8
+2843,CHARA,sp,Chara,Chara sp,Algae,,Algae,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,9
+2844,FONTI,sp.,Fontinalis,Fontinalis sp.,Bryophyte,,Not Applicable,VegetationSurvey.Data.SpeciesGrowthForm,Not Applicable,VegetationSurvey.Data.SpeciesNativeStatus,2
+2848,STRLON,longirostris,Streptanthella,Streptanthella longirostris,Brassicaceae,little twistflower,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,13
+2849,LEPLAS,lasiocarpum,Lepidium,Lepidium lasiocarpum,Brassicaceae,hairy pod pepperwort,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,53
+2850,SISYM,sp.,Sisymbrium,Sisymbrium sp.,Brassicaceae,,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,7
+2853,SISALT,altissimum,Sisymbrium,Sisymbrium altissimum,Brassicaceae,tall hedge mustard,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,2
+2858,CHRYS,spp.,Chrysothamnus,Chrysothamnus spp.,Asteraceae,Rabbitbrush,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+2860,JUNENS,ensifolius,Juncus,Juncus ensifolius,Juncaceae,dagger leaf rush,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,5
+2864,ZANPAL,palustris,Zannichellia,Zannichellia palustris,Potamogetonaceae,horned pondweed,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,3
+2865,ASTAMP,amphioxys,Astragalus,Astragalus amphioxys,Fabaceae,aladdin's slippers,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,2
+2872,TYPDOM,domingensis,Typha,Typha domingensis,Typhaceae,southern cattail,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,26
+2874,CYPESC,esculentus,Cyperus,Cyperus esculentus,Cyperaceae,yellow nutsedge,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,2
+2877,ADICAP,capillus-veneris,Adiantum,Adiantum capillus-veneris,Pteridaceae,Maidenhair Fern,Fern,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,6
+2878,SCHAME/PUN,americanus/pungens,Schoenoplectus,Schoenoplectus americanus/pungens,Cyperaceae,Three Square Bulrush,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,268
+2885,COLRAM,ramosissima,Coleogyne,Coleogyne ramosissima,Rosaceae,Blackbrush,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+2886,CRYMAR,maritima,Cryptantha,Cryptantha maritima,Boraginaceae,Guadalupe Cat's-Eye,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,4
+2888,LINBIG,bigelovii,Linanthus,Linanthus bigelovii,Polemonaceae,Desert Trumpets,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,6
+2889,GILIA,sp.,Gilia,Gilia sp.,Polemoniaceae,Gilia,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,6
+2898,BERERE,erecta,Berula,Berula erecta,Apiaceae,Cut-leaf water parsnip,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,2
+2899,SOLAME,americanum,Solanum,Solanum americanum,Solanaceae,American black nightshade,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,2
+2900,RUMEX,sp.,Rumex,Rumex sp.,Polygonaceae,Dock,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Not Applicable,VegetationSurvey.Data.SpeciesNativeStatus,1
+2901,HORDE,sp.,Hordeum,Hordeum sp.,Poaceae,barley,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Not Applicable,VegetationSurvey.Data.SpeciesNativeStatus,6
+2902,VERON,sp.,Veronica,Veronica sp.,Plantaginaceae,speedwell,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Not Applicable,VegetationSurvey.Data.SpeciesNativeStatus,4
+2903,PHOAUR,auritium,Pholistoma,Pholistoma auritium,Boraginaceae,Blue Fiesta-flower,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,2
+2907,DRACUN,cuneifolia,Draba,Draba cuneifolia,Brassicaceae,Wedge leaf draba,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,4
+2908,MAMTET,tetrancistra,Mammillaria,Mammillaria tetrancistra,Cactaceae,common fishhook cactus,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+2911,CENLON,longispinus,Cenchrus,Cenchrus longispinus,Poaceae,Mat sandweed,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,15
+2915,HORMAR,marinum,Hordeum,Hordeum marinum,Poaceae,Seaside barley,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,2
+2917,CRYBAR,barbigera,Cryptantha,Cryptantha barbigera,Boraginaceae,bearded cat's eye,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,17
+2956,PLEPLU,pluriseta,Pleurocoronis,Pleurocoronis pluriseta,Asteraceae,Bush arrowleaf,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+2973,BOECOC,coccinea,Boerhavia,Boerhavia coccinea,Nyctaginaceae,Scarlet spiderling,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+2981,LYCAND,andersonii,Lycium,Lycium andersonii,Solanaceae,Anderson wolfberry,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,6
+2995,APIGRA,graveolens,Apium,Apium graveolens,Apiaceae,Celery,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,6
+2996,SUANIG,nigra,Suaeda,Suaeda nigra,Amaranthaceae,Bush Seepweed,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,2
+3001,KOCSCO,scoparia,Kochia,Kochia scoparia,Chenopodiaceae,Mexican fireweed,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,2
+3002,LATHY,spp.,Lathyrus,Lathyrus spp.,Fabaceae,Vetch,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Not Applicable,VegetationSurvey.Data.SpeciesNativeStatus,2
+3003,TRIPT,,Tripterocalyx,Tripterocalyx ,Nyctaginaceae,Sandpuff,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Not Applicable,VegetationSurvey.Data.SpeciesNativeStatus,0
+3005,CARPEL,pellita,Carex,Carex pellita,Cyperaceae,woolly sedge,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+3013,SCHTAB,tabernaemontani,Schoenoplectus,Schoenoplectus tabernaemontani,Cyperaceae,Soft stem bullrush,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,9
+3022,LYCTOR,torreyi,Lycium,Lycium torreyi,Solonaceae,Torrey wolfberry,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+3023,ARTFIL,filifolia,Artemesia,Artemesia filifolia,Asteraceae,Sand sagebrush,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,3
+3033,PARFIL,filifolia,Parryella,Parryella filifolia,Fabaceae,Common dunebroom,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,4
+3055,BOTHR,spp.,Bothriochloa,Bothriochloa spp.,Poaceae,Beasrdgrass,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,2
+3056,CYLBIG,bigelovii,Cylindropuntia,Cylindropuntia bigelovii,Cactaceae,teddy bear cholla,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,2
+3058,FOUSPL,splendens,Fouquieria ,Fouquieria  splendens,Fouquieriaceae,Ocotillo,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+3066,HESNEW,newberryi,Hesperoyucca,Hesperoyucca newberryi,Asparagaceae,Newberry's Yucca,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,2
+3077,SOLELA,elaeagnifolium,Solanum,Solanum elaeagnifolium,Solanaceae,Silverleaf nightshade,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,13
+3091,FUNHIR,hirtellum,Funastrum,Funastrum hirtellum,Apocynaceae,Hairy milkweed,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,4
+3099,DIECAN,canescens,Dieteria,Dieteria canescens,Asteraceae,Hoary flase tansyaster,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,89
+3100,CHLVIR,virgata,Chloris,Chloris virgata,Poaceae,Feather fingergrass,Graminoid,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+3102,BRATOU,tournefortii,Brassica,Brassica tournefortii,Brassicaceae,Asian mustard,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,12
+3103,OENCAE,caespitosa,Oenothera,Oenothera caespitosa,Onagraceae,Tufted evening primrose,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,2
+3111,CRYPTE,pterocarya,Cryptantha,Cryptantha pterocarya,Boraginaceae,Wing-Nut Cat's-Eye,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+3112,CRYMIC,micrantha,Cryptantha,Cryptantha micrantha,Boraginaceae,Redroot Cryptantha,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+3113,CHAMAC,maculata,Chamaesyce,Chamaesyce maculata,Euphorbiaceae,Spotted Sandmat,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,3
+3114,POLSCO,scoparioides,Polygala,Polygala scoparioides,Polygalaceae,Broom Milkwort,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,3
+3115,AYECOM,compacta,Ayenia,Ayenia compacta,Sterculiaceae,California ayenia,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,5
+3116,SOLNIG,nigrum,Solanum,Solanum nigrum,Solanaceae,Black Nightshade,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,1
+3117,CRYNEV,nevadensis,Cryptantha,Cryptantha nevadensis,Boraginaceae,Nevada cryptantha,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+3118,ERIINC,incomptus,Erigeron,Erigeron incomptus,Asteraceae,rough fleabane,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,2
+3119,PTETRI,trifoliata,Ptelea,Ptelea trifoliata,Rutaceae,Common hoptree,Tree,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,2
+3120,CHAMAC/SER,maculata/serpillifolia,Chamaesyce,Chamaesyce maculata/serpillifolia,Euphorbiaceae,sandmat,Fern,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+3121,POLAMP,amphibium,Polygonum,Polygonum amphibium,Polygonaceae,water smartweed,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+3122,BIDFRO,frondosa,Bidens,Bidens frondosa,Asteraceae,garden cosmos,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,2
+3126,AMAPOW,powellii,Amaranthus,Amaranthus powellii,Amaranthaceae,,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+3133,PROPAR,parviflora,Proboscidea,Proboscidea parviflora,Martyniaceae,Devil's claw,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+3139,HIBDEN,denudatus,Hibiscus,Hibiscus denudatus,Malvaceae,paleface,Shrub,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,5
+3140,ASTNUT,nuttallianus,Astragalus,Astragalus nuttallianus,Fabaceae,Smallflowered milkvetch,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+3143,CHAPOL,polycarpa,Chamaesyce,Chamaesyce polycarpa,Euphorbiaceae,small-seeded sandmat,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+3144,NAMDIC,dichotoma,Nama,Nama dichotoma,Boraginaceae,wishbone fiddleleaf,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+3145,HELCUR,curassavicum,Heliotropium,Heliotropium curassavicum,Boraginaceae,salt heliotrope,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+3185,AMAFIM,fimbriatus,Amaranthus,Amaranthus fimbriatus,Amaranthaceae,fringed amaranth,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Native,VegetationSurvey.Data.SpeciesNativeStatus,1
+3186,CIRVUL,vulgare,Cirsium,Cirsium vulgare,Asteraceae,bull thistle,Forb,VegetationSurvey.Data.SpeciesGrowthForm,Introduced,VegetationSurvey.Data.SpeciesNativeStatus,3
