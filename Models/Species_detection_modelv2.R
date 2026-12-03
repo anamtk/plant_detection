@@ -39,7 +39,8 @@ model{
       # prob abs error is expressed as baseline
       # logit-scale species-level abs error modified by a duration x lifeform effect
       # delta:
-      logit(pr.abs.err[s,d,l]) = (logit.pr.abs.error[s] + delta[d,l])*keep[s,d,l]
+      logit(pr.abs.err[s,d,l]) = (logit.pr.abs.error[s] + delta[d,l])
+      #logit(pr.abs.err[s,d,l]) = (logit.pr.abs.error[s] + delta[d,l])*keep[s,d,l]
     }
     }
   }
