@@ -1,0 +1,53 @@
+---
+title: "for_collaborators"
+format: html
+editor: visual
+---
+
+## SAM model paper - Eva's 1st Chapter of Dissertation
+
+- Eva has written a draft of her 1st chapter paper, currently titled "Moisture conditions and drought memory differentially impact the occurrence of C3/C4 grasses across semi-arid grasslands in the western USA" for submission to Global Change Biology.
+- This manuscript summarized results from our hierarchical Bayesian model which looks at climate drivers of dominant, native, perennial, grass species in the SODN and NCPN networks and lagged, memory effects.
+- We sent the draft to all the co-authors on November 10th requesting high-level feedback by December 1st.
+
+#### Next steps
+
+- We plan to incorporate the feedback and send another version for final comments before submitting.
+
+## SPEI undergraduate project
+
+- In the Spring of 2026, Eva and Ana hired an Interns to Scholars (NAU funded undergraduate research program, I2S) undergraduate student, Indigo Wulfhurst, to investigate SPEI (Standardized Precipitation Evaporation Index) as a useful drought metric for predicting plant species occurrence in the I&M network.
+- Indigo has learned new skills, including coding in R, using GitHub, and presenting a poster in the Undergraduate Symposium. Her project has involved writing a literature review on how SPEI has been used in grassland studies, which included a meta-analysis of the most useful relative time-scales.
+- This semester she has run GLMs for over 100 common species in the SCPN network to determine the best SPEI time scale for predicting occurrence.
+
+#### Next steps
+
+- This project has been approved by I2S for continued funding in the spring semester, and we hope to write a short manuscript with her results.
+
+*insert figure from meta-analysis (satellite vs field) and one from glm results (best time scale?)*
+
+## Random Forest Analysis
+
+- For Eva's 2nd dissertation chapter, she plans to perform a random forest analysis to examine broad scale patterns in drivers of common grass and forb species occurrance across CHDN, SODN, SCPN, NCPN, and ROMN.
+- Random forest models allow us to use a wide suite of potential covariates, including local topography and environmental variables (soil, etc.), community density and competition metrics, and climate variables included lagged effects.
+- Eva has compiled a list of common species from each network (see species selection workflow) and covariate data from several sources, and has run some preliminary versions of this analysis.
+
+#### Next steps
+
+- Based on the results, we may do a clustering analysis to further examine trends in species traits and drivers. Below is an example figure of what the analysis will produce for each species of interest.
+
+*insert permutation importance figure*
+
+## Species selection workflow
+
+- Prompted by needs for the random forest analysis, Eva has produced a reproducible and flexible workflow to choose species to analyze from each network.
+- Eva wrote functions in R to summarize species data that are specialized for the data structure of each network (CHDN/SODN, NCPN, SCPN, ROMN). The user can specify which networks species they want to look at, the method of pulling the most abundant species (count/proportion), whether they want to include genus level species, and if they want to ensure any species are manually added to the list.
+  - For count, the species are ordered by most to least observations and the top (number is user specified) species are pulled.
+  - For proportion, the number of sample events where the species are present are averaged out of all possible sample events, and a threshold is specified (must be present in 10% of sample events for example).
+- Species that are listed as most abundant at each site can also be cross-listed (with separate functions) at other sites to include data for the entire species range across networks.
+
+#### Next steps
+
+- We intend for this workflow to be useful for collaborators in the future, possibly turning it into an R shiny app or other tool interface. Below is an example of the top 10 species from each site, crosslisted with other sites, that we intend to use for our random forest analysis.
+
+*include table of species of interest*

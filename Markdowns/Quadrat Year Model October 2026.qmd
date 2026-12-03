@@ -1,0 +1,280 @@
+---
+title: "Year and quadrat size model runs"
+format: html
+editor: visual
+toc: TRUE
+date: today
+author: 'Ana Miller-ter Kuile'
+embed-resources: TRUE
+---
+
+```{r}
+#| echo: FALSE
+#| warning: FALSE
+#| message: FALSE
+
+
+# Load packages, here and tidyverse for coding ease, 
+package.list <- c("here", "tidyverse",
+                  'lubridate')
+
+
+## Installing them if they aren't already on the computer
+new.packages <- package.list[!(package.list %in% 
+                                 installed.packages()[,"Package"])]
+if(length(new.packages)) install.packages(new.packages)
+
+## And loading them
+for(i in package.list){library(i, character.only = T)}
+```
+
+# Motivation
+
+For this project, we are interested in estimating detection error of genera of plants in community survey datasets using quadrats to estimate ocular cover. We are interested in how detection error is shaped by how many surveys are conducted to measure detection error and also by the size of quadrats used in surveys. Specifically, we are exploring
+
+1.  How do estimates of detection error and certainty vary with increasing numbers of years of surveys?
+2.  How do estimates of detection error and certainty vary with quadrat size?
+
+## Model description
+
+This model relies on repeated observations of quadrats in datasets. The model is formulated such that we are only examining detection error for plants we "know" are there, based on the assumption that a plant is present if it was observed in at least one of the two repeat surveys.
+
+The model estimates genus-level probabilities of detection error (broken up by duration - "long" and "short"-lived) which are modeled hierarchically around genus-level detection probabilities, that then are hierarchically modeled around pathway and lifeform-level estimates of detection error. Right now, the model only contains information on taxonomic hierarchies and doesn't include covariates that might shape detection related to traits or survey conditions.
+
+```{r}
+#| eval: FALSE
+
+## Baseline model for repeated observations from all SCPN sites; 
+## detection error params vary by genus, no covariates included.
+## Needs data for: y.repeat, Nerror, Ngen, Nrep, 
+##    genID, durID, pathID, lifeID
+## Needs inits for root nodes: a.E, b.E, a.phi, b.phi, delta, 
+##    Not root nodes: E.p, phi, pr.abs.error
+## Model developed by Kiona Ogle
+
+## Use 2 classes/categories for duration: short-lived (annuals + some biennials) 
+## and long-lived (perennials + some biennials). 
+## There are so few biennial species, making it challenging to estimate "biennial"
+## effects separately. So, durID = 1 (short-lived) and 2 (long-lived).
+## Genera are nested in pathway x lifeform, and include a separate
+## duration effect (since many genera contain species with different durations).
+## Include duration effect as an effect that modifies the genus effect since
+## some genera support species of both duration classes.
+
+model{
+  # Bernoulli model for repeated observations, to inform detection error 
+  # (false absence rate), pr.abs.error
+  for(i in 1:Nerror){
+    # Repeated observations filtered to observations where "truth" is assumed to 
+    # be "present"
+    for(r in 1:Nrep){
+      # Likelihood for repeat observations
+      y.repeat[i,r] ~ dbern(p.repeat[genID[i],durID[i]])
+      # Replicated data for model fit evaluation
+      y.rep[i,r] ~ dbern(p.repeat[genID[i],durID[i]])
+      # Predicted observation-level probability of correctly reporting a presence:
+      p.rep[i,r] = p.repeat[genID[i],durID[i]]
+    }
+  }
+  for(g in 1:Ngen){
+    for(d in 1:2){
+      # Probability of reported presence given true presence = 1 - pr.abs.error
+      p.repeat[g,d] = 1 - pr.abs.err[g,d]
+      
+      # On logit scale, genus x duration prob abs error is expressed as baseline
+      # logit-scale genus-level abs error (reference = short duration), modified 
+      # by an effect (delta) for long-lived species:
+      logit(pr.abs.err[g,d]) = logit(pr.abs.error[g]) + delta*(d==2)
+      
+      # Keep track of prob abs error at group-level for each genus-duration group:
+      pr.abs.error.grp[g,d] = E.p.all[pathID[g],lifeID[g],d]
+    }
+    
+    # Prior for genus-level prob of false absence modeled hierarchically around 
+    # pathway and lifeform:
+    pr.abs.error[g] ~ dbeta(a.p[pathID[g],lifeID[g]],
+                            b.p[pathID[g],lifeID[g]])
+  }
+  
+  # Hierarchical priors for pathway-, duration-, lifeform-level parameters:
+  for(p in 1:2){
+    for(f in 1:2){
+      # Expected probability of absence error:
+      E.p[p,f] ~ dbeta(a.E, b.E)
+      # Precision-type parameter:
+      phi[p,f] ~ dgamma(a.phi,b.phi)
+      # Beta-distribution parameters:
+      a.p[p,f] = phi[p,f]*E.p[p,f]
+      b.p[p,f] = phi[p,f]*(1-E.p[p,f])
+      # Functional group level probability for short-lived:
+      E.p.all[p,f,1] = E.p[p,f]
+      # Functional group level probability for long-lived:
+      logit(E.p.all[p,f,2]) = logit(E.p[p,f]) + delta
+    }
+  }
+  # Prior for root nodes, with a.E and b.E truncated at 1:
+  a.E ~ dexp(0.1)T(1,)
+  b.E ~ dexp(0.1)T(1,)
+  a.phi ~ dexp(0.1)
+  b.phi ~ dexp(0.1)
+  # Prior for duration (long-lived) effect:
+  delta ~ dnorm(0,0.001)
+}
+
+```
+
+## Data description
+
+```{r}
+#| echo: FALSE
+#| warning: FALSE
+#| message: FALSE
+#| output: FALSE
+
+data <- readRDS(here("Cleaned_Data",
+                     "all_scpn_repeat_observations.RDS")) %>%
+  mutate(Pathway = case_when(str_detect(CurrentSpecies, "Oenothera") ~ "C3",
+                             TRUE ~ Pathway))
+```
+
+Right now, we are examining patterns using repeated surveys from the NPS I&M datasets from the Southern Colorado Plateau Network. In this network, a subset of survey quadrats are re-surveyed each year by two sets of observers.
+
+- Repeat data from 2018-2024
+
+- 17 EcoSites across 10 parks and monuments (AZRU, BAND, CHCU, GLCA, GRCA, MEVE, PEFO, PETR, WAKA, WUPA)
+
+- 764 total repeated quadrats with a nested quadrat design
+
+  - This means that data exist on presence-absence of species in each repeat survey AND the quadrat size it was observed in for each of the two repeat surveys (one of 0.01, 0.1, 1, 5, and 10m^2^)
+
+- 436 species (including "spp.") with repeat observations (out of 688 total species and spp. in dataset)
+
+  - 379 of the repeat species have a species-level ID (of 589 species in dataset with a species-level ID)
+
+- 239 genera with repeat observations (out of 334 total genera in dataset)
+
+### The dataset we have with lifeform, duration, and pathway information
+
+Of this dataset, some species and genera are missing information on their photosynthetic pathways or duration. As a result, our final dataset includes:
+
+- 413 species and spp. with repeat observations and data on lifeform, duration, and photosynthetic pathway (60% of all species; 95% of repeat observation species)
+
+- 220 genera with repeat observations and data on lifeform, duration, and photosynthetic pathways for species in that genera (66% of all genera; 92% of repeat observation genera)
+
+# Data subsets
+
+I set up a fully-factorial design where I subset the data into an increasing number of sampling years (n.years = 1 - 6) and increasing quadrat sizes (0.01 - 10m^2^). This resulted in 30 "datasets" representing anywhere from one year with small quadrats to 6 years with large quadrats.
+
+::: callout-important
+## Assigning quadrat sizes to repeat measurements
+
+I considered an observation to be within a specific quadrat size if one or more of the repeat observations documented observing that species in that quadrat size or a smaller quadrat size. If the plant was observed in the target quadrat size in one repeat measurement but in a larger one for the other repeat measurement, I considered the repeat measurement with the larger quadrat size to be a "non-detection" since at the target quadrat size, that plant was not detected.
+:::
+
+The "number of years" variable is really another way of saying "surveying more quadrats". The first thing we know is likely the case is that as you run smaller subsets of the full dataset, you'll have fewer of all genera with any repeat observations. We see this is true, and that at larger quadrat sizes, you actually see a slight decrease in the rate of accumulation of more genera with increased number of quadrats (linear mixed effects model of proportion by quadrat size crossed with number of quadrats with a random effect of EcoSite: marginal R^2^ = 0.19).
+
+```{r}
+#| echo: FALSE
+#| fig.cap: "Figure 1: The proportion of all genera in an EcoSite captured by repeated surveys as the number of quadrats surveyed (number of years) increases and by the size of the survey quadrats used to collect data."
+#| lightbox: TRUE
+
+
+knitr::include_graphics(here('Pictures',
+                             'num_genera_quadsz_quadnum.jpg'))
+```
+
+Here is this figure in a different way as a grid where the numbers in each cell represent the number of genera in that year number and quadrat size combo.
+
+```{r}
+#| echo: FALSE
+#| fig.cap: "Figure 2: The number of genera with repeat observations at every level of increasing numbers of years in the dataset and quadrat sizes."
+#| lightbox: TRUE
+
+
+knitr::include_graphics(here('Pictures',
+                             'years_quads_ngenera_tile.jpg'))
+```
+
+As you increase the number of years and quadrat size, you also see that you pick up the more "rare" species more frequently, in the following figure those more "rare" species are observed in a smaller proportion of quadrats. The upper limit (e.g., more common species) remains relatively consistent across years for a given quadrat size, and that upper limit is higher if you're picking up more species (larger quadrat sizes).
+
+```{r}
+#| echo: FALSE
+#| fig.cap: "Figure 3: The distribution of the 'rarity' of genera in each dataset represented by the proportion of total surveyed quadrats in which the genus is observed (smaller proportions are more 'rare' species)."
+#| lightbox: TRUE
+
+knitr::include_graphics(here('Pictures',
+                             'prop_genera_quadsz_nyears.jpg'))
+
+```
+
+::: callout-warning
+## Number of years at site or network level?
+
+Right now, I'm subsetting the data treating the entire sampling scheme as our "survey". So, the entire SCPN I&M dataset. What I mean by this is that the additional data come from each subsequent year of additional surveys - from 2018-2024. I'm not sure if this is appropriate, or if we should approach this in a "site-specific" starting point. What I mean is, even though the first year of all repeat surveys was 2018, this was only for one site, and it isn't until later in the sampling period (2021 and onward) that many sites have *any* repeat observations. I want to make sure that we're not conflating increased years of sampling with maybe differences among sites in terms of either species richness or detection probabilities of the species that are there, if that makes sense?
+
+Here's a quick plot:
+
+```{r}
+#| echo: FALSE
+#| fig.cap: "Box Figure 1: Number of species detected at sites relative the number of years each site was sampled."
+#| lightbox: TRUE
+
+knitr::include_graphics(here('Pictures',
+                             'richness_years.jpg'))
+```
+:::
+
+# Run the model on data subsets
+
+I ran the model on the datasets described above (subsetting years and quadrat sizes) and pulled out genus-level median detection error probabilities and credible interval widths for each genus in each model.
+
+::: callout-caution
+## Varying sample sizes in datasets!
+
+Each of the datasets for the combination of a number of years and a quadrat size resulted in a different dataset size that represented, in all but the "complete" case, a subset of genera and durations. I have put the range of values for the number of genera-duration estimates in each dataset for each number of years, but every "dot" on the graph represents a different number.
+:::
+
+```{r}
+#| echo: FALSE
+#| fig.cap: "Figure 4: Median genus-duration detection error probabilities (A and B) and detection error credible intervals (C and D) across a range of sampling years and quadrat sizes. A and C represent all genera in the dataset (numbers vary by year and quadrat size); B and D represent the 49 genera that have values across all models. Data are the median and 95% credible interval of the genus-duration median detection error or credible interval width values."
+#| lightbox: TRUE
+
+knitr::include_graphics(here('Pictures',
+                             'medcideterror_allsharedgenera_byyearquadsize.jpg'))
+```
+
+I'm not really sure what to make of this - generally, across all genera and shared genera, it seems like for large quadrat sizes (1m^2^ and greater), detection errors don't change all that much as you add more years. For the smaller quadrat sizes, maybe there's an increase in detection error for both the total dataset and just the genera that were modeled across all data subsets? Credible interval widths tend to do what we expect them to - they decrease with the number of years, except for maybe some weird stuff happening at the smallest quadrat size? And it seems like all quadrat sizes greater than 0.01 m^2^ have similar credible intervals for all genera and shared genera (though, recall, larger quadrat sizes give you more genera). And, these quadrat sizes don't see a super steep decline in credible interval widths.
+
+```{r}
+#| echo: FALSE
+#| fig.cap: "Figure 5: Changes in median detection error (A) and credible interval widths (B) for the 49 genera that have estimates across all models. The dashed line is at 0 and values greater than 0 mean that detection error or credible interval width increased with the addition of another year of data; values less than 0 mean that detection error or credible interval widths decreased with the addition of another year of data."
+#| lightbox: TRUE
+
+knitr::include_graphics(here("Pictures", 
+                             'deltadetandci_sharedgenera_byyearquadsize.jpg'))
+```
+
+Detection errors got bigger for genera in the two smallest quadrats with the addition of a second year of data, and then decrease again with the addition of a third year. There's something funny happening with the 4th to 5th years of data where all genera seem to have increased detection errors. Otherwise, change in detection error tends to hover around zero. Credible intervals shrink more with the addition of 2 and 3 years of data, with the strongest effects being in the smallest quadrat sizes. At quadrat sizes of 1m^2^ and greater, credible intervals continue to shrink up to 6 years of data collection, though the biggest jump seems to be between years 1 and 3.
+
+# Genera coverage
+
+I was also curious to explore how much more sampling would need to happen to detect all the genera in the community, so I ran a rarefaction curve for each quadrat size.
+
+```{r}
+#| echo: FALSE
+#| fig.cap: "Figure 6: Estimation of how much of the community has been sampled at each of the five quadrat sizes with increasing numbers of quadrats (years) sampled. Solid lines represent observed genera accumulation with the total number of genera observed in each quadrat size represented by the point. The dotted lines represent an extrapolation of how many more genera each sampling size would accumulate over a set of additional sampling units. The dashed vertical lines represent the number of quadrats sampled at each of 1-6 total sampling years (mean and se). The lower dashed horizontal line represents the total number of genera ever observed across all SCPN sites (n = 334)."
+#| lightbox: TRUE
+
+knitr::include_graphics(here("Pictures", 
+                             'rarefaction_byquadsz.jpg'))
+```
+
+What these tell me is that with current sampling intensity, those last \~100 genera may never be detected in these repeat observation quadrats.
+
+# Next steps and outstanding questions
+
+- Address the issue presented above about how to deal with the addition of more years of data - given that right now I'm just treating the years as "2018", "2019", etc and adding data accordingly, rather than taking this at a site-level as starting for "year 1 for site 1", "year 1 for site 2", if those are different.
+
+- Linking some of the patterns to overall species rarity - I'm guessing those last genera we may never have are just really patchy or rare? Maybe there's a way to link the species we have to rarity, or is this useful?
+
+- Run this type of approach on Emily's data - do we see strong effects of additional years? Do we see similar estimates for shared genera across these upland sites and Emily's GC riparian sites?

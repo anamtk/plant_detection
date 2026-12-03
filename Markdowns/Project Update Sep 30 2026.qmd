@@ -1,0 +1,229 @@
+---
+title: "Plant Detection Project Meeting"
+format: html
+editor: visual
+toc: TRUE
+date: today
+author: 'Ana Miller-ter Kuile'
+embed-resources: TRUE
+---
+
+```{r}
+#| echo: FALSE
+#| warning: FALSE
+#| message: FALSE
+
+
+# Load packages, here and tidyverse for coding ease, 
+package.list <- c("here", "tidyverse",
+                  'lubridate')
+
+
+## Installing them if they aren't already on the computer
+new.packages <- package.list[!(package.list %in% 
+                                 installed.packages()[,"Package"])]
+if(length(new.packages)) install.packages(new.packages)
+
+## And loading them
+for(i in package.list){library(i, character.only = T)}
+```
+
+# Motivation
+
+For this project, we are interested in estimating detection error of genera of plants in the National Park Service (NPS) I&M data from Southern Colorado Plateau Network (SCPN), linking detection error to aspects of plant traits, taxonomy, and survey conditions. Linking detection error to plant traits and survey conditions could help us extend to other systems and species.
+
+1.  How is detection error shaped by plant taxonomy, traits, or survey conditions?
+2.  (Maybe) how much repeat data do you need to get good estimates for detection error?
+
+## Model description
+
+This model relies on repeated observations of a subset of quadrats from the SCPN I&M sites. The model is formulated such that we are only examining detection error for plants we "know" are there, based on the assumption that a plant is present if it was observed in at least one of the two repeat surveys.
+
+The model estimates genus-level probabilities of detection error (broken up by duration - "long" and "short"-lived) which are modeled hierarchically around genus-level detection probabilities, that then are hierarchically modeled around pathway and lifeform-level estimates of detection error. Right now, the model only contains information on taxonomic hierarchies and doesn't include covariates that might shape detection related to traits or survey conditions.
+
+```{r}
+#| eval: FALSE
+
+## Baseline model for repeated observations from all SCPN sites; 
+## detection error params vary by genus, no covariates included.
+## Needs data for: y.repeat, Nerror, Ngen, Nrep, 
+##    genID, durID, pathID, lifeID
+## Needs inits for root nodes: a.E, b.E, a.phi, b.phi, delta, 
+##    Not root nodes: E.p, phi, pr.abs.error
+## Model developed by Kiona Ogle
+
+## Use 2 classes/categories for duration: short-lived (annuals + some biennials) 
+## and long-lived (perennials + some biennials). 
+## There are so few biennial species, making it challenging to estimate "biennial"
+## effects separately. So, durID = 1 (short-lived) and 2 (long-lived).
+## Genera are nested in pathway x lifeform, and include a separate
+## duration effect (since many genera contain species with different durations).
+## Include duration effect as an effect that modifies the genus effect since
+## some genera support species of both duration classes.
+
+model{
+  # Bernoulli model for repeated observations, to inform detection error 
+  # (false absence rate), pr.abs.error
+  for(i in 1:Nerror){
+    # Repeated observations filtered to observations where "truth" is assumed to 
+    # be "present"
+    for(r in 1:Nrep){
+      # Likelihood for repeat observations
+      y.repeat[i,r] ~ dbern(p.repeat[genID[i],durID[i]])
+      # Replicated data for model fit evaluation
+      y.rep[i,r] ~ dbern(p.repeat[genID[i],durID[i]])
+      # Predicted observation-level probability of correctly reporting a presence:
+      p.rep[i,r] = p.repeat[genID[i],durID[i]]
+    }
+  }
+  for(g in 1:Ngen){
+    for(d in 1:2){
+      # Probability of reported presence given true presence = 1 - pr.abs.error
+      p.repeat[g,d] = 1 - pr.abs.err[g,d]
+      
+      # On logit scale, genus x duration prob abs error is expressed as baseline
+      # logit-scale genus-level abs error (reference = short duration), modified 
+      # by an effect (delta) for long-lived species:
+      logit(pr.abs.err[g,d]) = logit(pr.abs.error[g]) + delta*(d==2)
+      
+      # Keep track of prob abs error at group-level for each genus-duration group:
+      pr.abs.error.grp[g,d] = E.p.all[pathID[g],lifeID[g],d]
+    }
+    
+    # Prior for genus-level prob of false absence modeled hierarchically around 
+    # pathway and lifeform:
+    pr.abs.error[g] ~ dbeta(a.p[pathID[g],lifeID[g]],
+                            b.p[pathID[g],lifeID[g]])
+  }
+  
+  # Hierarchical priors for pathway-, duration-, lifeform-level parameters:
+  for(p in 1:2){
+    for(f in 1:2){
+      # Expected probability of absence error:
+      E.p[p,f] ~ dbeta(a.E, b.E)
+      # Precision-type parameter:
+      phi[p,f] ~ dgamma(a.phi,b.phi)
+      # Beta-distribution parameters:
+      a.p[p,f] = phi[p,f]*E.p[p,f]
+      b.p[p,f] = phi[p,f]*(1-E.p[p,f])
+      # Functional group level probability for short-lived:
+      E.p.all[p,f,1] = E.p[p,f]
+      # Functional group level probability for long-lived:
+      logit(E.p.all[p,f,2]) = logit(E.p[p,f]) + delta
+    }
+  }
+  # Prior for root nodes, with a.E and b.E truncated at 1:
+  a.E ~ dexp(0.1)T(1,)
+  b.E ~ dexp(0.1)T(1,)
+  a.phi ~ dexp(0.1)
+  b.phi ~ dexp(0.1)
+  # Prior for duration (long-lived) effect:
+  delta ~ dnorm(0,0.001)
+}
+
+```
+
+## Data description
+
+```{r}
+#| echo: FALSE
+#| warning: FALSE
+#| message: FALSE
+#| output: FALSE
+
+source(here("Code",
+            'data_prep',
+            '01_prep_repeat_obs_allsppsites.R'))
+
+```
+
+- Repeat data from 2018-2024
+
+- 17 EcoSites across 10 parks and monuments (AZRU, BAND, CHCU, GLCA, GRCA, MEVE, PEFO, PETR, WAKA, WUPA)
+
+- 764 total repeated quadrats (all quadrat sizes)
+
+- 436 species (including "spp.") with repeat observations (out of 688 total species and spp. in dataset)
+
+  - 379 of the repeat species have a species-level ID (of 589 species in dataset with a species-level ID)
+
+- 239 genera with repeat observations (out of 334 total genera in dataset)
+
+Most species in the dataset with repeat observations have information on both lifeform and duration.
+
+```{r, fig.cap="Figure 1: Number of species in SCPN dataset across lifeforms. NA lifeform corresponds to morphospecies identified as 'Genus spp.' in the dataset."}
+#| echo: FALSE
+
+dat4 %>%
+  distinct(CurrentSpecies, Lifeform) %>%
+  group_by(Lifeform) %>%
+  tally() %>%
+  ggplot(aes(x = Lifeform, y = n)) +
+  geom_bar(stat = "identity") +
+  labs(y = "Number of species")
+
+```
+
+```{r, fig.cap="Figure 2: Number of species in SCPN dataset across durations. NA duration corresponds to morphospecies identified as 'Genus spp.' in the dataset."}
+#| echo: FALSE
+
+
+dat4 %>%
+  distinct(CurrentSpecies, Duration) %>%
+  group_by(Duration) %>%
+  tally()%>%
+  ggplot(aes(x = Duration, y = n)) +
+  geom_bar(stat = "identity") +
+  labs(y = "Number of species")
+```
+
+However, more species are missing their photosynthetic pathways
+
+```{r, fig.cap="Figure 3: Photosynthetic pathways for the species in the repeated observation dataset."}
+#| echo: FALSE
+
+rep_sp_path %>%
+  group_by(Pathway) %>%
+  tally() %>%
+  ggplot(aes(x = Pathway, y = n)) +
+  geom_bar(stat = "identity") +
+  labs(y = "Number of species")
+
+```
+
+# Test model run
+
+I ran the current version of the model with all species with the necessary information (pathway, lifeform, and duration). For now, these include forbs and grasses only. I set all biennials to "long-lived" for now, but I know we might need to reconsider that.
+
+```{r, fig.cap="Figure 4: Genus-level detection errors, with higher values being increased probability of a false absence. Data represent posterior median and 95% BCI values."}
+#| echo: FALSE
+#| lightbox: TRUE
+
+knitr::include_graphics(here('Pictures',
+                             'Genus_Detection_Errors.jpg'))
+
+```
+
+In the current simple version of the model, genus-level detection errors range from 0.06 \[0.04, 0.08\] (long-lived species in the genus *Hilaria*) to 0.20 \[0.14, 0.28\] (short-lived species in the genus *Linum*). Short-lived species generally have higher detection errors (difference parameter between short-lived and long-lived, $\delta$ = -0.05 \[-0.23, 0.15\]).
+
+```{r, fig.cap="Figure 5: Lifeform and pathway-level detection errors. Data represent posterior median and 95% BCI values."}
+#| echo: FALSE
+#| 
+knitr::include_graphics(here('Pictures',
+                             'LifePath_Detection_Errors.jpg'))
+```
+
+At the lifeform and pathway level, C4 species have lower levels of detection error than C3 species.
+
+# Need to do
+
+1.  Make sure photosynthetic pathways are correct
+2.  Add pathways for the rest of the species (134/239; \~56% missing right now in full repeat observation dataset)
+3.  Correct durations for all species
+4.  Add covariates at the species, genus, pathway/lifeform, and/or survey level
+
+# Questions
+
+1.  How do we add in covariates for traits and/or survey conditions? (e.g., by removing taxonomic hierarchy, adding covariates at multiple levels (e.g., the observation, the species, the genus, the group)?
+
+2.  Which traits/other variables are important and can we easily summarize?

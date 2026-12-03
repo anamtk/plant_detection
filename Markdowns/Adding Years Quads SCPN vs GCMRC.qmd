@@ -1,0 +1,16 @@
+---
+title: "Comparing SCPN and GCMRC detection errors"
+format: html
+editor: visual
+toc: TRUE
+date: today
+author: 'Ana Miller-ter Kuile'
+embed-resources: TRUE
+---
+
+## Motivation
+
+The motivation for this document is to compare patterns in detection error across SCPN and GCMRC datasets and to compare these dataset to each other.
+
+1.  Do patterns of additional years of data look similar for these datasets?
+2.  Do these datasets share similar estimates of detection error across all genera and shared genera?
