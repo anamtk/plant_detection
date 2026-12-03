@@ -44,7 +44,7 @@ model{
       #logit(pr.abs.err[g,d,f]) = (logit(pr.abs.error[g]) + delta[d,l])*keep[g,d,f]
         ## KO: If want to use the "keep" option so you can track pr abs errors for observed combos, 
         ## could track pr.abs.track:
-        pr.abs.track[g,d,f] = pr.abs.err[g,d,f]
+        pr.abs.track[g,d,f] = pr.abs.err[g,d,f]*keep[g,d,f]
     }
     }
     # Prior for genus-level prob of false absence
