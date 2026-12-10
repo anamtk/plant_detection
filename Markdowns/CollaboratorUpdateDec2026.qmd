@@ -29,35 +29,35 @@ for(i in package.list){library(i, character.only = T)}
 
 # Project overview
 
-This document is intended to update collaborators on projects on the NSF grant "Assessing drivers of vegetation change across landscapes of the western USA" using National Park Service Inventory and Monitoring and Grand Canyon Monitoring and Research Center understory plant datasets. Each of the sections below highlights the progress and next steps for each project. The projects include:
+This document is intended to update collaborators on projects funded under our NPS agreement and via our recent NSF grant on "Assessing drivers of vegetation change across landscapes of the western USA" using National Park Service Inventory and Monitoring and Grand Canyon Monitoring and Research Center understory plant datasets. Each of the sections below highlights the progress and next steps for each project, including 1-2 example figures. The projects include:
 
 1.  **Statistical modeling of species occurrence data generated from complex vegetation monitoring designs** (Project Lead: Kiona Ogle)
-2.  **Moisture conditions and drought memory differentially impact the occurrence of C3/C4 grasses across semi-arid grasslands in the western US** (Project Lead: Eva Deegan)
+2.  **Moisture conditions and drought memory differentially impact the occurrence of C3/C4 grasses across semi-arid grasslands in the western USA** (Project Lead: Eva Deegan)
 3.  **Quantifying detection error in plant community surveys** (Project Lead: Ana Miller-ter Kuile)
-4.  **Climate drivers of common plant occurrence across the western USA** (Project Lead: Eva Deegan)
+4.  **Indentifying important drivers of common plant occurrence or abundance across the western USA** (Project Lead: Eva Deegan)
 5.  **Examining important temporal scales of SPEI across common plant species in the western USA** (Project Lead: Indigo Wulfhorst)
 
 A timeline of all these projects is at the bottom of this document.
 
 ## 1. Statistical models of species occurrence
 
-For this project, we wanted to develop a flexible modeling approach for multi-species plant survey datasets that vary in their sampling protocols and that accounts for detection error.
+For this project, we aimed to develop a flexible modeling approach for multi-species plant survey datasets that vary in their sampling protocols and that accounts for detection error.
 
-- Kiona led writing of this manuscript last year, which develops a novel model that incorporates detection error and sampling area in multi-species models of climate effects on plants
+- Kiona led writing of this manuscript last year, which develops a novel model that incorporates detection error and sampling area into hierarchical, multi-species models of climate effects on plants.
 
-- We applied this model to SCPN data and nested quadrat sampling for this initial output
+- We applied this model to a subset of SCPN sites and nested quadrat sampling for this initial output.
 
-- Kiona submitted this paper on October 2, 2026 to Methods in Ecology and Evolution and it is being reviewed
+- Kiona submitted this paper on October 2, 2026 to Methods in Ecology and Evolution and it is being reviewed.
 
 #### Next steps
 
-- We intend to extend the model to LPI datasets from other networks in the next output on this project (spring/summer 2027)
+- We intend to extend the model to LPI datasets from other networks, starting in 2027 (spring/summer 2027).
 
-- This model will form the foundation for community ecology explorations of climate drivers across networks (winter/spring 2028)
+- This model will form the foundation for community ecology explorations of climate drivers across networks (winter/spring 2028).
 
 ```{r}
 #| echo: FALSE
-#| fig.cap: "Figure 1: Functional group-level estimates of different climate drivers of plant presence across five sites in SCPN."
+#| fig.cap: "Figure 1: Functional group-level estimates of different climate drivers of plant presence across five sites in SCPN. The darker a cell, the stronger the effect (magenta cells denote negative effects; green denotes positive effects)."
 
 knitr::include_graphics(here('Pictures',
                              'fall26_collabupdate',
@@ -65,13 +65,13 @@ knitr::include_graphics(here('Pictures',
 
 ```
 
-## 2. Moisture conditions and legacies for C3/C4 grasses
+## 2. Moisture conditions and their legacies for C3/C4 grasses
 
-For this project, we are interested in examining how species respond to drought and how species traits (e.g., photosynthetic pathway) mediate drought responses and their legacies.
+For this project, we are interested in examining how different grass species respond to key drought metrics, and how species traits (e.g., photosynthetic pathway) mediate drought responses and their time-scale of influence or legacy effects.
 
-- Eva has written a draft of this project (her 1st chapter paper), currently titled "Moisture conditions and drought memory differentially impact the occurrence of C3/C4 grasses across semi-arid grasslands in the western USA" for submission to Global Change Biology
-- This manuscript summarized results from our hierarchical Bayesian model which looks at climate drivers of dominant, native, perennial, grass species in the SODN and NCPN networks and lagged, memory effects
-- We sent the draft to all the co-authors on November 10th requesting high-level feedback by December 1st
+- Eva has written a draft of this project (her 1st chapter paper), currently titled "Moisture conditions and drought memory differentially impact the occurrence of C3/C4 grasses across semi-arid grasslands in the western USA" for submission to Global Change Biology.
+- This manuscript summarizes results from our hierarchical Bayesian model that quantifies climate drivers and their time-scales of influence on dominant, native, perennial, grass species in the SODN and NCPN networks.
+- We sent a draft of this paper to all the co-authors on November 10th requesting high-level feedback by December 1st.
 
 #### Next steps
 
@@ -79,7 +79,7 @@ For this project, we are interested in examining how species respond to drought 
 
 ```{r}
 #| echo: FALSE
-#| fig.cap: "Figure 2: Different models run for different species at different sites and their convergence."
+#| fig.cap: "Figure 2: Different models run for different species at different sites and their convergence status (filled black symbols denote models that did not converge; colored cells denote models that successfully converged, and the color denotes with models converged."
 
 knitr::include_graphics(here('Pictures',
                              'fall26_collabupdate',
@@ -97,17 +97,17 @@ knitr::include_graphics(here('Pictures',
 
 ## 3. Quantifying detection error
 
-For this project, we want to extend detection error models that Kiona developed for project 1 (above). In that project and the literature, it has become increasingly evident that detection error influences even expected occupancy for sessile organisms like plants. We are leveraging multiple datasets collected by I&M and GCMRC that involve data collection on the same quadrats by different observers in the same year.
+For this project, we aim to extend the detection error models that Kiona developed for project 1 (above). Both project 1 and the literature provide increasing evidence that detection error influences our understanding of true/laten cover and occupancy for sessile organisms like plants (the importance of accounting for detection error has historically been emphasized in wildlife studies). We are leveraging multiple datasets collected by the NPS I&M and GCMRC networks that involve data collection on the same quadrats by different observers in the same year.
 
-- Ana extended the detection error model developed by Kiona for project 1. to include all repeat observation data from SCPN, GCMRC, and Emily's other work (or is it GCMRC?). This model currently estimates genus-level detection errors
+- Ana extended the detection error model developed by Kiona (project 1) to include all repeat observation data from SCPN and GCMRC (GCMRC via Emily provides two unique datasets). This model currently estimates genus-level detection errors.
 
-- This fall, Ana developed a manuscript outline exploring how detection error varies 1. across these datasets (SCPN/GCMRC), 2. across years, with increasing quadrat size (SCPN), and with increasing number of observers (GCMRC), and 3. when examining species- versus genus-level detection error
+- This fall, Ana developed a manuscript outline exploring how detection error varies 1.) across these datasets (SCPN/GCMRC), 2.) across years, with increasing quadrat size (SCPN) and/or with increasing number of observers (GCMRC), and 3.) when estimating and comparing species- versus genus-level detection errors.
 
 #### Next steps
 
-- Ana intends to wrap up analyses for this project by January and start writing the manuscript for submission (spring 2027)
+- Ana intends to wrap up analyses for this project by end of January 2027 and prepare a manuscript for submission (spring 2027).
 
-- We also will expand this model to include covariates that could shape detection, including site conditions, plant traits, and survey conditions (summer 2027)
+- We also will expand this model to include covariates that could shape detection, including site conditions, plant traits, and survey conditions (summer 2027). Extension of the model to include such covariates will lead to an additional manuscript.
 
 ```{r}
 #| echo: FALSE
@@ -119,18 +119,18 @@ knitr::include_graphics(here('Pictures',
 
 ```{r}
 #| echo: FALSE
-#| fig.cap: "Figure 5: Additional years and increasing quadrat sizes increase the number of genera with data in the SCPN dataset."
+#| fig.cap: "Figure 5: Obtaining repeat observations for additional years and increasing quadrat sizes increase the number of genera represented in the SCPN dataset."
 
 knitr::include_graphics(here('Pictures',
                              'years_quads_ngenera_tile.jpg'))
 ```
 
-## 4. Climate and plants
+## 4. Important drivers of plant occurrence, cover, or abundance
 
-For this project, Eva intends to extend some of the concepts from her first chapter for more species, networks, and potential drivers of species occurrence. She plans to use random forest models, which allow us to use a wide suite of potential covariates, including local topography and environmental variables (soil, etc.), community density and competition metrics, and climate variables included lagged effects.
+For this project, Eva intends to extend some of the concepts from her first chapter for more species, networks, and potential drivers of species occurrence. She is using random forest models to help identify the more important drivers of species occurrence or cover; random forest models allow us to evaluate the influence of a wide suite of potential covariates, including local topography and environmental variables (soil, etc.), community density and competition metrics, and climate variables (both concurrent and lagged effects).
 
 - For Eva's 2nd dissertation chapter, she plans to perform a random forest analysis to examine broad scale patterns in drivers of common grass and forb species occurrence across CHDN, SODN, SCPN, NCPN, and ROMN.
-- Eva has compiled a list of common species from each network (see [species selection workflow](#workflow)) and covariate data from several sources, and has run some preliminary versions of this analysis.
+- Eva has compiled a list of common species from each network (see [species selection workflow](#workflow)) and covariate data from several sources, and has run some preliminary random forest analyses.
 
 #### Next steps
 
@@ -138,7 +138,7 @@ For this project, Eva intends to extend some of the concepts from her first chap
 
 ```{r}
 #| echo: FALSE
-#| fig.cap: "Figure 6: Example results for 6 species examining the top drivers of presence across sites where those plants occur. Drivers are colored by broad category (location/topography, soil, climate/weather, and vegetation)."
+#| fig.cap: "Figure 6: Example random forest results for 4 species illustrating the top drivers of presence across sites where those plants occur. Drivers are colored by broad category (location/topography, soil, climate/weather, and vegetation attributes)."
 
 knitr::include_graphics(here('Pictures',
                              'fall26_collabupdate',
@@ -147,19 +147,19 @@ knitr::include_graphics(here('Pictures',
 
 ## 5. SPEI timescales
 
-In this project, we are examining the growing interest in new drought indices for describing patterns of plant presence and abundance. We are exploring SPEI (Standardized Precipitation-Evapotransporation Index) that measures water deficit (negative values) or surplus (positive values) over multiple timescales (e.g., months to years).
+Over the past decade, SPEI (Standardized Precipitation-Evapotransporation Index) has emerged as a useful metric for quantifying plant and ecosystem responses to drought. In this project, we are examining the potential for SPEI to explain patterns of plant presence and abundance. In general, SPEI provides a quantiative measure of water deficit (negative values) or surplus (positive values) over multiple timescales (e.g., months to years).
 
-- In the Spring of 2026, Eva and Ana hired an Interns to Scholars (NAU funded undergraduate research program, I2S) undergraduate student, Indigo Wulfhurst, to investigate SPEI (Standardized Precipitation Evaporation Index) as a useful drought metric for predicting plant species occurrence in the I&M network.
-- Indigo has learned new skills, including coding in R, using GitHub, and presenting a poster in the Undergraduate Symposium. Her project has involved writing a literature review on how SPEI has been used in grassland studies, which included a meta-analysis of the most useful relative time-scales.
-- This semester she has run GLMs for over 100 common species in the SCPN network to determine the best SPEI time scale for predicting occurrence.
+- In the spring of 2026, Eva and Ana hired an Interns to Scholars (NAU funded undergraduate research program, I2S) undergraduate student, Indigo Wulfhurst, to investigate SPEI as a useful drought metric for predicting plant species occurrence in the I&M network.
+- Indigo has learned new skills, including literature reviewing, coding in R, using GitHub, and presenting a poster in the Undergraduate Symposium. Her project started with a focused literature review on how SPEI has been used in grassland studies, which included a meta-analysis of the most useful relative time-scales.
+- This semester, she has run GLMs for over 100 common species in the SCPN network to determine the best SPEI time scale for predicting occurrence.
 
 #### Next steps
 
-- This project has been approved by I2S for continued funding in the spring semester, and we hope to write a short manuscript with her results.
+- This project has been approved by I2S for continued funding in the spring 2027 semester, and we hope to write a short manuscript with her results.
 
 ```{r}
 #| echo: FALSE
-#| fig.cap: "Figure 7: The number of studies using SPEI as a drought metric through the last decade. Most studies were remote-sensing, though the use of SPEI for field studies has gained attention in the last few years."
+#| fig.cap: "Figure 7: The number of studies using SPEI as a drought metric over the past decade. Most studies were using SPEI in combination with remotely sensed metrics of grassland function or productivity; though, the use of SPEI in combination with ground-based field studies has gained attention in the last few years."
 
 knitr::include_graphics(here('Pictures',
                              'fall26_collabupdate',
@@ -168,7 +168,7 @@ knitr::include_graphics(here('Pictures',
 
 ```{r}
 #| echo: FALSE
-#| fig.cap: "Figure 8: SPEI timescales and directions of effects across a sample set of species. More species respond at longer (12-24 month) timescales to drought. More effects correspond to higher presence with wetter previous conditions; dry conditions over the past 2 years meant greater presence of some plants."
+#| fig.cap: "Figure 8: SPEI timescales and directions of effects across a sample set of species. More species respond to drought over  longer (12-24 month) timescales. More effects correspond to higher presence with wetter preceding conditions; dry conditions over the past 2 years were often associated with greater presence of some plant species."
 
 knitr::include_graphics(here('Pictures',
                              'fall26_collabupdate',
@@ -177,16 +177,16 @@ knitr::include_graphics(here('Pictures',
 
 # Bonus - species selection workflow {#workflow}
 
-Prompted by needs for the random forest analysis, Eva has produced a reproducible and flexible workflow to choose species to analyze from each network.
+Prompted by needs for the random forest analysis, Eva is producing a reproducible and flexible workflow for choosing species to analyze from each network.
 
-- Eva wrote functions in R to summarize species data that are specialized for the data structure of each network (CHDN/SODN, NCPN, SCPN, ROMN). The user can specify which networks species they want to look at, the method of pulling the most abundant species (count/proportion), whether they want to include genus level species, and if they want to ensure any species are manually added to the list.
-  - For count, the species are ordered by most to least observations and the top (number is user specified) species are pulled.
-  - For proportion, the number of sample events where the species are present are averaged out of all possible sample events, and a threshold is specified (must be present in 10% of sample events for example).
-- Species that are listed as most abundant at each site can also be cross-listed (with separate functions) at other sites to include data for the entire species range across networks.
+- Eva wrote functions in R that are specialized for the data structure of each network (CHDN/SODN, NCPN, SCPN, ROMN) to summarize species data. The user can specify which network's species they want to explore, the method of pulling the most abundant species (e.g., count or proportion), whether they want to include "genus-level species" (reported as spp.), and if they want to manually add particular species to the list.
+  - For count, the species are ordered by most to least observations, and the top (number is user specified) species are pulled.
+  - For proportion, the number of sample events where the species are present are averaged out of all possible sample events, and a threshold is specified (e.g., must be present in 10% of sample events for example).
+- Species that are listed as most abundant at each site can also be cross-listed (with separate functions) at other sites to include data for that species from all networks.
 
 #### Next steps
 
-- We intend for this workflow to be useful for collaborators in the future, possibly turning it into an R shiny app or other tool interface. Below is an example of the top 10 species from each site, crosslisted with other sites, that we intend to use for our random forest analysis.
+- We intend for this workflow to be useful for collaborators, possibly turning it into an R shiny app or other tool interface. Below is an example of the top 10 species from each site, crosslisted with other sites, that we intend to use for our random forest analysis.
 
 ```{r}
 #| echo: FALSE
@@ -211,7 +211,7 @@ datatable(data,
 
 # Timeline and next year
 
-Here's a timeline of objectives for projects outlined above
+Here's a timeline of objectives for projects outlined above:
 
 ```{r}
 #| echo: FALSE
