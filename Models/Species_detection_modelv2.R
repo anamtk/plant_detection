@@ -1,8 +1,10 @@
 ## Species model for repeated observations from plant surveys; 
 ## detection error params vary by species, no covariates included.
 
-## Needs data for: y.repeat, Nerror, Nrep, Ntaxa, Nlife, Ngen
+## Needs data for: y.repeat, Nerror, Nrep, Nspp, Ntaxa, Nlife, Ngen
 ##    taxaID, durID, lifeID, keep, to_species
+## need to order data so that to-species IDs are first, and then
+## all other taxa (spp. id) are after
 ## Needs inits for root nodes: a.p, b.p, delta, 
 ##    Not root nodes to track: pr.abs.err, E.p.all, E.p
 
@@ -48,37 +50,38 @@ model{
     }
   }
   
-  for(s in 1:Ntaxa){ #for all taxa, including spp
-    ## KO: I think this loop should only loop through species (e.g., 1:Nspp), where
-    ## 1:Nspp are all unique species, and (Npp+1):Ntaxa are all the "spp" taxa. 
-    ## E.g., something seems off here because logit.pr.abs.error[s] is used directly 
-    ## above (line 42).
+  #have to order data by whether id to species or not
+  for(s in 1:Nspp){ #for species with a species ID
     logit.pr.abs.error[s] ~ dnorm(logit.pr.abs.err.genus[genID[s]], tau.genus)
-    pr.abs.error.species[s] = ilogit(logit.pr.abs.error[s])
+    pr.abs.error[s] = ilogit(logit.pr.abs.error[s])
+  }
+
+  for(s in (Nspp+1):Ntaxa){ #for species without a species ID
+    pr.abs.error[s] <- pr.abs.err.genus[genID[s]]
   }
   
-  #make sure this is right - this way I won't have to order species in order of whether they have
-  #a species ID or not this way
-  for(s in 1:Ntaxa){ #set pr.abs.error to be for the genus level if just spp.
-    ## KO: Just want to make I understand what's going on here. If to_species = 1, then 
-    ## this means that taxa s is at the species level, otherwise, was reported at 
-    ## genus level (spp.), right? See my note above (around line 53); I think we
-    ## need to use this kind of ifelse code to define logit.pr.abs.error, as it's this
-    ## term that is being directly used in the logistic model on line 42. And,
-    ## pr.abs.error.genus is never defined, so confused as to why this model works.
-    pr.abs.error[s] <- ifelse(to_species[s] == 1, 
-                              pr.abs.error.species[s], 
-                              pr.abs.error.genus[genID[s]])
-  }
-  
-  #THIS IS WAY #2 where I have to order data by whether id to species or not
-  # for(s in 1:Nspp){ #for species with a species ID
+  #THIS way is currently broken
+  # for(s in 1:Ntaxa){ #for all taxa, including spp
+  #   ## KO: I think this loop should only loop through species (e.g., 1:Nspp), where
+  #   ## 1:Nspp are all unique species, and (Npp+1):Ntaxa are all the "spp" taxa. 
+  #   ## E.g., something seems off here because logit.pr.abs.error[s] is used directly 
+  #   ## above (line 42).
   #   logit.pr.abs.error[s] ~ dnorm(logit.pr.abs.err.genus[genID[s]], tau.genus)
-  #   pr.abs.error[s] = ilogit(logit.pr.abs.error[s])
+  #   pr.abs.error.species[s] = ilogit(logit.pr.abs.error[s])
   # }
-  # 
-  # for(s in (Nspp+1):Ntaxa){ #for species without a species ID
-  #   pr.abs.error[s] <- pr.abs.err.genus[genID[s]]
+  
+  # #make sure this is right - this way I won't have to order species in order of whether they have
+  # #a species ID or not this way
+  # for(s in 1:Ntaxa){ #set pr.abs.error to be for the genus level if just spp.
+  #   ## KO: Just want to make I understand what's going on here. If to_species = 1, then 
+  #   ## this means that taxa s is at the species level, otherwise, was reported at 
+  #   ## genus level (spp.), right? See my note above (around line 53); I think we
+  #   ## need to use this kind of ifelse code to define logit.pr.abs.error, as it's this
+  #   ## term that is being directly used in the logistic model on line 42. And,
+  #   ## pr.abs.error.genus is never defined, so confused as to why this model works.
+  #   pr.abs.error[s] <- ifelse(to_species[s] == 1, 
+  #                             pr.abs.error.species[s], 
+  #                             pr.abs.error.genus[genID[s]])
   # }
   
   # Prior for genus-level prob of false absence modeled hierarchically around 

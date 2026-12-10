@@ -1,0 +1,1506 @@
+"","CurrentSpecies","number_of_observations","level","tag","site","Duration","Lifeform","Pathway"
+"1","Hilaria jamesii",275,"species","most_abundant, manual_soi, cross_listed","AZRU_A","perennial","graminoid","c4"
+"2","Salsola tragus",241,"species","most_abundant, cross_listed","AZRU_A","annual","forb","c4"
+"3","Bromus tectorum",161,"species","most_abundant, manual_soi, cross_listed","AZRU_A","annual","graminoid","c3"
+"4","Euphorbia spp.",111,"genus","most_abundant, cross_listed","AZRU_A","annual","forb","c4"
+"5","Chaetopappa ericoides",108,"species","most_abundant, cross_listed","AZRU_A","perennial","forb","c3"
+"6","Halogeton glomeratus",104,"species","most_abundant","AZRU_A","annual","forb","c4"
+"7","Sphaeralcea spp.",102,"genus","most_abundant, cross_listed","AZRU_A","perennial","forb","c3"
+"8","Descurainia pinnata",100,"species","most_abundant, cross_listed","AZRU_A","annual","forb","c3"
+"9","Sporobolus spp.",95,"genus","most_abundant, manual_soi, cross_listed","AZRU_A","perennial","graminoid","c4"
+"10","Erodium cicutarium",94,"species","most_abundant","AZRU_A","annual","forb","c3"
+"11","Elymus elymoides",87,"species","most_abundant, cross_listed","AZRU_A","perennial","graminoid","c3"
+"12","Aristida purpurea",86,"species","most_abundant, cross_listed","AZRU_A","perennial","graminoid","c4"
+"13","Achnatherum hymenoides",76,"species","most_abundant, cross_listed","AZRU_A","perennial","graminoid","c3"
+"14","Munroa squarrosa",61,"species","most_abundant, cross_listed","AZRU_A","annual","graminoid","c4"
+"15","Lappula occidentalis",58,"species","most_abundant, cross_listed","AZRU_A","annual","forb","c3"
+"16","Bouteloua gracilis",7,"species","cross_listed","AZRU_A","perennial","graminoid","c4"
+"17","Chenopodium spp.",11,"genus","cross_listed","AZRU_A","annual","forb","c3"
+"18","Plantago patagonica",1,"species","cross_listed","AZRU_A","annual","forb","c3"
+"19","Cryptantha spp.",27,"genus","cross_listed","AZRU_A","annual","forb","c3"
+"20","Vulpia octoflora",4,"species","cross_listed","AZRU_A","annual","graminoid","c3"
+"21","Hesperostipa comata",13,"species","cross_listed","AZRU_A","perennial","graminoid","c3"
+"22","Dieteria canescens",1,"species","cross_listed","AZRU_A","annual","forb","c3"
+"23","Mentzelia multiflora",22,"species","cross_listed","AZRU_A","perennial","forb","c3"
+"24","Packera multilobata",28,"species","cross_listed","AZRU_A","perennial","forb",NA
+"25","Boechera spp.",23,"genus","cross_listed","AZRU_A","perennial","forb","c3"
+"26","Penstemon spp.",3,"genus","cross_listed","AZRU_A","perennial","forb","c3"
+"27","Astragalus spp.",38,"genus","cross_listed","AZRU_A","perennial","forb","c3"
+"28","Streptanthus cordatus",3,"species","cross_listed","AZRU_A","biennial","forb",NA
+"29","Bouteloua barbata",1,"species","cross_listed","AZRU_A","annual","graminoid","c4"
+"30","Kallstroemia parviflora",8,"species","cross_listed","AZRU_A","annual","forb","c4"
+"31","Evolvulus nuttallianus",5,"species","cross_listed","AZRU_A","perennial","forb","c3"
+"32","Dasyochloa pulchella",2,"species","cross_listed","AZRU_A","perennial","graminoid","c4"
+"33","Euphorbia fendleri",51,"species","cross_listed","AZRU_A","perennial","forb","c4"
+"34","Erioneuron pilosum",4,"species","cross_listed","AZRU_A","perennial","graminoid",NA
+"35","Stephanomeria pauciflora",16,"species","cross_listed","AZRU_A","perennial","forb",NA
+"36","Carex spp.",1315,"genus","most_abundant, cross_listed","BAND_M","perennial","graminoid","c3"
+"37","Bromus spp.",1153,"genus","most_abundant, cross_listed","BAND_M","perennial","graminoid","c3"
+"38","Lathyrus lanszwertii",1015,"species","most_abundant","BAND_M","perennial","forb","c3"
+"39","Poa pratensis",853,"species","most_abundant, cross_listed","BAND_M","perennial","graminoid","c3"
+"40","Koeleria macrantha",843,"species","most_abundant, cross_listed","BAND_M","perennial","graminoid","c3"
+"41","Taraxacum officinale",815,"species","most_abundant","BAND_M","perennial","forb","c3"
+"42","Achillea millefolium",801,"species","most_abundant, cross_listed","BAND_M","perennial","forb",NA
+"43","Fragaria virginiana",700,"species","most_abundant, cross_listed","BAND_M","perennial","forb",NA
+"44","Vicia americana",672,"species","most_abundant, cross_listed","BAND_M","perennial","forb",NA
+"45","Elymus elymoides",553,"species","most_abundant, cross_listed","BAND_M","perennial","graminoid","c3"
+"46","Erigeron spp.",529,"genus","most_abundant","BAND_M","annual","forb","c3"
+"47","Campanula rotundifolia",516,"species","most_abundant","BAND_M","perennial","forb",NA
+"48","Festuca thurberi",496,"species","most_abundant","BAND_M","perennial","graminoid","c3"
+"49","Poa fendleriana",472,"species","most_abundant, cross_listed","BAND_M","perennial","graminoid","c3"
+"50","Senecio wootonii",408,"species","most_abundant","BAND_M","perennial","forb",NA
+"51","Bromus tectorum",2,"species","cross_listed","BAND_M","annual","graminoid","c3"
+"52","Chenopodium spp.",3,"genus","cross_listed","BAND_M","annual","forb","c3"
+"53","Dysphania graveolens",2,"species","cross_listed","BAND_M","annual","forb","c4"
+"54","Amaranthus spp.",1,"genus","cross_listed","BAND_M","annual","forb","c4"
+"55","Verbascum thapsus",54,"species","cross_listed","BAND_M","biennial","forb",NA
+"56","Heterotheca villosa",5,"species","cross_listed","BAND_M","perennial","forb",NA
+"57","Muhlenbergia montana",94,"species","cross_listed","BAND_M","perennial","graminoid",NA
+"58","Muhlenbergia tricholepis",6,"species","cross_listed","BAND_M","perennial","graminoid",NA
+"59","Goodyera oblongifolia",22,"species","cross_listed","BAND_M","perennial","forb","c3"
+"60","Pseudostellaria jamesiana",21,"species","cross_listed","BAND_M","perennial","forb",NA
+"61","Antennaria parvifolia",351,"species","cross_listed","BAND_M","perennial","forb",NA
+"62","Oreochrysum parryi",210,"species","cross_listed","BAND_M","perennial","forb",NA
+"63","Hieracium fendleri",177,"species","cross_listed","BAND_M","perennial","forb",NA
+"64","Draba cuneifolia",2,"species","cross_listed","BAND_M","annual","forb","c3"
+"65","Boechera spp.",20,"genus","cross_listed","BAND_M","perennial","forb","c3"
+"66","Penstemon barbatus",18,"species","cross_listed","BAND_M","perennial","forb",NA
+"67","Penstemon linarioides",2,"species","cross_listed","BAND_M","perennial","forb","c3"
+"68","Lupinus spp.",2,"genus","cross_listed","BAND_M","annual","forb","c3"
+"69","Erigeron flagellaris",44,"species","cross_listed","BAND_M","perennial","forb",NA
+"70","Chenopodium leptophyllum",4,"species","cross_listed","BAND_M","annual","forb","c3"
+"71","Muhlenbergia spp.",1,"genus","cross_listed","BAND_M","perennial","graminoid","c4"
+"72","Artemisia ludoviciana",55,"species","cross_listed","BAND_M","perennial","forb","c3"
+"73","Tragopogon dubius",55,"species","cross_listed","BAND_M","biennial","forb","c3"
+"74","Bouteloua gracilis",1984,"species","most_abundant, cross_listed","BAND_P","perennial","graminoid","c4"
+"75","Elymus elymoides",1833,"species","most_abundant, cross_listed","BAND_P","perennial","graminoid","c3"
+"76","Amauriopsis dissecta",1708,"species","most_abundant, cross_listed","BAND_P","perennial","forb","c3"
+"77","Chenopodium spp.",1239,"genus","most_abundant, cross_listed","BAND_P","annual","forb","c3"
+"78","Euphorbia spp.",1078,"genus","most_abundant, cross_listed","BAND_P","annual","forb","c4"
+"79","Bromus tectorum",928,"species","most_abundant, cross_listed","BAND_P","annual","graminoid","c3"
+"80","Artemisia campestris",843,"species","most_abundant","BAND_P","perennial","forb",NA
+"81","Lotus wrightii",773,"species","most_abundant, cross_listed","BAND_P","perennial","forb","c3"
+"82","Mentzelia spp.",555,"genus","most_abundant, cross_listed","BAND_P","perennial","forb","c3"
+"83","Sporobolus spp.",546,"genus","most_abundant, cross_listed","BAND_P","perennial","graminoid","c4"
+"84","Dysphania graveolens",542,"species","most_abundant, cross_listed","BAND_P","annual","forb","c4"
+"85","Amaranthus spp.",532,"genus","most_abundant, cross_listed","BAND_P","annual","forb","c4"
+"86","Artemisia carruthii",502,"species","most_abundant, cross_listed","BAND_P","perennial","forb",NA
+"87","Poa fendleriana",482,"species","most_abundant, cross_listed","BAND_P","perennial","graminoid","c3"
+"88","Verbascum thapsus",475,"species","most_abundant","BAND_P","biennial","forb",NA
+"89","Hilaria jamesii",119,"species","cross_listed","BAND_P","perennial","graminoid","c4"
+"90","Salsola tragus",14,"species","cross_listed","BAND_P","annual","forb","c4"
+"91","Chaetopappa ericoides",12,"species","cross_listed","BAND_P","perennial","forb","c3"
+"92","Sphaeralcea spp.",16,"genus","cross_listed","BAND_P","perennial","forb","c3"
+"93","Descurainia pinnata",157,"species","cross_listed","BAND_P","annual","forb","c3"
+"94","Erodium cicutarium",10,"species","cross_listed","BAND_P","annual","forb","c3"
+"95","Aristida purpurea",205,"species","cross_listed","BAND_P","perennial","graminoid","c4"
+"96","Achnatherum hymenoides",28,"species","cross_listed","BAND_P","perennial","graminoid","c3"
+"97","Munroa squarrosa",27,"species","cross_listed","BAND_P","annual","graminoid","c4"
+"98","Lappula occidentalis",366,"species","cross_listed","BAND_P","annual","forb","c3"
+"99","Carex spp.",4,"genus","cross_listed","BAND_P","perennial","graminoid","c3"
+"100","Koeleria macrantha",118,"species","cross_listed","BAND_P","perennial","graminoid","c3"
+"101","Taraxacum officinale",3,"species","cross_listed","BAND_P","perennial","forb","c3"
+"102","Erigeron spp.",2,"genus","cross_listed","BAND_P","annual","forb","c3"
+"103","Plantago patagonica",32,"species","cross_listed","BAND_P","annual","forb","c3"
+"104","Cryptantha spp.",27,"genus","cross_listed","BAND_P","annual","forb","c3"
+"105","Vulpia octoflora",90,"species","cross_listed","BAND_P","annual","graminoid","c3"
+"106","Hesperostipa comata",41,"species","cross_listed","BAND_P","perennial","graminoid","c3"
+"107","Bouteloua curtipendula",13,"species","cross_listed","BAND_P","perennial","graminoid","c4"
+"108","Schizachyrium scoparium",100,"species","cross_listed","BAND_P","perennial","graminoid",NA
+"109","Heterotheca villosa",213,"species","cross_listed","BAND_P","perennial","forb",NA
+"110","Muhlenbergia montana",113,"species","cross_listed","BAND_P","perennial","graminoid",NA
+"111","Lupinus kingii",144,"species","cross_listed","BAND_P","annual","forb",NA
+"112","Erigeron divergens",408,"species","cross_listed","BAND_P","perennial","forb","c3"
+"113","Muhlenbergia tricholepis",3,"species","cross_listed","BAND_P","perennial","graminoid",NA
+"114","Hymenopappus filifolius",161,"species","cross_listed","BAND_P","perennial","forb","c3"
+"115","Antennaria parvifolia",1,"species","cross_listed","BAND_P","perennial","forb",NA
+"116","Nama dichotoma",426,"species","cross_listed","BAND_P","annual","forb","c3"
+"117","Boechera spp.",29,"genus","cross_listed","BAND_P","perennial","forb","c3"
+"118","Penstemon spp.",81,"genus","cross_listed","BAND_P","perennial","forb","c3"
+"119","Eriogonum racemosum",21,"species","cross_listed","BAND_P","perennial","forb","c3"
+"120","Polygonum sawatchense",23,"species","cross_listed","BAND_P","annual","forb","c3"
+"121","Cordylanthus wrightii",125,"species","cross_listed","BAND_P","annual","forb","c3"
+"122","Astragalus spp.",15,"genus","cross_listed","BAND_P","perennial","forb","c3"
+"123","Dieteria spp.",136,"genus","cross_listed","BAND_P","perennial","forb","c3"
+"124","Streptanthus cordatus",39,"species","cross_listed","BAND_P","biennial","forb",NA
+"125","Hesperidanthus linearifolius",63,"species","cross_listed","BAND_P","perennial","forb",NA
+"126","Bouteloua barbata",21,"species","cross_listed","BAND_P","annual","graminoid","c4"
+"127","Oenothera spp.",2,"genus","cross_listed","BAND_P","perennial","forb","c4"
+"128","Ipomopsis longiflora",325,"species","cross_listed","BAND_P","annual","forb","c3"
+"129","Bouteloua eriopoda",117,"species","cross_listed","BAND_P","perennial","graminoid","c4"
+"130","Euphorbia exstipulata",1,"species","cross_listed","BAND_P","annual","forb",NA
+"131","Xanthisma gracile",22,"species","cross_listed","BAND_P","annual","forb","c3"
+"132","Erigeron flagellaris",42,"species","cross_listed","BAND_P","perennial","forb",NA
+"133","Mentzelia albicaulis",52,"species","cross_listed","BAND_P","annual","forb","c3"
+"134","Euphorbia fendleri",112,"species","cross_listed","BAND_P","perennial","forb","c4"
+"135","Phacelia spp.",5,"genus","cross_listed","BAND_P","annual","forb","c3"
+"136","Cryptantha crassisepala",10,"species","cross_listed","BAND_P","annual","forb","c3"
+"137","Aristida havardii",2,"species","cross_listed","BAND_P","perennial","graminoid","c4"
+"138","Muhlenbergia alopecuroides",95,"species","cross_listed","BAND_P","perennial","graminoid",NA
+"139","Heliomeris multiflora",32,"species","cross_listed","BAND_P","perennial","forb","c3"
+"140","Aristida divaricata",2,"species","cross_listed","BAND_P","perennial","graminoid","c4"
+"141","Artemisia ludoviciana",204,"species","cross_listed","BAND_P","perennial","forb","c3"
+"142","Menodora scabra",4,"species","cross_listed","BAND_P","perennial","forb","c3"
+"143","Stephanomeria pauciflora",49,"species","cross_listed","BAND_P","perennial","forb",NA
+"144","Tragopogon dubius",86,"species","cross_listed","BAND_P","biennial","forb","c3"
+"145","Melilotus officinalis",4,"species","cross_listed","BAND_P","annual","forb",NA
+"146","Hilaria jamesii",2199,"species","most_abundant, manual_soi, cross_listed","CHCU_S","perennial","graminoid","c4"
+"147","Bouteloua gracilis",2052,"species","most_abundant, manual_soi, cross_listed","CHCU_S","perennial","graminoid","c4"
+"148","Sporobolus spp.",1860,"genus","most_abundant, manual_soi, cross_listed","CHCU_S","perennial","graminoid","c4"
+"149","Achnatherum hymenoides",1479,"species","most_abundant, manual_soi, cross_listed","CHCU_S","perennial","graminoid","c3"
+"150","Sphaeralcea spp.",1104,"genus","most_abundant, cross_listed","CHCU_S","perennial","forb","c3"
+"151","Plantago patagonica",1054,"species","most_abundant, cross_listed","CHCU_S","annual","forb","c3"
+"152","Descurainia pinnata",951,"species","most_abundant, cross_listed","CHCU_S","annual","forb","c3"
+"153","Cryptantha spp.",733,"genus","most_abundant, cross_listed","CHCU_S","annual","forb","c3"
+"154","Lappula occidentalis",604,"species","most_abundant, cross_listed","CHCU_S","annual","forb","c3"
+"155","Chenopodium spp.",574,"genus","most_abundant, cross_listed","CHCU_S","annual","forb","c3"
+"156","Elymus elymoides",556,"species","most_abundant, cross_listed","CHCU_S","perennial","graminoid","c3"
+"157","Chaetopappa ericoides",535,"species","most_abundant, cross_listed","CHCU_S","perennial","forb","c3"
+"158","Munroa squarrosa",369,"species","most_abundant, cross_listed","CHCU_S","annual","graminoid","c4"
+"159","Vulpia octoflora",345,"species","most_abundant, cross_listed","CHCU_S","annual","graminoid","c3"
+"160","Euphorbia spp.",321,"genus","most_abundant, cross_listed","CHCU_S","annual","forb","c4"
+"161","Hesperostipa comata",167,"species","manual_soi, cross_listed","CHCU_S","perennial","graminoid","c3"
+"162","Salsola tragus",320,"species","cross_listed","CHCU_S","annual","forb","c4"
+"163","Bromus tectorum",33,"species","cross_listed","CHCU_S","annual","graminoid","c3"
+"164","Aristida purpurea",243,"species","cross_listed","CHCU_S","perennial","graminoid","c4"
+"165","Erigeron spp.",3,"genus","cross_listed","CHCU_S","annual","forb","c3"
+"166","Amaranthus spp.",2,"genus","cross_listed","CHCU_S","annual","forb","c4"
+"167","Heterotheca villosa",1,"species","cross_listed","CHCU_S","perennial","forb",NA
+"168","Dieteria canescens",44,"species","cross_listed","CHCU_S","annual","forb","c3"
+"169","Hymenopappus filifolius",2,"species","cross_listed","CHCU_S","perennial","forb","c3"
+"170","Nama dichotoma",3,"species","cross_listed","CHCU_S","annual","forb","c3"
+"171","Boechera spp.",1,"genus","cross_listed","CHCU_S","perennial","forb","c3"
+"172","Penstemon spp.",7,"genus","cross_listed","CHCU_S","perennial","forb","c3"
+"173","Astragalus spp.",105,"genus","cross_listed","CHCU_S","perennial","forb","c3"
+"174","Comandra umbellata",9,"species","cross_listed","CHCU_S","perennial","forb","c3"
+"175","Bouteloua barbata",6,"species","cross_listed","CHCU_S","annual","graminoid","c4"
+"176","Sporobolus coromandelianus",1,"species","cross_listed","CHCU_S","annual","graminoid","c4"
+"177","Townsendia annua",292,"species","cross_listed","CHCU_S","annual","forb","c3"
+"178","Oenothera spp.",310,"genus","cross_listed","CHCU_S","perennial","forb","c4"
+"179","Rumex hymenosepalus",53,"species","cross_listed","CHCU_S","perennial","forb","c3"
+"180","Evolvulus nuttallianus",1,"species","cross_listed","CHCU_S","perennial","forb","c3"
+"181","Mentzelia albicaulis",18,"species","cross_listed","CHCU_S","annual","forb","c3"
+"182","Stephanomeria spp.",27,"genus","cross_listed","CHCU_S","perennial","forb","c3"
+"183","Euphorbia fendleri",5,"species","cross_listed","CHCU_S","perennial","forb","c4"
+"184","Phacelia spp.",190,"genus","cross_listed","CHCU_S","annual","forb","c3"
+"185","Muhlenbergia pungens",10,"species","cross_listed","CHCU_S","perennial","graminoid","c4"
+"186","Muhlenbergia torreyi",222,"species","cross_listed","CHCU_S","perennial","graminoid","c4"
+"187","Bouteloua gracilis",44,"species","most_abundant, cross_listed","ELMA_M","perennial","graminoid","c4"
+"188","Amauriopsis dissecta",41,"species","most_abundant, cross_listed","ELMA_M","perennial","forb","c3"
+"189","Elymus elymoides",40,"species","most_abundant, cross_listed","ELMA_M","perennial","graminoid","c3"
+"190","Artemisia carruthii",37,"species","most_abundant, cross_listed","ELMA_M","perennial","forb",NA
+"191","Lotus wrightii",36,"species","most_abundant, cross_listed","ELMA_M","perennial","forb","c3"
+"192","Bouteloua curtipendula",33,"species","most_abundant, cross_listed","ELMA_M","perennial","graminoid","c4"
+"193","Schizachyrium scoparium",32,"species","most_abundant, cross_listed","ELMA_M","perennial","graminoid",NA
+"194","Carex spp.",25,"genus","most_abundant, cross_listed","ELMA_M","perennial","graminoid","c3"
+"195","Heterotheca villosa",25,"species","most_abundant, cross_listed","ELMA_M","perennial","forb",NA
+"196","Muhlenbergia montana",24,"species","most_abundant, cross_listed","ELMA_M","perennial","graminoid",NA
+"197","Chaetopappa ericoides",20,"species","most_abundant, cross_listed","ELMA_M","perennial","forb","c3"
+"198","Glandularia bipinnatifida",20,"species","most_abundant","ELMA_M","annual","forb",NA
+"199","Lupinus kingii",16,"species","most_abundant","ELMA_M","annual","forb",NA
+"200","Erigeron divergens",15,"species","most_abundant, cross_listed","ELMA_M","perennial","forb","c3"
+"201","Muhlenbergia tricholepis",14,"species","most_abundant","ELMA_M","perennial","graminoid",NA
+"202","Sphaeralcea spp.",1,"genus","cross_listed","ELMA_M","perennial","forb","c3"
+"203","Descurainia pinnata",6,"species","cross_listed","ELMA_M","annual","forb","c3"
+"204","Aristida purpurea",3,"species","cross_listed","ELMA_M","perennial","graminoid","c4"
+"205","Lappula occidentalis",1,"species","cross_listed","ELMA_M","annual","forb","c3"
+"206","Koeleria macrantha",8,"species","cross_listed","ELMA_M","perennial","graminoid","c3"
+"207","Erigeron spp.",2,"genus","cross_listed","ELMA_M","annual","forb","c3"
+"208","Poa fendleriana",14,"species","cross_listed","ELMA_M","perennial","graminoid","c3"
+"209","Chenopodium spp.",3,"genus","cross_listed","ELMA_M","annual","forb","c3"
+"210","Artemisia campestris",2,"species","cross_listed","ELMA_M","perennial","forb",NA
+"211","Dysphania graveolens",2,"species","cross_listed","ELMA_M","annual","forb","c4"
+"212","Verbascum thapsus",5,"species","cross_listed","ELMA_M","biennial","forb",NA
+"213","Plantago patagonica",1,"species","cross_listed","ELMA_M","annual","forb","c3"
+"214","Cryptantha spp.",1,"genus","cross_listed","ELMA_M","annual","forb","c3"
+"215","Boechera spp.",4,"genus","cross_listed","ELMA_M","perennial","forb","c3"
+"216","Penstemon spp.",12,"genus","cross_listed","ELMA_M","perennial","forb","c3"
+"217","Polygonum sawatchense",7,"species","cross_listed","ELMA_M","annual","forb","c3"
+"218","Astragalus spp.",5,"genus","cross_listed","ELMA_M","perennial","forb","c3"
+"219","Hesperidanthus linearifolius",5,"species","cross_listed","ELMA_M","perennial","forb",NA
+"220","Erigeron flagellaris",13,"species","cross_listed","ELMA_M","perennial","forb",NA
+"221","Bouteloua hirsuta",2,"species","cross_listed","ELMA_M","perennial","graminoid","c4"
+"222","Muhlenbergia alopecuroides",3,"species","cross_listed","ELMA_M","perennial","graminoid",NA
+"223","Heliomeris multiflora",3,"species","cross_listed","ELMA_M","perennial","forb","c3"
+"224","Schismus barbatus",692,"species","most_abundant, manual_soi, cross_listed","GLCA_B","annual","graminoid","c3"
+"225","Sporobolus spp.",687,"genus","most_abundant, manual_soi, cross_listed","GLCA_B","perennial","graminoid","c4"
+"226","Abronia fragrans",537,"species","most_abundant","GLCA_B","perennial","forb","c3"
+"227","Stephanomeria exigua",507,"species","most_abundant, cross_listed","GLCA_B","annual","forb","c3"
+"228","Achnatherum hymenoides",481,"species","most_abundant, cross_listed","GLCA_B","perennial","graminoid","c3"
+"229","Sphaeralcea spp.",450,"genus","most_abundant, cross_listed","GLCA_B","perennial","forb","c3"
+"230","Vulpia octoflora",403,"species","most_abundant, cross_listed","GLCA_B","annual","graminoid","c3"
+"231","Cryptantha angustifolia",383,"species","most_abundant, cross_listed","GLCA_B","annual","forb","c3"
+"232","Linum aristatum",373,"species","most_abundant, cross_listed","GLCA_B","annual","forb","c3"
+"233","Dieteria canescens",369,"species","most_abundant","GLCA_B","annual","forb","c3"
+"234","Salsola tragus",343,"species","most_abundant, cross_listed","GLCA_B","annual","forb","c4"
+"235","Erigeron bellidiastrum",315,"species","most_abundant, cross_listed","GLCA_B","annual","forb","c3"
+"236","Hymenopappus filifolius",311,"species","most_abundant, cross_listed","GLCA_B","perennial","forb","c3"
+"237","Chaenactis stevioides",303,"species","most_abundant, cross_listed","GLCA_B","annual","forb","c3"
+"238","Bromus tectorum",276,"species","most_abundant, cross_listed","GLCA_B","annual","graminoid","c3"
+"239","Hesperostipa comata",1,"species","manual_soi, cross_listed","GLCA_B","perennial","graminoid","c3"
+"240","Hilaria jamesii",139,"species","cross_listed","GLCA_B","perennial","graminoid","c4"
+"241","Euphorbia spp.",13,"genus","cross_listed","GLCA_B","annual","forb","c4"
+"242","Descurainia pinnata",28,"species","cross_listed","GLCA_B","annual","forb","c3"
+"243","Aristida purpurea",3,"species","cross_listed","GLCA_B","perennial","graminoid","c4"
+"244","Munroa squarrosa",11,"species","cross_listed","GLCA_B","annual","graminoid","c4"
+"245","Amauriopsis dissecta",1,"species","cross_listed","GLCA_B","perennial","forb","c3"
+"246","Plantago patagonica",115,"species","cross_listed","GLCA_B","annual","forb","c3"
+"247","Cryptantha spp.",4,"genus","cross_listed","GLCA_B","annual","forb","c3"
+"248","Ipomopsis gunnisonii",219,"species","cross_listed","GLCA_B","annual","forb","c3"
+"249","Oenothera pallida",265,"species","cross_listed","GLCA_B","perennial","forb","c3"
+"250","Euphorbia parryi",110,"species","cross_listed","GLCA_B","annual","forb","c4"
+"251","Mentzelia multiflora",70,"species","cross_listed","GLCA_B","perennial","forb","c3"
+"252","Ambrosia acanthicarpa",231,"species","cross_listed","GLCA_B","annual","forb","c3"
+"253","Cryptantha micrantha",88,"species","cross_listed","GLCA_B","annual","forb","c3"
+"254","Psoralidium junceum",87,"species","cross_listed","GLCA_B","perennial","forb","c3"
+"255","Lupinus pusillus",273,"species","cross_listed","GLCA_B","annual","forb","c3"
+"256","Streptanthella longirostris",113,"species","cross_listed","GLCA_B","annual","forb","c3"
+"257","Cryptantha circumscissa",42,"species","cross_listed","GLCA_B","annual","forb","c3"
+"258","Cordylanthus wrightii",97,"species","cross_listed","GLCA_B","annual","forb","c3"
+"259","Astragalus spp.",162,"genus","cross_listed","GLCA_B","perennial","forb","c3"
+"260","Bouteloua barbata",130,"species","cross_listed","GLCA_B","annual","graminoid","c4"
+"261","Sporobolus coromandelianus",2,"species","cross_listed","GLCA_B","annual","graminoid","c4"
+"262","Townsendia annua",18,"species","cross_listed","GLCA_B","annual","forb","c3"
+"263","Rumex hymenosepalus",3,"species","cross_listed","GLCA_B","perennial","forb","c3"
+"264","Mentzelia albicaulis",88,"species","cross_listed","GLCA_B","annual","forb","c3"
+"265","Dasyochloa pulchella",5,"species","cross_listed","GLCA_B","perennial","graminoid","c4"
+"266","Cryptantha crassisepala",58,"species","cross_listed","GLCA_B","annual","forb","c3"
+"267","Bromus rubens",16,"species","cross_listed","GLCA_B","annual","graminoid","c3"
+"268","Sporobolus spp.",881,"genus","most_abundant, manual_soi, cross_listed","GLCA_H","perennial","graminoid","c4"
+"269","Stephanomeria exigua",669,"species","most_abundant, cross_listed","GLCA_H","annual","forb","c3"
+"270","Plantago patagonica",577,"species","most_abundant, cross_listed","GLCA_H","annual","forb","c3"
+"271","Ipomopsis gunnisonii",554,"species","most_abundant","GLCA_H","annual","forb","c3"
+"272","Achnatherum hymenoides",512,"species","most_abundant, cross_listed","GLCA_H","perennial","graminoid","c3"
+"273","Vulpia octoflora",484,"species","most_abundant, cross_listed","GLCA_H","annual","graminoid","c3"
+"274","Chaenactis stevioides",398,"species","most_abundant, cross_listed","GLCA_H","annual","forb","c3"
+"275","Sphaeralcea spp.",382,"genus","most_abundant, cross_listed","GLCA_H","perennial","forb","c3"
+"276","Cryptantha angustifolia",381,"species","most_abundant, cross_listed","GLCA_H","annual","forb","c3"
+"277","Hymenopappus filifolius",345,"species","most_abundant, cross_listed","GLCA_H","perennial","forb","c3"
+"278","Oenothera pallida",266,"species","most_abundant, cross_listed","GLCA_H","perennial","forb","c3"
+"279","Euphorbia parryi",246,"species","most_abundant","GLCA_H","annual","forb","c4"
+"280","Linum aristatum",222,"species","most_abundant, cross_listed","GLCA_H","annual","forb","c3"
+"281","Mentzelia multiflora",170,"species","most_abundant","GLCA_H","perennial","forb","c3"
+"282","Erigeron bellidiastrum",153,"species","most_abundant, cross_listed","GLCA_H","annual","forb","c3"
+"283","Schismus barbatus",66,"species","manual_soi, cross_listed","GLCA_H","annual","graminoid","c3"
+"284","Hilaria jamesii",53,"species","cross_listed","GLCA_H","perennial","graminoid","c4"
+"285","Salsola tragus",83,"species","cross_listed","GLCA_H","annual","forb","c4"
+"286","Bromus tectorum",103,"species","cross_listed","GLCA_H","annual","graminoid","c3"
+"287","Euphorbia spp.",23,"genus","cross_listed","GLCA_H","annual","forb","c4"
+"288","Chaetopappa ericoides",1,"species","cross_listed","GLCA_H","perennial","forb","c3"
+"289","Descurainia pinnata",26,"species","cross_listed","GLCA_H","annual","forb","c3"
+"290","Munroa squarrosa",40,"species","cross_listed","GLCA_H","annual","graminoid","c4"
+"291","Lappula occidentalis",14,"species","cross_listed","GLCA_H","annual","forb","c3"
+"292","Cryptantha spp.",107,"genus","cross_listed","GLCA_H","annual","forb","c3"
+"293","Abronia fragrans",100,"species","cross_listed","GLCA_H","perennial","forb","c3"
+"294","Dieteria canescens",11,"species","cross_listed","GLCA_H","annual","forb","c3"
+"295","Ambrosia acanthicarpa",26,"species","cross_listed","GLCA_H","annual","forb","c3"
+"296","Cryptantha micrantha",121,"species","cross_listed","GLCA_H","annual","forb","c3"
+"297","Lupinus pusillus",100,"species","cross_listed","GLCA_H","annual","forb","c3"
+"298","Streptanthella longirostris",15,"species","cross_listed","GLCA_H","annual","forb","c3"
+"299","Cryptantha circumscissa",58,"species","cross_listed","GLCA_H","annual","forb","c3"
+"300","Cordylanthus wrightii",111,"species","cross_listed","GLCA_H","annual","forb","c3"
+"301","Astragalus spp.",15,"genus","cross_listed","GLCA_H","perennial","forb","c3"
+"302","Comandra umbellata",17,"species","cross_listed","GLCA_H","perennial","forb","c3"
+"303","Bouteloua barbata",28,"species","cross_listed","GLCA_H","annual","graminoid","c4"
+"304","Rumex hymenosepalus",32,"species","cross_listed","GLCA_H","perennial","forb","c3"
+"305","Mentzelia albicaulis",32,"species","cross_listed","GLCA_H","annual","forb","c3"
+"306","Cryptantha crassisepala",98,"species","cross_listed","GLCA_H","annual","forb","c3"
+"307","Muhlenbergia pungens",9,"species","cross_listed","GLCA_H","perennial","graminoid","c4"
+"308","Bromus rubens",5,"species","cross_listed","GLCA_H","annual","graminoid","c3"
+"309","Amsonia tomentosa",6,"species","cross_listed","GLCA_H","perennial","forb","c3"
+"310","Sporobolus spp.",520,"genus","most_abundant, manual_soi, cross_listed","GLCA_P","perennial","graminoid","c4"
+"311","Achnatherum hymenoides",470,"species","most_abundant, cross_listed","GLCA_P","perennial","graminoid","c3"
+"312","Vulpia octoflora",462,"species","most_abundant, cross_listed","GLCA_P","annual","graminoid","c3"
+"313","Sphaeralcea spp.",390,"genus","most_abundant, cross_listed","GLCA_P","perennial","forb","c3"
+"314","Ambrosia acanthicarpa",314,"species","most_abundant","GLCA_P","annual","forb","c3"
+"315","Cryptantha micrantha",260,"species","most_abundant","GLCA_P","annual","forb","c3"
+"316","Plantago patagonica",242,"species","most_abundant, cross_listed","GLCA_P","annual","forb","c3"
+"317","Psoralidium junceum",233,"species","most_abundant","GLCA_P","perennial","forb","c3"
+"318","Cryptantha angustifolia",195,"species","most_abundant, cross_listed","GLCA_P","annual","forb","c3"
+"319","Salsola tragus",190,"species","most_abundant, cross_listed","GLCA_P","annual","forb","c4"
+"320","Schismus barbatus",189,"species","most_abundant, manual_soi, cross_listed","GLCA_P","annual","graminoid","c3"
+"321","Oenothera pallida",161,"species","most_abundant, cross_listed","GLCA_P","perennial","forb","c3"
+"322","Lupinus pusillus",152,"species","most_abundant, cross_listed","GLCA_P","annual","forb","c3"
+"323","Streptanthella longirostris",152,"species","most_abundant, cross_listed","GLCA_P","annual","forb","c3"
+"324","Cryptantha circumscissa",137,"species","most_abundant","GLCA_P","annual","forb","c3"
+"325","Hesperostipa comata",7,"species","manual_soi, cross_listed","GLCA_P","perennial","graminoid","c3"
+"326","Hilaria jamesii",56,"species","cross_listed","GLCA_P","perennial","graminoid","c4"
+"327","Bromus tectorum",5,"species","cross_listed","GLCA_P","annual","graminoid","c3"
+"328","Euphorbia spp.",7,"genus","cross_listed","GLCA_P","annual","forb","c4"
+"329","Chaetopappa ericoides",1,"species","cross_listed","GLCA_P","perennial","forb","c3"
+"330","Descurainia pinnata",76,"species","cross_listed","GLCA_P","annual","forb","c3"
+"331","Munroa squarrosa",20,"species","cross_listed","GLCA_P","annual","graminoid","c4"
+"332","Lappula occidentalis",25,"species","cross_listed","GLCA_P","annual","forb","c3"
+"333","Cryptantha spp.",24,"genus","cross_listed","GLCA_P","annual","forb","c3"
+"334","Abronia fragrans",67,"species","cross_listed","GLCA_P","perennial","forb","c3"
+"335","Stephanomeria exigua",77,"species","cross_listed","GLCA_P","annual","forb","c3"
+"336","Linum aristatum",130,"species","cross_listed","GLCA_P","annual","forb","c3"
+"337","Dieteria canescens",76,"species","cross_listed","GLCA_P","annual","forb","c3"
+"338","Erigeron bellidiastrum",37,"species","cross_listed","GLCA_P","annual","forb","c3"
+"339","Hymenopappus filifolius",68,"species","cross_listed","GLCA_P","perennial","forb","c3"
+"340","Chaenactis stevioides",76,"species","cross_listed","GLCA_P","annual","forb","c3"
+"341","Ipomopsis gunnisonii",96,"species","cross_listed","GLCA_P","annual","forb","c3"
+"342","Euphorbia parryi",7,"species","cross_listed","GLCA_P","annual","forb","c4"
+"343","Mentzelia multiflora",9,"species","cross_listed","GLCA_P","perennial","forb","c3"
+"344","Draba cuneifolia",1,"species","cross_listed","GLCA_P","annual","forb","c3"
+"345","Astragalus spp.",23,"genus","cross_listed","GLCA_P","perennial","forb","c3"
+"346","Bouteloua barbata",36,"species","cross_listed","GLCA_P","annual","graminoid","c4"
+"347","Townsendia annua",1,"species","cross_listed","GLCA_P","annual","forb","c3"
+"348","Bouteloua eriopoda",2,"species","cross_listed","GLCA_P","perennial","graminoid","c4"
+"349","Rumex hymenosepalus",65,"species","cross_listed","GLCA_P","perennial","forb","c3"
+"350","Evolvulus nuttallianus",116,"species","cross_listed","GLCA_P","perennial","forb","c3"
+"351","Mentzelia albicaulis",63,"species","cross_listed","GLCA_P","annual","forb","c3"
+"352","Stephanomeria spp.",2,"genus","cross_listed","GLCA_P","perennial","forb","c3"
+"353","Cryptantha crassisepala",7,"species","cross_listed","GLCA_P","annual","forb","c3"
+"354","Muhlenbergia pungens",9,"species","cross_listed","GLCA_P","perennial","graminoid","c4"
+"355","Bromus rubens",16,"species","cross_listed","GLCA_P","annual","graminoid","c3"
+"356","Sporobolus flexuosus",1,"species","cross_listed","GLCA_P","perennial","graminoid","c4"
+"357","Carex spp.",3012,"genus","most_abundant, cross_listed","GRCA_M","perennial","graminoid","c3"
+"358","Bromus spp.",1256,"genus","most_abundant, cross_listed","GRCA_M","perennial","graminoid","c3"
+"359","Pedicularis centranthera",1236,"species","most_abundant, cross_listed","GRCA_M","perennial","forb","c3"
+"360","Poa fendleriana",1226,"species","most_abundant, cross_listed","GRCA_M","perennial","graminoid","c3"
+"361","Goodyera oblongifolia",1011,"species","most_abundant","GRCA_M","perennial","forb","c3"
+"362","Pseudostellaria jamesiana",849,"species","most_abundant","GRCA_M","perennial","forb",NA
+"363","Fragaria virginiana",825,"species","most_abundant, cross_listed","GRCA_M","perennial","forb",NA
+"364","Packera multilobata",602,"species","most_abundant","GRCA_M","perennial","forb",NA
+"365","Erigeron speciosus",569,"species","most_abundant","GRCA_M","perennial","forb",NA
+"366","Lotus utahensis",547,"species","most_abundant","GRCA_M","perennial","forb",NA
+"367","Antennaria parvifolia",522,"species","most_abundant","GRCA_M","perennial","forb",NA
+"368","Oreochrysum parryi",476,"species","most_abundant","GRCA_M","perennial","forb",NA
+"369","Elymus elymoides",471,"species","most_abundant, cross_listed","GRCA_M","perennial","graminoid","c3"
+"370","Hieracium fendleri",465,"species","most_abundant","GRCA_M","perennial","forb",NA
+"371","Achillea millefolium",334,"species","most_abundant, cross_listed","GRCA_M","perennial","forb",NA
+"372","Hilaria jamesii",6,"species","cross_listed","GRCA_M","perennial","graminoid","c4"
+"373","Bromus tectorum",4,"species","cross_listed","GRCA_M","annual","graminoid","c3"
+"374","Poa pratensis",2,"species","cross_listed","GRCA_M","perennial","graminoid","c3"
+"375","Koeleria macrantha",83,"species","cross_listed","GRCA_M","perennial","graminoid","c3"
+"376","Taraxacum officinale",109,"species","cross_listed","GRCA_M","perennial","forb","c3"
+"377","Senecio wootonii",20,"species","cross_listed","GRCA_M","perennial","forb",NA
+"378","Amauriopsis dissecta",8,"species","cross_listed","GRCA_M","perennial","forb","c3"
+"379","Lotus wrightii",7,"species","cross_listed","GRCA_M","perennial","forb","c3"
+"380","Dysphania graveolens",16,"species","cross_listed","GRCA_M","annual","forb","c4"
+"381","Verbascum thapsus",62,"species","cross_listed","GRCA_M","biennial","forb",NA
+"382","Hesperostipa comata",12,"species","cross_listed","GRCA_M","perennial","graminoid","c3"
+"383","Heterotheca villosa",45,"species","cross_listed","GRCA_M","perennial","forb",NA
+"384","Muhlenbergia montana",178,"species","cross_listed","GRCA_M","perennial","graminoid",NA
+"385","Erigeron divergens",43,"species","cross_listed","GRCA_M","perennial","forb","c3"
+"386","Muhlenbergia tricholepis",65,"species","cross_listed","GRCA_M","perennial","graminoid",NA
+"387","Dieteria canescens",4,"species","cross_listed","GRCA_M","annual","forb","c3"
+"388","Ambrosia acanthicarpa",1,"species","cross_listed","GRCA_M","annual","forb","c3"
+"389","Eriogonum racemosum",172,"species","cross_listed","GRCA_M","perennial","forb","c3"
+"390","Penstemon barbatus",153,"species","cross_listed","GRCA_M","perennial","forb",NA
+"391","Polygonum sawatchense",58,"species","cross_listed","GRCA_M","annual","forb","c3"
+"392","Lupinus spp.",78,"genus","cross_listed","GRCA_M","annual","forb","c3"
+"393","Astragalus spp.",2,"genus","cross_listed","GRCA_M","perennial","forb","c3"
+"394","Hesperidanthus linearifolius",8,"species","cross_listed","GRCA_M","perennial","forb",NA
+"395","Erigeron flagellaris",4,"species","cross_listed","GRCA_M","perennial","forb",NA
+"396","Cirsium wheeleri",195,"species","cross_listed","GRCA_M","perennial","forb",NA
+"397","Chenopodium leptophyllum",4,"species","cross_listed","GRCA_M","annual","forb","c3"
+"398","Pascopyrum smithii",5,"species","cross_listed","GRCA_M","perennial","graminoid","c3"
+"399","Phlox austromontana",1,"species","cross_listed","GRCA_M","perennial","forb",NA
+"400","Heliomeris multiflora",21,"species","cross_listed","GRCA_M","perennial","forb","c3"
+"401","Tragopogon dubius",16,"species","cross_listed","GRCA_M","biennial","forb","c3"
+"402","Poa fendleriana",2001,"species","most_abundant, cross_listed","GRCA_P","perennial","graminoid","c3"
+"403","Bouteloua gracilis",1318,"species","most_abundant, cross_listed","GRCA_P","perennial","graminoid","c4"
+"404","Draba cuneifolia",615,"species","most_abundant, cross_listed","GRCA_P","annual","forb","c3"
+"405","Nama dichotoma",556,"species","most_abundant","GRCA_P","annual","forb","c3"
+"406","Elymus elymoides",481,"species","most_abundant, cross_listed","GRCA_P","perennial","graminoid","c3"
+"407","Euphorbia spp.",438,"genus","most_abundant, cross_listed","GRCA_P","annual","forb","c4"
+"408","Boechera spp.",399,"genus","most_abundant, cross_listed","GRCA_P","perennial","forb","c3"
+"409","Physaria intermedia",377,"species","most_abundant","GRCA_P","perennial","forb","c3"
+"410","Erigeron divergens",350,"species","most_abundant, cross_listed","GRCA_P","perennial","forb","c3"
+"411","Penstemon spp.",320,"genus","most_abundant","GRCA_P","perennial","forb","c3"
+"412","Dysphania graveolens",259,"species","most_abundant, cross_listed","GRCA_P","annual","forb","c4"
+"413","Bromus tectorum",239,"species","most_abundant, cross_listed","GRCA_P","annual","graminoid","c3"
+"414","Eriogonum racemosum",238,"species","most_abundant, cross_listed","GRCA_P","perennial","forb","c3"
+"415","Penstemon barbatus",233,"species","most_abundant","GRCA_P","perennial","forb",NA
+"416","Hymenopappus filifolius",225,"species","most_abundant, cross_listed","GRCA_P","perennial","forb","c3"
+"417","Salsola tragus",1,"species","cross_listed","GRCA_P","annual","forb","c4"
+"418","Chaetopappa ericoides",66,"species","cross_listed","GRCA_P","perennial","forb","c3"
+"419","Sphaeralcea spp.",218,"genus","cross_listed","GRCA_P","perennial","forb","c3"
+"420","Descurainia pinnata",151,"species","cross_listed","GRCA_P","annual","forb","c3"
+"421","Sporobolus spp.",24,"genus","cross_listed","GRCA_P","perennial","graminoid","c4"
+"422","Erodium cicutarium",62,"species","cross_listed","GRCA_P","annual","forb","c3"
+"423","Achnatherum hymenoides",6,"species","cross_listed","GRCA_P","perennial","graminoid","c3"
+"424","Munroa squarrosa",17,"species","cross_listed","GRCA_P","annual","graminoid","c4"
+"425","Lappula occidentalis",41,"species","cross_listed","GRCA_P","annual","forb","c3"
+"426","Carex spp.",23,"genus","cross_listed","GRCA_P","perennial","graminoid","c3"
+"427","Bromus spp.",2,"genus","cross_listed","GRCA_P","perennial","graminoid","c3"
+"428","Koeleria macrantha",63,"species","cross_listed","GRCA_P","perennial","graminoid","c3"
+"429","Erigeron spp.",6,"genus","cross_listed","GRCA_P","annual","forb","c3"
+"430","Amauriopsis dissecta",32,"species","cross_listed","GRCA_P","perennial","forb","c3"
+"431","Chenopodium spp.",1,"genus","cross_listed","GRCA_P","annual","forb","c3"
+"432","Lotus wrightii",5,"species","cross_listed","GRCA_P","perennial","forb","c3"
+"433","Amaranthus spp.",29,"genus","cross_listed","GRCA_P","annual","forb","c4"
+"434","Plantago patagonica",16,"species","cross_listed","GRCA_P","annual","forb","c3"
+"435","Cryptantha spp.",26,"genus","cross_listed","GRCA_P","annual","forb","c3"
+"436","Vulpia octoflora",112,"species","cross_listed","GRCA_P","annual","graminoid","c3"
+"437","Hesperostipa comata",38,"species","cross_listed","GRCA_P","perennial","graminoid","c3"
+"438","Bouteloua curtipendula",11,"species","cross_listed","GRCA_P","perennial","graminoid","c4"
+"439","Heterotheca villosa",20,"species","cross_listed","GRCA_P","perennial","forb",NA
+"440","Lupinus kingii",120,"species","cross_listed","GRCA_P","annual","forb",NA
+"441","Packera multilobata",154,"species","cross_listed","GRCA_P","perennial","forb",NA
+"442","Lotus utahensis",5,"species","cross_listed","GRCA_P","perennial","forb",NA
+"443","Polygonum sawatchense",111,"species","cross_listed","GRCA_P","annual","forb","c3"
+"444","Cordylanthus wrightii",42,"species","cross_listed","GRCA_P","annual","forb","c3"
+"445","Astragalus spp.",118,"genus","cross_listed","GRCA_P","perennial","forb","c3"
+"446","Dieteria spp.",1,"genus","cross_listed","GRCA_P","perennial","forb","c3"
+"447","Eriogonum umbellatum",126,"species","cross_listed","GRCA_P","perennial","forb",NA
+"448","Comandra umbellata",155,"species","cross_listed","GRCA_P","perennial","forb","c3"
+"449","Bouteloua barbata",1,"species","cross_listed","GRCA_P","annual","graminoid","c4"
+"450","Oenothera spp.",6,"genus","cross_listed","GRCA_P","perennial","forb","c4"
+"451","Xanthisma gracile",33,"species","cross_listed","GRCA_P","annual","forb","c3"
+"452","Erigeron flagellaris",91,"species","cross_listed","GRCA_P","perennial","forb",NA
+"453","Cirsium wheeleri",14,"species","cross_listed","GRCA_P","perennial","forb",NA
+"454","Chenopodium leptophyllum",2,"species","cross_listed","GRCA_P","annual","forb","c3"
+"455","Mentzelia albicaulis",12,"species","cross_listed","GRCA_P","annual","forb","c3"
+"456","Stephanomeria spp.",6,"genus","cross_listed","GRCA_P","perennial","forb","c3"
+"457","Dasyochloa pulchella",3,"species","cross_listed","GRCA_P","perennial","graminoid","c4"
+"458","Euphorbia fendleri",4,"species","cross_listed","GRCA_P","perennial","forb","c4"
+"459","Phlox austromontana",196,"species","cross_listed","GRCA_P","perennial","forb",NA
+"460","Penstemon caespitosus",28,"species","cross_listed","GRCA_P","perennial","forb",NA
+"461","Enneapogon desvauxii",3,"species","cross_listed","GRCA_P","perennial","graminoid","c4"
+"462","Artemisia ludoviciana",25,"species","cross_listed","GRCA_P","perennial","forb","c3"
+"463","Tragopogon dubius",2,"species","cross_listed","GRCA_P","biennial","forb","c3"
+"464","Poa fendleriana",2326,"species","most_abundant, cross_listed","MEVE_L","perennial","graminoid","c3"
+"465","Penstemon linarioides",1885,"species","most_abundant, cross_listed","MEVE_L","perennial","forb","c3"
+"466","Polygonum sawatchense",728,"species","most_abundant","MEVE_L","annual","forb","c3"
+"467","Phlox hoodii",709,"species","most_abundant, cross_listed","MEVE_L","perennial","forb",NA
+"468","Petradoria pumila",562,"species","most_abundant, cross_listed","MEVE_L","perennial","forb",NA
+"469","Cordylanthus wrightii",546,"species","most_abundant","MEVE_L","annual","forb","c3"
+"470","Lupinus spp.",506,"genus","most_abundant","MEVE_L","annual","forb","c3"
+"471","Astragalus spp.",398,"genus","most_abundant, cross_listed","MEVE_L","perennial","forb","c3"
+"472","Eriogonum racemosum",342,"species","most_abundant, cross_listed","MEVE_L","perennial","forb","c3"
+"473","Boechera spp.",317,"genus","most_abundant, cross_listed","MEVE_L","perennial","forb","c3"
+"474","Dieteria spp.",309,"genus","most_abundant, cross_listed","MEVE_L","perennial","forb","c3"
+"475","Elymus elymoides",265,"species","most_abundant, cross_listed","MEVE_L","perennial","graminoid","c3"
+"476","Pedicularis centranthera",253,"species","most_abundant, cross_listed","MEVE_L","perennial","forb","c3"
+"477","Koeleria macrantha",205,"species","most_abundant, cross_listed","MEVE_L","perennial","graminoid","c3"
+"478","Chenopodium spp.",193,"genus","most_abundant, cross_listed","MEVE_L","annual","forb","c3"
+"479","Salsola tragus",20,"species","cross_listed","MEVE_L","annual","forb","c4"
+"480","Bromus tectorum",55,"species","cross_listed","MEVE_L","annual","graminoid","c3"
+"481","Chaetopappa ericoides",4,"species","cross_listed","MEVE_L","perennial","forb","c3"
+"482","Sphaeralcea spp.",2,"genus","cross_listed","MEVE_L","perennial","forb","c3"
+"483","Descurainia pinnata",35,"species","cross_listed","MEVE_L","annual","forb","c3"
+"484","Erodium cicutarium",1,"species","cross_listed","MEVE_L","annual","forb","c3"
+"485","Achnatherum hymenoides",56,"species","cross_listed","MEVE_L","perennial","graminoid","c3"
+"486","Lappula occidentalis",21,"species","cross_listed","MEVE_L","annual","forb","c3"
+"487","Carex spp.",29,"genus","cross_listed","MEVE_L","perennial","graminoid","c3"
+"488","Taraxacum officinale",2,"species","cross_listed","MEVE_L","perennial","forb","c3"
+"489","Mentzelia spp.",2,"genus","cross_listed","MEVE_L","perennial","forb","c3"
+"490","Cryptantha spp.",8,"genus","cross_listed","MEVE_L","annual","forb","c3"
+"491","Hesperostipa comata",1,"species","cross_listed","MEVE_L","perennial","graminoid","c3"
+"492","Heterotheca villosa",13,"species","cross_listed","MEVE_L","perennial","forb",NA
+"493","Erigeron divergens",88,"species","cross_listed","MEVE_L","perennial","forb","c3"
+"494","Hymenopappus filifolius",5,"species","cross_listed","MEVE_L","perennial","forb","c3"
+"495","Packera multilobata",12,"species","cross_listed","MEVE_L","perennial","forb",NA
+"496","Erigeron speciosus",1,"species","cross_listed","MEVE_L","perennial","forb",NA
+"497","Antennaria parvifolia",10,"species","cross_listed","MEVE_L","perennial","forb",NA
+"498","Draba cuneifolia",100,"species","cross_listed","MEVE_L","annual","forb","c3"
+"499","Penstemon spp.",76,"genus","cross_listed","MEVE_L","perennial","forb","c3"
+"500","Penstemon barbatus",113,"species","cross_listed","MEVE_L","perennial","forb",NA
+"501","Physaria rectipes",131,"species","cross_listed","MEVE_L","perennial","forb",NA
+"502","Streptanthus cordatus",14,"species","cross_listed","MEVE_L","biennial","forb",NA
+"503","Eriogonum umbellatum",169,"species","cross_listed","MEVE_L","perennial","forb",NA
+"504","Hesperidanthus linearifolius",34,"species","cross_listed","MEVE_L","perennial","forb",NA
+"505","Comandra umbellata",86,"species","cross_listed","MEVE_L","perennial","forb","c3"
+"506","Erigeron flagellaris",6,"species","cross_listed","MEVE_L","perennial","forb",NA
+"507","Heliomeris multiflora",11,"species","cross_listed","MEVE_L","perennial","forb","c3"
+"508","Tragopogon dubius",8,"species","cross_listed","MEVE_L","biennial","forb","c3"
+"509","Poa fendleriana",1309,"species","most_abundant, cross_listed","MEVE_S","perennial","graminoid","c3"
+"510","Penstemon linarioides",752,"species","most_abundant, cross_listed","MEVE_S","perennial","forb","c3"
+"511","Elymus elymoides",596,"species","most_abundant, cross_listed","MEVE_S","perennial","graminoid","c3"
+"512","Boechera spp.",445,"genus","most_abundant, cross_listed","MEVE_S","perennial","forb","c3"
+"513","Physaria rectipes",420,"species","most_abundant","MEVE_S","perennial","forb",NA
+"514","Petradoria pumila",306,"species","most_abundant, cross_listed","MEVE_S","perennial","forb",NA
+"515","Draba cuneifolia",243,"species","most_abundant, cross_listed","MEVE_S","annual","forb","c3"
+"516","Carex spp.",206,"genus","most_abundant, cross_listed","MEVE_S","perennial","graminoid","c3"
+"517","Streptanthus cordatus",159,"species","most_abundant","MEVE_S","biennial","forb",NA
+"518","Eriogonum umbellatum",153,"species","most_abundant","MEVE_S","perennial","forb",NA
+"519","Dieteria spp.",131,"genus","most_abundant, cross_listed","MEVE_S","perennial","forb","c3"
+"520","Stenotus armerioides",128,"species","most_abundant","MEVE_S","perennial","forb",NA
+"521","Hesperidanthus linearifolius",116,"species","most_abundant","MEVE_S","perennial","forb",NA
+"522","Phlox hoodii",114,"species","most_abundant, cross_listed","MEVE_S","perennial","forb",NA
+"523","Comandra umbellata",108,"species","most_abundant","MEVE_S","perennial","forb","c3"
+"524","Salsola tragus",16,"species","cross_listed","MEVE_S","annual","forb","c4"
+"525","Bromus tectorum",75,"species","cross_listed","MEVE_S","annual","graminoid","c3"
+"526","Euphorbia spp.",5,"genus","cross_listed","MEVE_S","annual","forb","c4"
+"527","Chaetopappa ericoides",7,"species","cross_listed","MEVE_S","perennial","forb","c3"
+"528","Descurainia pinnata",21,"species","cross_listed","MEVE_S","annual","forb","c3"
+"529","Sporobolus spp.",1,"genus","cross_listed","MEVE_S","perennial","graminoid","c4"
+"530","Achnatherum hymenoides",94,"species","cross_listed","MEVE_S","perennial","graminoid","c3"
+"531","Lappula occidentalis",29,"species","cross_listed","MEVE_S","annual","forb","c3"
+"532","Bromus spp.",2,"genus","cross_listed","MEVE_S","perennial","graminoid","c3"
+"533","Koeleria macrantha",55,"species","cross_listed","MEVE_S","perennial","graminoid","c3"
+"534","Erigeron spp.",5,"genus","cross_listed","MEVE_S","annual","forb","c3"
+"535","Bouteloua gracilis",13,"species","cross_listed","MEVE_S","perennial","graminoid","c4"
+"536","Chenopodium spp.",5,"genus","cross_listed","MEVE_S","annual","forb","c3"
+"537","Cryptantha spp.",24,"genus","cross_listed","MEVE_S","annual","forb","c3"
+"538","Hesperostipa comata",7,"species","cross_listed","MEVE_S","perennial","graminoid","c3"
+"539","Heterotheca villosa",73,"species","cross_listed","MEVE_S","perennial","forb",NA
+"540","Erigeron divergens",17,"species","cross_listed","MEVE_S","perennial","forb","c3"
+"541","Hymenopappus filifolius",5,"species","cross_listed","MEVE_S","perennial","forb","c3"
+"542","Pedicularis centranthera",77,"species","cross_listed","MEVE_S","perennial","forb","c3"
+"543","Packera multilobata",27,"species","cross_listed","MEVE_S","perennial","forb",NA
+"544","Erigeron speciosus",16,"species","cross_listed","MEVE_S","perennial","forb",NA
+"545","Antennaria parvifolia",4,"species","cross_listed","MEVE_S","perennial","forb",NA
+"546","Penstemon spp.",7,"genus","cross_listed","MEVE_S","perennial","forb","c3"
+"547","Eriogonum racemosum",97,"species","cross_listed","MEVE_S","perennial","forb","c3"
+"548","Penstemon barbatus",51,"species","cross_listed","MEVE_S","perennial","forb",NA
+"549","Cordylanthus wrightii",59,"species","cross_listed","MEVE_S","annual","forb","c3"
+"550","Lupinus spp.",21,"genus","cross_listed","MEVE_S","annual","forb","c3"
+"551","Astragalus spp.",75,"genus","cross_listed","MEVE_S","perennial","forb","c3"
+"552","Xanthisma gracile",1,"species","cross_listed","MEVE_S","annual","forb","c3"
+"553","Erigeron flagellaris",24,"species","cross_listed","MEVE_S","perennial","forb",NA
+"554","Euphorbia fendleri",38,"species","cross_listed","MEVE_S","perennial","forb","c4"
+"555","Phacelia spp.",1,"genus","cross_listed","MEVE_S","annual","forb","c3"
+"556","Balsamorhiza sagittata",53,"species","cross_listed","MEVE_S","perennial","forb",NA
+"557","Sphaeralcea coccinea",2,"species","cross_listed","MEVE_S","perennial","forb",NA
+"558","Heliomeris multiflora",1,"species","cross_listed","MEVE_S","perennial","forb","c3"
+"559","Artemisia ludoviciana",4,"species","cross_listed","MEVE_S","perennial","forb","c3"
+"560","Pappostipa speciosa",3,"species","cross_listed","MEVE_S","perennial","graminoid","c3"
+"561","Tragopogon dubius",4,"species","cross_listed","MEVE_S","biennial","forb","c3"
+"562","Melilotus officinalis",1,"species","cross_listed","MEVE_S","annual","forb",NA
+"563","Sporobolus spp.",2508,"genus","most_abundant, manual_soi, cross_listed","PEFO_C","perennial","graminoid","c4"
+"564","Hilaria jamesii",1324,"species","most_abundant, manual_soi, cross_listed","PEFO_C","perennial","graminoid","c4"
+"565","Euphorbia spp.",1148,"genus","most_abundant, cross_listed","PEFO_C","annual","forb","c4"
+"566","Bouteloua gracilis",1112,"species","most_abundant, manual_soi, cross_listed","PEFO_C","perennial","graminoid","c4"
+"567","Bouteloua barbata",1104,"species","most_abundant, cross_listed","PEFO_C","annual","graminoid","c4"
+"568","Salsola tragus",967,"species","most_abundant, cross_listed","PEFO_C","annual","forb","c4"
+"569","Sphaeralcea spp.",870,"genus","most_abundant, cross_listed","PEFO_C","perennial","forb","c3"
+"570","Achnatherum hymenoides",847,"species","most_abundant, manual_soi, cross_listed","PEFO_C","perennial","graminoid","c3"
+"571","Plantago patagonica",783,"species","most_abundant, cross_listed","PEFO_C","annual","forb","c3"
+"572","Sporobolus coromandelianus",705,"species","most_abundant, manual_soi, cross_listed","PEFO_C","annual","graminoid","c4"
+"573","Townsendia annua",594,"species","most_abundant","PEFO_C","annual","forb","c3"
+"574","Oenothera spp.",575,"genus","most_abundant, cross_listed","PEFO_C","perennial","forb","c4"
+"575","Munroa squarrosa",444,"species","most_abundant, cross_listed","PEFO_C","annual","graminoid","c4"
+"576","Lappula occidentalis",358,"species","most_abundant, cross_listed","PEFO_C","annual","forb","c3"
+"577","Portulaca spp.",354,"genus","most_abundant","PEFO_C","annual","forb","c4"
+"578","Hesperostipa comata",78,"species","manual_soi, cross_listed","PEFO_C","perennial","graminoid","c3"
+"579","Bromus tectorum",295,"species","cross_listed","PEFO_C","annual","graminoid","c3"
+"580","Chaetopappa ericoides",95,"species","cross_listed","PEFO_C","perennial","forb","c3"
+"581","Halogeton glomeratus",28,"species","cross_listed","PEFO_C","annual","forb","c4"
+"582","Descurainia pinnata",303,"species","cross_listed","PEFO_C","annual","forb","c3"
+"583","Erodium cicutarium",12,"species","cross_listed","PEFO_C","annual","forb","c3"
+"584","Elymus elymoides",63,"species","cross_listed","PEFO_C","perennial","graminoid","c3"
+"585","Aristida purpurea",42,"species","cross_listed","PEFO_C","perennial","graminoid","c4"
+"586","Taraxacum officinale",4,"species","cross_listed","PEFO_C","perennial","forb","c3"
+"587","Erigeron spp.",11,"genus","cross_listed","PEFO_C","annual","forb","c3"
+"588","Chenopodium spp.",5,"genus","cross_listed","PEFO_C","annual","forb","c3"
+"589","Mentzelia spp.",10,"genus","cross_listed","PEFO_C","perennial","forb","c3"
+"590","Amaranthus spp.",6,"genus","cross_listed","PEFO_C","annual","forb","c4"
+"591","Cryptantha spp.",101,"genus","cross_listed","PEFO_C","annual","forb","c3"
+"592","Vulpia octoflora",170,"species","cross_listed","PEFO_C","annual","graminoid","c3"
+"593","Erigeron divergens",71,"species","cross_listed","PEFO_C","perennial","forb","c3"
+"594","Linum aristatum",25,"species","cross_listed","PEFO_C","annual","forb","c3"
+"595","Hymenopappus filifolius",26,"species","cross_listed","PEFO_C","perennial","forb","c3"
+"596","Ipomopsis gunnisonii",7,"species","cross_listed","PEFO_C","annual","forb","c3"
+"597","Mentzelia multiflora",14,"species","cross_listed","PEFO_C","perennial","forb","c3"
+"598","Draba cuneifolia",27,"species","cross_listed","PEFO_C","annual","forb","c3"
+"599","Cordylanthus wrightii",3,"species","cross_listed","PEFO_C","annual","forb","c3"
+"600","Astragalus spp.",37,"genus","cross_listed","PEFO_C","perennial","forb","c3"
+"601","Dieteria spp.",51,"genus","cross_listed","PEFO_C","perennial","forb","c3"
+"602","Comandra umbellata",7,"species","cross_listed","PEFO_C","perennial","forb","c3"
+"603","Ipomopsis longiflora",25,"species","cross_listed","PEFO_C","annual","forb","c3"
+"604","Bouteloua eriopoda",7,"species","cross_listed","PEFO_C","perennial","graminoid","c4"
+"605","Kallstroemia parviflora",11,"species","cross_listed","PEFO_C","annual","forb","c4"
+"606","Hesperostipa neomexicana",2,"species","cross_listed","PEFO_C","perennial","graminoid","c3"
+"607","Chenopodium leptophyllum",18,"species","cross_listed","PEFO_C","annual","forb","c3"
+"608","Evolvulus nuttallianus",24,"species","cross_listed","PEFO_C","perennial","forb","c3"
+"609","Mentzelia albicaulis",39,"species","cross_listed","PEFO_C","annual","forb","c3"
+"610","Stephanomeria spp.",2,"genus","cross_listed","PEFO_C","perennial","forb","c3"
+"611","Euphorbia fendleri",30,"species","cross_listed","PEFO_C","perennial","forb","c4"
+"612","Phacelia spp.",31,"genus","cross_listed","PEFO_C","annual","forb","c3"
+"613","Pascopyrum smithii",11,"species","cross_listed","PEFO_C","perennial","graminoid","c3"
+"614","Muhlenbergia pungens",34,"species","cross_listed","PEFO_C","perennial","graminoid","c4"
+"615","Heliomeris multiflora",5,"species","cross_listed","PEFO_C","perennial","forb","c3"
+"616","Enneapogon desvauxii",4,"species","cross_listed","PEFO_C","perennial","graminoid","c4"
+"617","Artemisia ludoviciana",7,"species","cross_listed","PEFO_C","perennial","forb","c3"
+"618","Bromus rubens",75,"species","cross_listed","PEFO_C","annual","graminoid","c3"
+"619","Menodora scabra",3,"species","cross_listed","PEFO_C","perennial","forb","c3"
+"620","Tragopogon dubius",2,"species","cross_listed","PEFO_C","biennial","forb","c3"
+"621","Hilaria jamesii",2016,"species","most_abundant, manual_soi, cross_listed","PEFO_S","perennial","graminoid","c4"
+"622","Bouteloua gracilis",1859,"species","most_abundant, manual_soi, cross_listed","PEFO_S","perennial","graminoid","c4"
+"623","Sporobolus spp.",1705,"genus","most_abundant, manual_soi, cross_listed","PEFO_S","perennial","graminoid","c4"
+"624","Achnatherum hymenoides",1329,"species","most_abundant, manual_soi, cross_listed","PEFO_S","perennial","graminoid","c3"
+"625","Chaetopappa ericoides",882,"species","most_abundant, cross_listed","PEFO_S","perennial","forb","c3"
+"626","Oenothera spp.",822,"genus","most_abundant, cross_listed","PEFO_S","perennial","forb","c4"
+"627","Hesperostipa comata",741,"species","most_abundant, manual_soi, cross_listed","PEFO_S","perennial","graminoid","c3"
+"628","Sphaeralcea spp.",736,"genus","most_abundant, cross_listed","PEFO_S","perennial","forb","c3"
+"629","Descurainia pinnata",586,"species","most_abundant, cross_listed","PEFO_S","annual","forb","c3"
+"630","Euphorbia spp.",547,"genus","most_abundant, cross_listed","PEFO_S","annual","forb","c4"
+"631","Plantago patagonica",512,"species","most_abundant, cross_listed","PEFO_S","annual","forb","c3"
+"632","Ipomopsis longiflora",459,"species","most_abundant","PEFO_S","annual","forb","c3"
+"633","Salsola tragus",456,"species","most_abundant, cross_listed","PEFO_S","annual","forb","c4"
+"634","Bouteloua eriopoda",402,"species","most_abundant, cross_listed","PEFO_S","perennial","graminoid","c4"
+"635","Vulpia octoflora",386,"species","most_abundant, cross_listed","PEFO_S","annual","graminoid","c3"
+"636","Sporobolus coromandelianus",85,"species","manual_soi, cross_listed","PEFO_S","annual","graminoid","c4"
+"637","Bromus tectorum",222,"species","cross_listed","PEFO_S","annual","graminoid","c3"
+"638","Erodium cicutarium",2,"species","cross_listed","PEFO_S","annual","forb","c3"
+"639","Elymus elymoides",318,"species","cross_listed","PEFO_S","perennial","graminoid","c3"
+"640","Aristida purpurea",142,"species","cross_listed","PEFO_S","perennial","graminoid","c4"
+"641","Munroa squarrosa",208,"species","cross_listed","PEFO_S","annual","graminoid","c4"
+"642","Lappula occidentalis",48,"species","cross_listed","PEFO_S","annual","forb","c3"
+"643","Erigeron spp.",1,"genus","cross_listed","PEFO_S","annual","forb","c3"
+"644","Chenopodium spp.",119,"genus","cross_listed","PEFO_S","annual","forb","c3"
+"645","Mentzelia spp.",56,"genus","cross_listed","PEFO_S","perennial","forb","c3"
+"646","Amaranthus spp.",53,"genus","cross_listed","PEFO_S","annual","forb","c4"
+"647","Cryptantha spp.",257,"genus","cross_listed","PEFO_S","annual","forb","c3"
+"648","Erigeron divergens",74,"species","cross_listed","PEFO_S","perennial","forb","c3"
+"649","Linum aristatum",57,"species","cross_listed","PEFO_S","annual","forb","c3"
+"650","Dieteria canescens",202,"species","cross_listed","PEFO_S","annual","forb","c3"
+"651","Hymenopappus filifolius",84,"species","cross_listed","PEFO_S","perennial","forb","c3"
+"652","Chaenactis stevioides",329,"species","cross_listed","PEFO_S","annual","forb","c3"
+"653","Mentzelia multiflora",49,"species","cross_listed","PEFO_S","perennial","forb","c3"
+"654","Nama dichotoma",13,"species","cross_listed","PEFO_S","annual","forb","c3"
+"655","Physaria intermedia",3,"species","cross_listed","PEFO_S","perennial","forb","c3"
+"656","Polygonum sawatchense",1,"species","cross_listed","PEFO_S","annual","forb","c3"
+"657","Cordylanthus wrightii",1,"species","cross_listed","PEFO_S","annual","forb","c3"
+"658","Lupinus spp.",2,"genus","cross_listed","PEFO_S","annual","forb","c3"
+"659","Astragalus spp.",27,"genus","cross_listed","PEFO_S","perennial","forb","c3"
+"660","Comandra umbellata",123,"species","cross_listed","PEFO_S","perennial","forb","c3"
+"661","Bouteloua barbata",125,"species","cross_listed","PEFO_S","annual","graminoid","c4"
+"662","Townsendia annua",188,"species","cross_listed","PEFO_S","annual","forb","c3"
+"663","Portulaca spp.",113,"genus","cross_listed","PEFO_S","annual","forb","c4"
+"664","Kallstroemia parviflora",2,"species","cross_listed","PEFO_S","annual","forb","c4"
+"665","Xanthisma gracile",11,"species","cross_listed","PEFO_S","annual","forb","c3"
+"666","Chenopodium leptophyllum",56,"species","cross_listed","PEFO_S","annual","forb","c3"
+"667","Evolvulus nuttallianus",173,"species","cross_listed","PEFO_S","perennial","forb","c3"
+"668","Zinnia grandiflora",69,"species","cross_listed","PEFO_S","perennial","forb","c3"
+"669","Mentzelia albicaulis",334,"species","cross_listed","PEFO_S","annual","forb","c3"
+"670","Stephanomeria spp.",91,"genus","cross_listed","PEFO_S","perennial","forb","c3"
+"671","Dasyochloa pulchella",25,"species","cross_listed","PEFO_S","perennial","graminoid","c4"
+"672","Euphorbia fendleri",8,"species","cross_listed","PEFO_S","perennial","forb","c4"
+"673","Phacelia spp.",47,"genus","cross_listed","PEFO_S","annual","forb","c3"
+"674","Muhlenbergia pungens",39,"species","cross_listed","PEFO_S","perennial","graminoid","c4"
+"675","Enneapogon desvauxii",1,"species","cross_listed","PEFO_S","perennial","graminoid","c4"
+"676","Bromus rubens",13,"species","cross_listed","PEFO_S","annual","graminoid","c3"
+"677","Menodora scabra",1,"species","cross_listed","PEFO_S","perennial","forb","c3"
+"678","Muhlenbergia torreyi",228,"species","cross_listed","PEFO_S","perennial","graminoid","c4"
+"679","Tragopogon dubius",37,"species","cross_listed","PEFO_S","biennial","forb","c3"
+"680","Sporobolus spp.",515,"genus","most_abundant, manual_soi, cross_listed","PETR_P","perennial","graminoid","c4"
+"681","Salsola tragus",462,"species","most_abundant, cross_listed","PETR_P","annual","forb","c4"
+"682","Bouteloua eriopoda",395,"species","most_abundant, manual_soi, cross_listed","PETR_P","perennial","graminoid","c4"
+"683","Hilaria jamesii",346,"species","most_abundant, manual_soi, cross_listed","PETR_P","perennial","graminoid","c4"
+"684","Sphaeralcea spp.",261,"genus","most_abundant, cross_listed","PETR_P","perennial","forb","c3"
+"685","Solanum elaeagnifolium",246,"species","most_abundant","PETR_P","perennial","forb",NA
+"686","Euphorbia exstipulata",198,"species","most_abundant","PETR_P","annual","forb",NA
+"687","Kallstroemia parviflora",198,"species","most_abundant","PETR_P","annual","forb","c4"
+"688","Cryptantha spp.",186,"genus","most_abundant, cross_listed","PETR_P","annual","forb","c3"
+"689","Munroa squarrosa",181,"species","most_abundant, cross_listed","PETR_P","annual","graminoid","c4"
+"690","Descurainia pinnata",167,"species","most_abundant, cross_listed","PETR_P","annual","forb","c3"
+"691","Hesperostipa comata",161,"species","most_abundant, cross_listed","PETR_P","perennial","graminoid","c3"
+"692","Xanthisma gracile",157,"species","most_abundant","PETR_P","annual","forb","c3"
+"693","Plantago patagonica",150,"species","most_abundant, cross_listed","PETR_P","annual","forb","c3"
+"694","Rumex hymenosepalus",134,"species","most_abundant","PETR_P","perennial","forb","c3"
+"695","Achnatherum hymenoides",62,"species","manual_soi, cross_listed","PETR_P","perennial","graminoid","c3"
+"696","Euphorbia spp.",129,"genus","cross_listed","PETR_P","annual","forb","c4"
+"697","Chaetopappa ericoides",13,"species","cross_listed","PETR_P","perennial","forb","c3"
+"698","Elymus elymoides",77,"species","cross_listed","PETR_P","perennial","graminoid","c3"
+"699","Aristida purpurea",51,"species","cross_listed","PETR_P","perennial","graminoid","c4"
+"700","Lappula occidentalis",13,"species","cross_listed","PETR_P","annual","forb","c3"
+"701","Chenopodium spp.",14,"genus","cross_listed","PETR_P","annual","forb","c3"
+"702","Amaranthus spp.",4,"genus","cross_listed","PETR_P","annual","forb","c4"
+"703","Vulpia octoflora",1,"species","cross_listed","PETR_P","annual","graminoid","c3"
+"704","Stephanomeria exigua",2,"species","cross_listed","PETR_P","annual","forb","c3"
+"705","Hymenopappus filifolius",1,"species","cross_listed","PETR_P","perennial","forb","c3"
+"706","Oenothera pallida",3,"species","cross_listed","PETR_P","perennial","forb","c3"
+"707","Euphorbia parryi",8,"species","cross_listed","PETR_P","annual","forb","c4"
+"708","Astragalus spp.",59,"genus","cross_listed","PETR_P","perennial","forb","c3"
+"709","Dieteria spp.",3,"genus","cross_listed","PETR_P","perennial","forb","c3"
+"710","Comandra umbellata",2,"species","cross_listed","PETR_P","perennial","forb","c3"
+"711","Bouteloua barbata",129,"species","cross_listed","PETR_P","annual","graminoid","c4"
+"712","Townsendia annua",27,"species","cross_listed","PETR_P","annual","forb","c3"
+"713","Oenothera spp.",34,"genus","cross_listed","PETR_P","perennial","forb","c4"
+"714","Evolvulus nuttallianus",1,"species","cross_listed","PETR_P","perennial","forb","c3"
+"715","Zinnia grandiflora",16,"species","cross_listed","PETR_P","perennial","forb","c3"
+"716","Stephanomeria spp.",17,"genus","cross_listed","PETR_P","perennial","forb","c3"
+"717","Muhlenbergia porteri",5,"species","cross_listed","PETR_P","perennial","graminoid","c4"
+"718","Dasyochloa pulchella",2,"species","cross_listed","PETR_P","perennial","graminoid","c4"
+"719","Phacelia spp.",45,"genus","cross_listed","PETR_P","annual","forb","c3"
+"720","Dalea formosa",16,"species","cross_listed","PETR_P","perennial","forb",NA
+"721","Enneapogon desvauxii",40,"species","cross_listed","PETR_P","perennial","graminoid","c4"
+"722","Stephanomeria pauciflora",13,"species","cross_listed","PETR_P","perennial","forb",NA
+"723","Muhlenbergia torreyi",14,"species","cross_listed","PETR_P","perennial","graminoid","c4"
+"724","Elymus elymoides",619,"species","most_abundant, cross_listed","WACA_P","perennial","graminoid","c3"
+"725","Poa fendleriana",495,"species","most_abundant, cross_listed","WACA_P","perennial","graminoid","c3"
+"726","Bouteloua gracilis",490,"species","most_abundant, cross_listed","WACA_P","perennial","graminoid","c4"
+"727","Penstemon linarioides",488,"species","most_abundant, cross_listed","WACA_P","perennial","forb","c3"
+"728","Eriogonum racemosum",437,"species","most_abundant, cross_listed","WACA_P","perennial","forb","c3"
+"729","Lotus wrightii",400,"species","most_abundant, cross_listed","WACA_P","perennial","forb","c3"
+"730","Erigeron flagellaris",296,"species","most_abundant, cross_listed","WACA_P","perennial","forb",NA
+"731","Hymenopappus filifolius",286,"species","most_abundant, cross_listed","WACA_P","perennial","forb","c3"
+"732","Erigeron divergens",240,"species","most_abundant, cross_listed","WACA_P","perennial","forb","c3"
+"733","Koeleria macrantha",163,"species","most_abundant, cross_listed","WACA_P","perennial","graminoid","c3"
+"734","Muhlenbergia montana",158,"species","most_abundant, cross_listed","WACA_P","perennial","graminoid",NA
+"735","Linaria dalmatica",151,"species","most_abundant","WACA_P","perennial","forb",NA
+"736","Cirsium wheeleri",147,"species","most_abundant","WACA_P","perennial","forb",NA
+"737","Heterotheca villosa",139,"species","most_abundant, cross_listed","WACA_P","perennial","forb",NA
+"738","Dysphania graveolens",129,"species","most_abundant, cross_listed","WACA_P","annual","forb","c4"
+"739","Euphorbia spp.",83,"genus","cross_listed","WACA_P","annual","forb","c4"
+"740","Chaetopappa ericoides",15,"species","cross_listed","WACA_P","perennial","forb","c3"
+"741","Sphaeralcea spp.",46,"genus","cross_listed","WACA_P","perennial","forb","c3"
+"742","Descurainia pinnata",18,"species","cross_listed","WACA_P","annual","forb","c3"
+"743","Aristida purpurea",67,"species","cross_listed","WACA_P","perennial","graminoid","c4"
+"744","Carex spp.",96,"genus","cross_listed","WACA_P","perennial","graminoid","c3"
+"745","Taraxacum officinale",14,"species","cross_listed","WACA_P","perennial","forb","c3"
+"746","Amauriopsis dissecta",100,"species","cross_listed","WACA_P","perennial","forb","c3"
+"747","Artemisia campestris",1,"species","cross_listed","WACA_P","perennial","forb",NA
+"748","Verbascum thapsus",33,"species","cross_listed","WACA_P","biennial","forb",NA
+"749","Schizachyrium scoparium",7,"species","cross_listed","WACA_P","perennial","graminoid",NA
+"750","Lupinus kingii",16,"species","cross_listed","WACA_P","annual","forb",NA
+"751","Linum aristatum",1,"species","cross_listed","WACA_P","annual","forb","c3"
+"752","Pedicularis centranthera",1,"species","cross_listed","WACA_P","perennial","forb","c3"
+"753","Packera multilobata",67,"species","cross_listed","WACA_P","perennial","forb",NA
+"754","Lotus utahensis",3,"species","cross_listed","WACA_P","perennial","forb",NA
+"755","Antennaria parvifolia",31,"species","cross_listed","WACA_P","perennial","forb",NA
+"756","Hieracium fendleri",38,"species","cross_listed","WACA_P","perennial","forb",NA
+"757","Draba cuneifolia",26,"species","cross_listed","WACA_P","annual","forb","c3"
+"758","Nama dichotoma",74,"species","cross_listed","WACA_P","annual","forb","c3"
+"759","Boechera spp.",54,"genus","cross_listed","WACA_P","perennial","forb","c3"
+"760","Physaria intermedia",106,"species","cross_listed","WACA_P","perennial","forb","c3"
+"761","Penstemon spp.",10,"genus","cross_listed","WACA_P","perennial","forb","c3"
+"762","Penstemon barbatus",60,"species","cross_listed","WACA_P","perennial","forb",NA
+"763","Polygonum sawatchense",10,"species","cross_listed","WACA_P","annual","forb","c3"
+"764","Lupinus spp.",15,"genus","cross_listed","WACA_P","annual","forb","c3"
+"765","Astragalus spp.",105,"genus","cross_listed","WACA_P","perennial","forb","c3"
+"766","Eriogonum umbellatum",49,"species","cross_listed","WACA_P","perennial","forb",NA
+"767","Comandra umbellata",7,"species","cross_listed","WACA_P","perennial","forb","c3"
+"768","Portulaca spp.",4,"genus","cross_listed","WACA_P","annual","forb","c4"
+"769","Xanthisma gracile",1,"species","cross_listed","WACA_P","annual","forb","c3"
+"770","Evolvulus nuttallianus",2,"species","cross_listed","WACA_P","perennial","forb","c3"
+"771","Euphorbia fendleri",62,"species","cross_listed","WACA_P","perennial","forb","c4"
+"772","Phlox austromontana",5,"species","cross_listed","WACA_P","perennial","forb",NA
+"773","Heliomeris multiflora",83,"species","cross_listed","WACA_P","perennial","forb","c3"
+"774","Muhlenbergia spp.",2,"genus","cross_listed","WACA_P","perennial","graminoid","c4"
+"775","Artemisia ludoviciana",90,"species","cross_listed","WACA_P","perennial","forb","c3"
+"776","Tragopogon dubius",18,"species","cross_listed","WACA_P","biennial","forb","c3"
+"777","Hilaria jamesii",2470,"species","most_abundant, manual_soi, cross_listed","WUPA_L","perennial","graminoid","c4"
+"778","Bouteloua eriopoda",1994,"species","most_abundant, manual_soi, cross_listed","WUPA_L","perennial","graminoid","c4"
+"779","Hesperostipa neomexicana",1423,"species","most_abundant, manual_soi, cross_listed","WUPA_L","perennial","graminoid","c3"
+"780","Salsola tragus",1375,"species","most_abundant, cross_listed","WUPA_L","annual","forb","c4"
+"781","Euphorbia spp.",945,"genus","most_abundant, cross_listed","WUPA_L","annual","forb","c4"
+"782","Chenopodium leptophyllum",653,"species","most_abundant","WUPA_L","annual","forb","c3"
+"783","Sphaeralcea spp.",412,"genus","most_abundant, cross_listed","WUPA_L","perennial","forb","c3"
+"784","Evolvulus nuttallianus",181,"species","most_abundant","WUPA_L","perennial","forb","c3"
+"785","Chaetopappa ericoides",174,"species","most_abundant, cross_listed","WUPA_L","perennial","forb","c3"
+"786","Amaranthus spp.",146,"genus","most_abundant, cross_listed","WUPA_L","annual","forb","c4"
+"787","Zinnia grandiflora",143,"species","most_abundant","WUPA_L","perennial","forb","c3"
+"788","Mentzelia albicaulis",133,"species","most_abundant, cross_listed","WUPA_L","annual","forb","c3"
+"789","Stephanomeria spp.",129,"genus","most_abundant, cross_listed","WUPA_L","perennial","forb","c3"
+"790","Sporobolus spp.",120,"genus","most_abundant, manual_soi, cross_listed","WUPA_L","perennial","graminoid","c4"
+"791","Aristida purpurea",101,"species","most_abundant, cross_listed","WUPA_L","perennial","graminoid","c4"
+"792","Bouteloua gracilis",23,"species","manual_soi, cross_listed","WUPA_L","perennial","graminoid","c4"
+"793","Achnatherum hymenoides",13,"species","manual_soi, cross_listed","WUPA_L","perennial","graminoid","c3"
+"794","Bromus tectorum",4,"species","cross_listed","WUPA_L","annual","graminoid","c3"
+"795","Descurainia pinnata",90,"species","cross_listed","WUPA_L","annual","forb","c3"
+"796","Elymus elymoides",29,"species","cross_listed","WUPA_L","perennial","graminoid","c3"
+"797","Lappula occidentalis",1,"species","cross_listed","WUPA_L","annual","forb","c3"
+"798","Mentzelia spp.",24,"genus","cross_listed","WUPA_L","perennial","forb","c3"
+"799","Cryptantha spp.",3,"genus","cross_listed","WUPA_L","annual","forb","c3"
+"800","Bouteloua curtipendula",8,"species","cross_listed","WUPA_L","perennial","graminoid","c4"
+"801","Dieteria canescens",16,"species","cross_listed","WUPA_L","annual","forb","c3"
+"802","Nama dichotoma",4,"species","cross_listed","WUPA_L","annual","forb","c3"
+"803","Astragalus spp.",89,"genus","cross_listed","WUPA_L","perennial","forb","c3"
+"804","Portulaca spp.",21,"genus","cross_listed","WUPA_L","annual","forb","c4"
+"805","Euphorbia exstipulata",68,"species","cross_listed","WUPA_L","annual","forb",NA
+"806","Euphorbia fendleri",26,"species","cross_listed","WUPA_L","perennial","forb","c4"
+"807","Phacelia spp.",21,"genus","cross_listed","WUPA_L","annual","forb","c3"
+"808","Tetraclea coulteri",2,"species","cross_listed","WUPA_L","perennial","forb",NA
+"809","Aristida havardii",53,"species","cross_listed","WUPA_L","perennial","graminoid","c4"
+"810","Hilaria jamesii",1297,"species","most_abundant, manual_soi, cross_listed","WUPA_S","perennial","graminoid","c4"
+"811","Euphorbia spp.",1211,"genus","most_abundant, cross_listed","WUPA_S","annual","forb","c4"
+"812","Muhlenbergia porteri",638,"species","most_abundant, manual_soi, cross_listed","WUPA_S","perennial","graminoid","c4"
+"813","Sphaeralcea spp.",398,"genus","most_abundant, cross_listed","WUPA_S","perennial","forb","c3"
+"814","Bouteloua eriopoda",339,"species","most_abundant, manual_soi, cross_listed","WUPA_S","perennial","graminoid","c4"
+"815","Stephanomeria spp.",282,"genus","most_abundant, cross_listed","WUPA_S","perennial","forb","c3"
+"816","Mentzelia albicaulis",262,"species","most_abundant, cross_listed","WUPA_S","annual","forb","c3"
+"817","Dasyochloa pulchella",217,"species","most_abundant, cross_listed","WUPA_S","perennial","graminoid","c4"
+"818","Achnatherum hymenoides",213,"species","most_abundant, manual_soi, cross_listed","WUPA_S","perennial","graminoid","c3"
+"819","Euphorbia fendleri",204,"species","most_abundant","WUPA_S","perennial","forb","c4"
+"820","Phacelia spp.",188,"genus","most_abundant","WUPA_S","annual","forb","c3"
+"821","Tetraclea coulteri",173,"species","most_abundant","WUPA_S","perennial","forb",NA
+"822","Astragalus spp.",125,"genus","most_abundant, cross_listed","WUPA_S","perennial","forb","c3"
+"823","Salsola tragus",106,"species","most_abundant, cross_listed","WUPA_S","annual","forb","c4"
+"824","Mentzelia spp.",102,"genus","most_abundant, cross_listed","WUPA_S","perennial","forb","c3"
+"825","Hesperostipa neomexicana",86,"species","manual_soi, cross_listed","WUPA_S","perennial","graminoid","c3"
+"826","Sporobolus spp.",91,"genus","manual_soi, cross_listed","WUPA_S","perennial","graminoid","c4"
+"827","Chaetopappa ericoides",60,"species","cross_listed","WUPA_S","perennial","forb","c3"
+"828","Descurainia pinnata",13,"species","cross_listed","WUPA_S","annual","forb","c3"
+"829","Elymus elymoides",17,"species","cross_listed","WUPA_S","perennial","graminoid","c3"
+"830","Aristida purpurea",59,"species","cross_listed","WUPA_S","perennial","graminoid","c4"
+"831","Munroa squarrosa",4,"species","cross_listed","WUPA_S","annual","graminoid","c4"
+"832","Amaranthus spp.",5,"genus","cross_listed","WUPA_S","annual","forb","c4"
+"833","Cryptantha spp.",3,"genus","cross_listed","WUPA_S","annual","forb","c3"
+"834","Ambrosia acanthicarpa",11,"species","cross_listed","WUPA_S","annual","forb","c3"
+"835","Streptanthella longirostris",1,"species","cross_listed","WUPA_S","annual","forb","c3"
+"836","Bouteloua barbata",25,"species","cross_listed","WUPA_S","annual","graminoid","c4"
+"837","Solanum elaeagnifolium",60,"species","cross_listed","WUPA_S","perennial","forb",NA
+"838","Euphorbia exstipulata",42,"species","cross_listed","WUPA_S","annual","forb",NA
+"839","Zinnia grandiflora",43,"species","cross_listed","WUPA_S","perennial","forb","c3"
+"840","Aristida havardii",8,"species","cross_listed","WUPA_S","perennial","graminoid","c4"
+"841","Tiquilia hispidissima",25,"species","cross_listed","WUPA_S","perennial","forb",NA
+"842","Tragopogon dubius",1,"species","cross_listed","WUPA_S","biennial","forb","c3"
+"843","Bromus tectorum",2520,"species","most_abundant, cross_listed","ARCH","annual","graminoid","c3"
+"844","Plantago patagonica",830,"species","most_abundant, cross_listed","ARCH","annual","forb","c3"
+"845","Vulpia octoflora",673,"species","most_abundant, cross_listed","ARCH","annual","graminoid","c3"
+"846","Salsola tragus",420,"species","most_abundant, cross_listed","ARCH","annual","forb","c4"
+"847","Cryptantha crassisepala",307,"species","most_abundant, cross_listed","ARCH","annual","forb","c3"
+"848","Achnatherum hymenoides",221,"species","most_abundant, manual_soi, cross_listed","ARCH","perennial","graminoid","c3"
+"849","Pleuraphis jamesii",172,"species","most_abundant, manual_soi, cross_listed","ARCH","perennial","graminoid","c4"
+"850","Sporobolus cryptandrus",155,"species","most_abundant, manual_soi, cross_listed","ARCH","perennial","graminoid","c4"
+"851","Stipa",69,"species","most_abundant, cross_listed","ARCH",NA,NA,NA
+"852","Eremopyrum triticeum",66,"species","most_abundant","ARCH","annual","graminoid","c3"
+"853","Sphaeralcea parvifolia",59,"species","most_abundant","ARCH","perennial","forb",NA
+"854","Oenothera pallida",54,"species","most_abundant, cross_listed","ARCH","perennial","forb","c3"
+"855","Streptanthella longirostris",40,"species","most_abundant, cross_listed","ARCH","annual","forb","c3"
+"856","Lappula occidentalis",39,"species","most_abundant, cross_listed","ARCH","annual","forb","c3"
+"857","Hesperostipa comata",37,"genus","most_abundant, cross_listed","ARCH","perennial","graminoid","c3"
+"858","Chaetopappa ericoides",12,"species","cross_listed","ARCH","perennial","forb","c3"
+"859","Descurainia pinnata",12,"species","cross_listed","ARCH","annual","forb","c3"
+"860","Erodium cicutarium",3,"species","cross_listed","ARCH","annual","forb","c3"
+"861","Aristida purpurea",4,"species","cross_listed","ARCH","perennial","graminoid","c4"
+"862","Poa fendleriana",1,"species","cross_listed","ARCH","perennial","graminoid","c3"
+"863","Abronia fragrans",5,"species","cross_listed","ARCH","perennial","forb","c3"
+"864","Stephanomeria exigua",2,"species","cross_listed","ARCH","annual","forb","c3"
+"865","Erigeron bellidiastrum",1,"species","cross_listed","ARCH","annual","forb","c3"
+"866","Hymenopappus filifolius",1,"species","cross_listed","ARCH","perennial","forb","c3"
+"867","Chaenactis stevioides",27,"species","cross_listed","ARCH","annual","forb","c3"
+"868","Ipomopsis gunnisonii",1,"species","cross_listed","ARCH","annual","forb","c3"
+"869","Petradoria pumila",2,"species","cross_listed","ARCH","perennial","forb",NA
+"870","Cordylanthus wrightii",4,"species","cross_listed","ARCH","annual","forb","c3"
+"871","Comandra umbellata",2,"species","cross_listed","ARCH","perennial","forb","c3"
+"872","Townsendia annua",1,"species","cross_listed","ARCH","annual","forb","c3"
+"873","Rumex hymenosepalus",37,"species","cross_listed","ARCH","perennial","forb","c3"
+"874","Mentzelia albicaulis",4,"species","cross_listed","ARCH","annual","forb","c3"
+"875","Sporobolus",11,"species","cross_listed","ARCH",NA,NA,NA
+"876","Sporobolus contractus",7,"species","cross_listed","ARCH","perennial","graminoid","c4"
+"877","Muhlenbergia pungens",6,"species","cross_listed","ARCH","perennial","graminoid","c4"
+"878","Sporobolus flexuosus",13,"species","cross_listed","ARCH","perennial","graminoid","c4"
+"879","Tragopogon dubius",1,"species","cross_listed","ARCH","biennial","forb","c3"
+"880","Poa fendleriana",3248,"species","most_abundant, manual_soi, cross_listed","BLCA","perennial","graminoid","c3"
+"881","Achnatherum lettermanii",929,"species","most_abundant, manual_soi","BLCA","perennial","graminoid","c3"
+"882","Hesperostipa comata",670,"genus","most_abundant, manual_soi, cross_listed","BLCA","perennial","graminoid","c3"
+"883","Carex",665,"species","most_abundant","BLCA",NA,NA,NA
+"884","Koeleria macrantha",631,"species","most_abundant, cross_listed","BLCA","perennial","graminoid","c3"
+"885","Phlox hoodii",452,"species","most_abundant, cross_listed","BLCA","perennial","forb",NA
+"886","Stipa",430,"species","most_abundant, cross_listed","BLCA",NA,NA,NA
+"887","Elymus elymoides",398,"species","most_abundant, manual_soi, cross_listed","BLCA","perennial","graminoid","c3"
+"888","Bouteloua gracilis",371,"species","most_abundant, cross_listed","BLCA","perennial","graminoid","c4"
+"889","Achnatherum hymenoides",228,"species","most_abundant, cross_listed","BLCA","perennial","graminoid","c3"
+"890","Pascopyrum smithii",214,"species","most_abundant, cross_listed","BLCA","perennial","graminoid","c3"
+"891","Phlox austromontana",168,"species","most_abundant","BLCA","perennial","forb",NA
+"892","Poa pratensis",161,"species","most_abundant, cross_listed","BLCA","perennial","graminoid","c3"
+"893","Penstemon caespitosus",151,"genus","most_abundant","BLCA","perennial","forb",NA
+"894","Arenaria congesta",132,"species","most_abundant","BLCA","perennial","forb",NA
+"895","Pleuraphis jamesii",55,"species","manual_soi, cross_listed","BLCA","perennial","graminoid","c4"
+"896","Bromus tectorum",1,"species","cross_listed","BLCA","annual","graminoid","c3"
+"897","Chaetopappa ericoides",2,"species","cross_listed","BLCA","perennial","forb","c3"
+"898","Aristida purpurea",1,"species","cross_listed","BLCA","perennial","graminoid","c4"
+"899","Lappula occidentalis",1,"species","cross_listed","BLCA","annual","forb","c3"
+"900","Taraxacum officinale",5,"species","cross_listed","BLCA","perennial","forb","c3"
+"901","Achillea millefolium",37,"species","cross_listed","BLCA","perennial","forb",NA
+"902","Vicia americana",47,"species","cross_listed","BLCA","perennial","forb",NA
+"903","Festuca thurberi",45,"species","cross_listed","BLCA","perennial","graminoid","c3"
+"904","Artemisia carruthii",119,"species","cross_listed","BLCA","perennial","forb",NA
+"905","Heterotheca villosa",38,"species","cross_listed","BLCA","perennial","forb",NA
+"906","Packera multilobata",12,"species","cross_listed","BLCA","perennial","forb",NA
+"907","Erigeron speciosus",3,"genus","cross_listed","BLCA","perennial","forb",NA
+"908","Antennaria parvifolia",14,"species","cross_listed","BLCA","perennial","forb",NA
+"909","Eriogonum racemosum",40,"species","cross_listed","BLCA","perennial","forb","c3"
+"910","Eriogonum umbellatum",31,"species","cross_listed","BLCA","perennial","forb",NA
+"911","Stenotus armerioides",29,"species","cross_listed","BLCA","perennial","forb",NA
+"912","Comandra umbellata",30,"species","cross_listed","BLCA","perennial","forb","c3"
+"913","Erigeron flagellaris",9,"species","cross_listed","BLCA","perennial","forb",NA
+"914","Sporobolus cryptandrus",10,"species","cross_listed","BLCA","perennial","graminoid","c4"
+"915","Poa secunda",23,"species","cross_listed","BLCA","perennial","graminoid","c3"
+"916","Elymus",49,"species","cross_listed","BLCA",NA,NA,NA
+"917","Lupinus argenteus",129,"species","cross_listed","BLCA","perennial","forb",NA
+"918","Sphaeralcea coccinea",100,"species","cross_listed","BLCA","perennial","forb",NA
+"919","Elymus lanceolatus",2,"species","cross_listed","BLCA","perennial","graminoid","c3"
+"920","Pseudoroegneria spicata",1,"genus","cross_listed","BLCA","perennial","graminoid","c3"
+"921","Astragalus convallarius",102,"species","cross_listed","BLCA","perennial","forb",NA
+"922","Heliomeris multiflora",4,"species","cross_listed","BLCA","perennial","forb","c3"
+"923","Melilotus officinalis",3,"species","cross_listed","BLCA","annual","forb",NA
+"924","Hesperostipa comata",2740,"genus","most_abundant, manual_soi, cross_listed","CANY","perennial","graminoid","c3"
+"925","Plantago patagonica",2029,"species","most_abundant, cross_listed","CANY","annual","forb","c3"
+"926","Achnatherum hymenoides",1565,"species","most_abundant, manual_soi, cross_listed","CANY","perennial","graminoid","c3"
+"927","Sporobolus cryptandrus",1413,"species","most_abundant, manual_soi, cross_listed","CANY","perennial","graminoid","c4"
+"928","Pleuraphis jamesii",1277,"species","most_abundant, manual_soi, cross_listed","CANY","perennial","graminoid","c4"
+"929","Bouteloua gracilis",1049,"species","most_abundant, cross_listed","CANY","perennial","graminoid","c4"
+"930","Vulpia octoflora",730,"species","most_abundant, cross_listed","CANY","annual","graminoid","c3"
+"931","Stipa",626,"species","most_abundant, cross_listed","CANY",NA,NA,NA
+"932","Lappula occidentalis",498,"species","most_abundant, cross_listed","CANY","annual","forb","c3"
+"933","Sporobolus",470,"species","most_abundant, cross_listed","CANY",NA,NA,NA
+"934","Bromus tectorum",457,"species","most_abundant, cross_listed","CANY","annual","graminoid","c3"
+"935","Salsola tragus",338,"species","most_abundant, cross_listed","CANY","annual","forb","c4"
+"936","Cryptantha crassisepala",284,"species","most_abundant, cross_listed","CANY","annual","forb","c3"
+"937","Descurainia pinnata",204,"species","most_abundant, cross_listed","CANY","annual","forb","c3"
+"938","Sporobolus contractus",199,"species","most_abundant, cross_listed","CANY","perennial","graminoid","c4"
+"939","Sporobolus airoides",3,"species","manual_soi, cross_listed","CANY","perennial","graminoid","c4"
+"940","Chaetopappa ericoides",31,"species","cross_listed","CANY","perennial","forb","c3"
+"941","Halogeton glomeratus",8,"species","cross_listed","CANY","annual","forb","c4"
+"942","Erodium cicutarium",16,"species","cross_listed","CANY","annual","forb","c3"
+"943","Elymus elymoides",18,"species","cross_listed","CANY","perennial","graminoid","c3"
+"944","Aristida purpurea",72,"species","cross_listed","CANY","perennial","graminoid","c4"
+"945","Poa pratensis",1,"species","cross_listed","CANY","perennial","graminoid","c3"
+"946","Poa fendleriana",6,"species","cross_listed","CANY","perennial","graminoid","c3"
+"947","Artemisia campestris",15,"species","cross_listed","CANY","perennial","forb",NA
+"948","Heterotheca villosa",7,"species","cross_listed","CANY","perennial","forb",NA
+"949","Abronia fragrans",31,"species","cross_listed","CANY","perennial","forb","c3"
+"950","Stephanomeria exigua",21,"species","cross_listed","CANY","annual","forb","c3"
+"951","Linum aristatum",25,"species","cross_listed","CANY","annual","forb","c3"
+"952","Hymenopappus filifolius",72,"species","cross_listed","CANY","perennial","forb","c3"
+"953","Chaenactis stevioides",146,"species","cross_listed","CANY","annual","forb","c3"
+"954","Oenothera pallida",145,"species","cross_listed","CANY","perennial","forb","c3"
+"955","Mentzelia multiflora",16,"species","cross_listed","CANY","perennial","forb","c3"
+"956","Ambrosia acanthicarpa",1,"species","cross_listed","CANY","annual","forb","c3"
+"957","Lupinus pusillus",6,"species","cross_listed","CANY","annual","forb","c3"
+"958","Streptanthella longirostris",40,"species","cross_listed","CANY","annual","forb","c3"
+"959","Packera multilobata",146,"species","cross_listed","CANY","perennial","forb",NA
+"960","Draba cuneifolia",5,"species","cross_listed","CANY","annual","forb","c3"
+"961","Phlox hoodii",3,"species","cross_listed","CANY","perennial","forb",NA
+"962","Petradoria pumila",1,"species","cross_listed","CANY","perennial","forb",NA
+"963","Cordylanthus wrightii",2,"species","cross_listed","CANY","annual","forb","c3"
+"964","Streptanthus cordatus",2,"species","cross_listed","CANY","biennial","forb",NA
+"965","Stenotus armerioides",4,"species","cross_listed","CANY","perennial","forb",NA
+"966","Comandra umbellata",1,"species","cross_listed","CANY","perennial","forb","c3"
+"967","Townsendia annua",45,"species","cross_listed","CANY","annual","forb","c3"
+"968","Ipomopsis longiflora",13,"species","cross_listed","CANY","annual","forb","c3"
+"969","Rumex hymenosepalus",43,"species","cross_listed","CANY","perennial","forb","c3"
+"970","Mentzelia albicaulis",92,"species","cross_listed","CANY","annual","forb","c3"
+"971","Sphaeralcea parvifolia",118,"species","cross_listed","CANY","perennial","forb",NA
+"972","Pascopyrum smithii",109,"species","cross_listed","CANY","perennial","graminoid","c3"
+"973","Muhlenbergia pungens",59,"species","cross_listed","CANY","perennial","graminoid","c4"
+"974","Poa secunda",6,"species","cross_listed","CANY","perennial","graminoid","c3"
+"975","Elymus",22,"species","cross_listed","CANY",NA,NA,NA
+"976","Sphaeralcea coccinea",31,"species","cross_listed","CANY","perennial","forb",NA
+"977","Artemisia ludoviciana",15,"species","cross_listed","CANY","perennial","forb","c3"
+"978","Bromus rubens",1,"species","cross_listed","CANY","annual","graminoid","c3"
+"979","Sporobolus flexuosus",43,"species","cross_listed","CANY","perennial","graminoid","c4"
+"980","Amsonia tomentosa",32,"species","cross_listed","CANY","perennial","forb","c3"
+"981","Tragopogon dubius",5,"species","cross_listed","CANY","biennial","forb","c3"
+"982","Achnatherum hymenoides",4281,"species","most_abundant, manual_soi, cross_listed","CARE","perennial","graminoid","c3"
+"983","Pleuraphis jamesii",3905,"species","most_abundant, manual_soi, cross_listed","CARE","perennial","graminoid","c4"
+"984","Bouteloua gracilis",2914,"species","most_abundant, manual_soi, cross_listed","CARE","perennial","graminoid","c4"
+"985","Sporobolus airoides",2883,"species","most_abundant, manual_soi, cross_listed","CARE","perennial","graminoid","c4"
+"986","Stipa",749,"species","most_abundant, cross_listed","CARE",NA,NA,NA
+"987","Hesperostipa comata",596,"genus","most_abundant, cross_listed","CARE","perennial","graminoid","c3"
+"988","Sporobolus cryptandrus",586,"species","most_abundant, cross_listed","CARE","perennial","graminoid","c4"
+"989","Plantago patagonica",578,"species","most_abundant, cross_listed","CARE","annual","forb","c3"
+"990","Muhlenbergia pungens",493,"species","most_abundant","CARE","perennial","graminoid","c4"
+"991","Salsola tragus",468,"species","most_abundant, cross_listed","CARE","annual","forb","c4"
+"992","Aristida purpurea",239,"species","most_abundant, cross_listed","CARE","perennial","graminoid","c4"
+"993","Lupinus pusillus",160,"species","most_abundant, cross_listed","CARE","annual","forb","c3"
+"994","Sporobolus",154,"species","most_abundant, cross_listed","CARE",NA,NA,NA
+"995","Cryptantha crassisepala",151,"species","most_abundant, cross_listed","CARE","annual","forb","c3"
+"996","Lappula occidentalis",121,"species","most_abundant, cross_listed","CARE","annual","forb","c3"
+"997","Bromus tectorum",89,"species","cross_listed","CARE","annual","graminoid","c3"
+"998","Chaetopappa ericoides",22,"species","cross_listed","CARE","perennial","forb","c3"
+"999","Halogeton glomeratus",99,"species","cross_listed","CARE","annual","forb","c4"
+"1000","Descurainia pinnata",17,"species","cross_listed","CARE","annual","forb","c3"
+"1001","Elymus elymoides",46,"species","cross_listed","CARE","perennial","graminoid","c3"
+"1002","Artemisia campestris",17,"species","cross_listed","CARE","perennial","forb",NA
+"1003","Vulpia octoflora",46,"species","cross_listed","CARE","annual","graminoid","c3"
+"1004","Heterotheca villosa",4,"species","cross_listed","CARE","perennial","forb",NA
+"1005","Abronia fragrans",6,"species","cross_listed","CARE","perennial","forb","c3"
+"1006","Linum aristatum",33,"species","cross_listed","CARE","annual","forb","c3"
+"1007","Erigeron bellidiastrum",3,"species","cross_listed","CARE","annual","forb","c3"
+"1008","Hymenopappus filifolius",88,"species","cross_listed","CARE","perennial","forb","c3"
+"1009","Chaenactis stevioides",4,"species","cross_listed","CARE","annual","forb","c3"
+"1010","Oenothera pallida",69,"species","cross_listed","CARE","perennial","forb","c3"
+"1011","Ambrosia acanthicarpa",67,"species","cross_listed","CARE","annual","forb","c3"
+"1012","Streptanthella longirostris",65,"species","cross_listed","CARE","annual","forb","c3"
+"1013","Phlox hoodii",2,"species","cross_listed","CARE","perennial","forb",NA
+"1014","Cordylanthus wrightii",6,"species","cross_listed","CARE","annual","forb","c3"
+"1015","Streptanthus cordatus",2,"species","cross_listed","CARE","biennial","forb",NA
+"1016","Comandra umbellata",9,"species","cross_listed","CARE","perennial","forb","c3"
+"1017","Bouteloua barbata",2,"species","cross_listed","CARE","annual","graminoid","c4"
+"1018","Townsendia annua",20,"species","cross_listed","CARE","annual","forb","c3"
+"1019","Bouteloua eriopoda",5,"species","cross_listed","CARE","perennial","graminoid","c4"
+"1020","Hesperostipa neomexicana",49,"genus","cross_listed","CARE","perennial","graminoid","c3"
+"1021","Chenopodium leptophyllum",16,"species","cross_listed","CARE","annual","forb","c3"
+"1022","Mentzelia albicaulis",19,"species","cross_listed","CARE","annual","forb","c3"
+"1023","Dasyochloa pulchella",3,"species","cross_listed","CARE","perennial","graminoid","c4"
+"1024","Sphaeralcea parvifolia",116,"species","cross_listed","CARE","perennial","forb",NA
+"1025","Pascopyrum smithii",2,"species","cross_listed","CARE","perennial","graminoid","c3"
+"1026","Sporobolus contractus",10,"species","cross_listed","CARE","perennial","graminoid","c4"
+"1027","Lupinus argenteus",3,"species","cross_listed","CARE","perennial","forb",NA
+"1028","Sphaeralcea coccinea",93,"species","cross_listed","CARE","perennial","forb",NA
+"1029","Elymus lanceolatus",2,"species","cross_listed","CARE","perennial","graminoid","c3"
+"1030","Astragalus convallarius",28,"species","cross_listed","CARE","perennial","forb",NA
+"1031","Sporobolus flexuosus",4,"species","cross_listed","CARE","perennial","graminoid","c4"
+"1032","Hesperostipa comata",4409,"genus","most_abundant, manual_soi, cross_listed","DINO","perennial","graminoid","c3"
+"1033","Bromus tectorum",2215,"species","most_abundant, cross_listed","DINO","annual","graminoid","c3"
+"1034","Poa secunda",1135,"species","most_abundant, manual_soi, cross_listed","DINO","perennial","graminoid","c3"
+"1035","Balsamorhiza sagittata",1094,"species","most_abundant","DINO","perennial","forb",NA
+"1036","Heterotheca villosa",1082,"species","most_abundant, cross_listed","DINO","perennial","forb",NA
+"1037","Pascopyrum smithii",1045,"species","most_abundant, cross_listed","DINO","perennial","graminoid","c3"
+"1038","Koeleria macrantha",886,"species","most_abundant, cross_listed","DINO","perennial","graminoid","c3"
+"1039","Elymus",789,"species","most_abundant","DINO",NA,NA,NA
+"1040","Poa fendleriana",755,"species","most_abundant, manual_soi, cross_listed","DINO","perennial","graminoid","c3"
+"1041","Stipa",743,"species","most_abundant, cross_listed","DINO",NA,NA,NA
+"1042","Lupinus argenteus",736,"species","most_abundant","DINO","perennial","forb",NA
+"1043","Sphaeralcea coccinea",711,"species","most_abundant","DINO","perennial","forb",NA
+"1044","Elymus lanceolatus",637,"species","most_abundant","DINO","perennial","graminoid","c3"
+"1045","Pseudoroegneria spicata",531,"genus","most_abundant, cross_listed","DINO","perennial","graminoid","c3"
+"1046","Astragalus convallarius",523,"species","most_abundant","DINO","perennial","forb",NA
+"1047","Pleuraphis jamesii",224,"species","manual_soi, cross_listed","DINO","perennial","graminoid","c4"
+"1048","Salsola tragus",76,"species","cross_listed","DINO","annual","forb","c4"
+"1049","Chaetopappa ericoides",21,"species","cross_listed","DINO","perennial","forb","c3"
+"1050","Halogeton glomeratus",1,"species","cross_listed","DINO","annual","forb","c4"
+"1051","Descurainia pinnata",40,"species","cross_listed","DINO","annual","forb","c3"
+"1052","Erodium cicutarium",9,"species","cross_listed","DINO","annual","forb","c3"
+"1053","Elymus elymoides",359,"species","cross_listed","DINO","perennial","graminoid","c3"
+"1054","Achnatherum hymenoides",119,"species","cross_listed","DINO","perennial","graminoid","c3"
+"1055","Lappula occidentalis",68,"species","cross_listed","DINO","annual","forb","c3"
+"1056","Poa pratensis",37,"species","cross_listed","DINO","perennial","graminoid","c3"
+"1057","Taraxacum officinale",25,"species","cross_listed","DINO","perennial","forb","c3"
+"1058","Achillea millefolium",58,"species","cross_listed","DINO","perennial","forb",NA
+"1059","Plantago patagonica",60,"species","cross_listed","DINO","annual","forb","c3"
+"1060","Vulpia octoflora",20,"species","cross_listed","DINO","annual","graminoid","c3"
+"1061","Erigeron divergens",23,"species","cross_listed","DINO","perennial","forb","c3"
+"1062","Oenothera pallida",3,"species","cross_listed","DINO","perennial","forb","c3"
+"1063","Streptanthella longirostris",1,"species","cross_listed","DINO","annual","forb","c3"
+"1064","Pseudostellaria jamesiana",8,"species","cross_listed","DINO","perennial","forb",NA
+"1065","Packera multilobata",14,"species","cross_listed","DINO","perennial","forb",NA
+"1066","Antennaria parvifolia",16,"species","cross_listed","DINO","perennial","forb",NA
+"1067","Phlox hoodii",327,"species","cross_listed","DINO","perennial","forb",NA
+"1068","Petradoria pumila",221,"species","cross_listed","DINO","perennial","forb",NA
+"1069","Eriogonum umbellatum",29,"species","cross_listed","DINO","perennial","forb",NA
+"1070","Stenotus armerioides",83,"species","cross_listed","DINO","perennial","forb",NA
+"1071","Comandra umbellata",138,"species","cross_listed","DINO","perennial","forb","c3"
+"1072","Cryptantha crassisepala",1,"species","cross_listed","DINO","annual","forb","c3"
+"1073","Sporobolus cryptandrus",57,"species","cross_listed","DINO","perennial","graminoid","c4"
+"1074","Sphaeralcea parvifolia",2,"species","cross_listed","DINO","perennial","forb",NA
+"1075","Achnatherum lettermanii",73,"species","cross_listed","DINO","perennial","graminoid","c3"
+"1076","Carex",24,"species","cross_listed","DINO",NA,NA,NA
+"1077","Phlox austromontana",79,"species","cross_listed","DINO","perennial","forb",NA
+"1078","Arenaria congesta",7,"species","cross_listed","DINO","perennial","forb",NA
+"1079","Sporobolus",2,"species","cross_listed","DINO",NA,NA,NA
+"1080","Sporobolus contractus",1,"species","cross_listed","DINO","perennial","graminoid","c4"
+"1081","Artemisia ludoviciana",2,"species","cross_listed","DINO","perennial","forb","c3"
+"1082","Tragopogon dubius",177,"species","cross_listed","DINO","biennial","forb","c3"
+"1083","Tridens muticus",479,"species","most_abundant, manual_soi, cross_listed","BIBE","perennial","graminoid",NA
+"1084","Bouteloua ramosa",465,"species","most_abundant, manual_soi","BIBE","perennial","graminoid",NA
+"1085","Heteropogon contortus",285,"species","most_abundant, manual_soi, cross_listed","BIBE","perennial","graminoid",NA
+"1086","Bouteloua curtipendula",270,"species","most_abundant, manual_soi, cross_listed","BIBE","perennial","graminoid","c4"
+"1087","Aristida purpurea",137,"species","most_abundant, cross_listed","BIBE","perennial","graminoid","c4"
+"1088","Aristida ternipes",92,"species","most_abundant, cross_listed","BIBE","perennial","graminoid","c4"
+"1089","Panicum hallii",85,"species","most_abundant, cross_listed","BIBE","perennial","graminoid",NA
+"1090","Hilaria mutica",58,"species","most_abundant","BIBE","perennial","graminoid",NA
+"1091","Eragrostis lehmanniana",57,"species","most_abundant, cross_listed","BIBE","perennial","graminoid","c4"
+"1092","Digitaria cognata",54,"species","most_abundant","BIBE","perennial","graminoid","c4"
+"1093","Bouteloua trifida",42,"species","most_abundant","BIBE","perennial","graminoid",NA
+"1094","Digitaria californica",42,"species","most_abundant, cross_listed","BIBE","perennial","graminoid","c4"
+"1095","Dalea formosa",39,"species","most_abundant, cross_listed","BIBE","perennial","forb",NA
+"1096","Aristida havardii",36,"species","most_abundant","BIBE","perennial","graminoid","c4"
+"1097","Leptochloa dubia",33,"species","most_abundant, cross_listed","BIBE","perennial","graminoid",NA
+"1098","Hesperidanthus linearifolius",2,"species","cross_listed","BIBE","perennial","forb",NA
+"1099","Bouteloua eriopoda",6,"species","cross_listed","BIBE","perennial","graminoid","c4"
+"1100","Evolvulus nuttallianus",1,"species","cross_listed","BIBE","perennial","forb","c3"
+"1101","Muhlenbergia porteri",1,"species","cross_listed","BIBE","perennial","graminoid","c4"
+"1102","Dasyochloa pulchella",10,"species","cross_listed","BIBE","perennial","graminoid","c4"
+"1103","Bouteloua hirsuta",30,"species","cross_listed","BIBE","perennial","graminoid","c4"
+"1104","Eragrostis intermedia",8,"species","cross_listed","BIBE","perennial","graminoid","c4"
+"1105","Sida abutilifolia",1,"species","cross_listed","BIBE",NA,NA,NA
+"1106","Bothriochloa barbinodis",5,"species","cross_listed","BIBE","perennial","graminoid",NA
+"1107","Artemisia ludoviciana",1,"species","cross_listed","BIBE","perennial","forb","c3"
+"1108","Allionia incarnata",1,"species","cross_listed","BIBE","annual","forb",NA
+"1109","Menodora scabra",1,"species","cross_listed","BIBE","perennial","forb","c3"
+"1110","Tridens muticus",1100,"species","most_abundant, manual_soi, cross_listed","CAVE","perennial","graminoid",NA
+"1111","Muhlenbergia setifolia",1095,"species","most_abundant, manual_soi, cross_listed","CAVE","perennial","graminoid","c4"
+"1112","Leptochloa dubia",683,"species","most_abundant, manual_soi, cross_listed","CAVE","perennial","graminoid",NA
+"1113","Bouteloua curtipendula",552,"species","most_abundant, manual_soi, cross_listed","CAVE","perennial","graminoid","c4"
+"1114","Aristida purpurea",477,"species","most_abundant, cross_listed","CAVE","perennial","graminoid","c4"
+"1115","Bouteloua eriopoda",456,"species","most_abundant, cross_listed","CAVE","perennial","graminoid","c4"
+"1116","Bouteloua hirsuta",393,"species","most_abundant, cross_listed","CAVE","perennial","graminoid","c4"
+"1117","Bouteloua gracilis",292,"species","most_abundant, cross_listed","CAVE","perennial","graminoid","c4"
+"1118","Panicum hallii",266,"species","most_abundant, cross_listed","CAVE","perennial","graminoid",NA
+"1119","Dalea formosa",210,"species","most_abundant, cross_listed","CAVE","perennial","forb",NA
+"1120","Eragrostis intermedia",210,"species","most_abundant, cross_listed","CAVE","perennial","graminoid","c4"
+"1121","Muhlenbergia dubia",192,"species","most_abundant, cross_listed","CAVE","perennial","graminoid","c4"
+"1122","Erioneuron pilosum",186,"species","most_abundant","CAVE","perennial","graminoid",NA
+"1123","Sporobolus cryptandrus",118,"species","most_abundant, cross_listed","CAVE","perennial","graminoid","c4"
+"1124","Sida abutilifolia",85,"species","most_abundant","CAVE",NA,NA,NA
+"1125","Chaetopappa ericoides",15,"species","cross_listed","CAVE","perennial","forb","c3"
+"1126","Elymus elymoides",1,"species","cross_listed","CAVE","perennial","graminoid","c3"
+"1127","Amauriopsis dissecta",2,"species","cross_listed","CAVE","perennial","forb","c3"
+"1128","Schizachyrium scoparium",11,"species","cross_listed","CAVE","perennial","graminoid",NA
+"1129","Glandularia bipinnatifida",12,"species","cross_listed","CAVE","annual","forb",NA
+"1130","Hesperidanthus linearifolius",2,"species","cross_listed","CAVE","perennial","forb",NA
+"1131","Solanum elaeagnifolium",2,"species","cross_listed","CAVE","perennial","forb",NA
+"1132","Kallstroemia parviflora",2,"species","cross_listed","CAVE","annual","forb","c4"
+"1133","Hesperostipa neomexicana",1,"species","cross_listed","CAVE","perennial","graminoid","c3"
+"1134","Evolvulus nuttallianus",2,"species","cross_listed","CAVE","perennial","forb","c3"
+"1135","Zinnia grandiflora",3,"species","cross_listed","CAVE","perennial","forb","c3"
+"1136","Muhlenbergia porteri",5,"species","cross_listed","CAVE","perennial","graminoid","c4"
+"1137","Dasyochloa pulchella",2,"species","cross_listed","CAVE","perennial","graminoid","c4"
+"1138","Euphorbia fendleri",8,"species","cross_listed","CAVE","perennial","forb","c4"
+"1139","Sporobolus contractus",8,"species","cross_listed","CAVE","perennial","graminoid","c4"
+"1140","Sphaeralcea coccinea",2,"species","cross_listed","CAVE","perennial","forb",NA
+"1141","Hilaria mutica",34,"species","cross_listed","CAVE","perennial","graminoid",NA
+"1142","Eragrostis lehmanniana",21,"species","cross_listed","CAVE","perennial","graminoid","c4"
+"1143","Digitaria cognata",21,"species","cross_listed","CAVE","perennial","graminoid","c4"
+"1144","Bouteloua trifida",5,"species","cross_listed","CAVE","perennial","graminoid",NA
+"1145","Digitaria californica",2,"species","cross_listed","CAVE","perennial","graminoid","c4"
+"1146","Muhlenbergia emersleyi",78,"species","cross_listed","CAVE","perennial","graminoid","c4"
+"1147","Bothriochloa barbinodis",83,"species","cross_listed","CAVE","perennial","graminoid",NA
+"1148","Muhlenbergia alopecuroides",4,"species","cross_listed","CAVE","perennial","graminoid",NA
+"1149","Muhlenbergia phleoides",73,"species","cross_listed","CAVE","perennial","graminoid","c4"
+"1150","Bouteloua warnockii",23,"species","cross_listed","CAVE","perennial","graminoid","c4"
+"1151","Enneapogon desvauxii",70,"species","cross_listed","CAVE","perennial","graminoid","c4"
+"1152","Artemisia ludoviciana",6,"species","cross_listed","CAVE","perennial","forb","c3"
+"1153","Selaginella arizonica",3,"species","cross_listed","CAVE","perennial","forb","c3"
+"1154","Allionia incarnata",4,"species","cross_listed","CAVE","annual","forb",NA
+"1155","Menodora scabra",16,"species","cross_listed","CAVE","perennial","forb","c3"
+"1156","Sporobolus flexuosus",1,"species","cross_listed","CAVE","perennial","graminoid","c4"
+"1157","Muhlenbergia torreyi",7,"species","cross_listed","CAVE","perennial","graminoid","c4"
+"1158","Eragrostis lehmanniana",1752,"species","most_abundant, cross_listed","CHIR","perennial","graminoid","c4"
+"1159","Muhlenbergia emersleyi",1043,"species","most_abundant, manual_soi, cross_listed","CHIR","perennial","graminoid","c4"
+"1160","Bouteloua curtipendula",751,"species","most_abundant, manual_soi, cross_listed","CHIR","perennial","graminoid","c4"
+"1161","Heteropogon contortus",264,"species","most_abundant, manual_soi, cross_listed","CHIR","perennial","graminoid",NA
+"1162","Schizachyrium cirratum",212,"species","most_abundant, cross_listed","CHIR","perennial","graminoid","c4"
+"1163","Eragrostis intermedia",176,"species","most_abundant, cross_listed","CHIR","perennial","graminoid","c4"
+"1164","Aristida schiedeana",152,"species","most_abundant, cross_listed","CHIR","perennial","graminoid","c4"
+"1165","Muhlenbergia longiligula",127,"species","most_abundant, manual_soi","CHIR","perennial","graminoid","c4"
+"1166","Bothriochloa barbinodis",116,"species","most_abundant, cross_listed","CHIR","perennial","graminoid",NA
+"1167","Muhlenbergia alopecuroides",108,"species","most_abundant, cross_listed","CHIR","perennial","graminoid",NA
+"1168","Bouteloua hirsuta",65,"species","most_abundant, cross_listed","CHIR","perennial","graminoid","c4"
+"1169","Aristida ternipes",63,"species","most_abundant, cross_listed","CHIR","perennial","graminoid","c4"
+"1170","Hilaria belangeri",62,"species","most_abundant, cross_listed","CHIR",NA,"graminoid",NA
+"1171","Heliomeris multiflora",58,"species","most_abundant, cross_listed","CHIR","perennial","forb","c3"
+"1172","Bouteloua gracilis",53,"species","most_abundant, cross_listed","CHIR","perennial","graminoid","c4"
+"1173","Aristida purpurea",11,"species","cross_listed","CHIR","perennial","graminoid","c4"
+"1174","Amauriopsis dissecta",13,"species","cross_listed","CHIR","perennial","forb","c3"
+"1175","Glandularia bipinnatifida",45,"species","cross_listed","CHIR","annual","forb",NA
+"1176","Penstemon linarioides",1,"species","cross_listed","CHIR","perennial","forb","c3"
+"1177","Hesperidanthus linearifolius",17,"species","cross_listed","CHIR","perennial","forb",NA
+"1178","Comandra umbellata",4,"species","cross_listed","CHIR","perennial","forb","c3"
+"1179","Solanum elaeagnifolium",5,"species","cross_listed","CHIR","perennial","forb",NA
+"1180","Sporobolus cryptandrus",4,"species","cross_listed","CHIR","perennial","graminoid","c4"
+"1181","Digitaria californica",14,"species","cross_listed","CHIR","perennial","graminoid","c4"
+"1182","Leptochloa dubia",33,"species","cross_listed","CHIR","perennial","graminoid",NA
+"1183","Sida abutilifolia",1,"species","cross_listed","CHIR",NA,NA,NA
+"1184","Eragrostis curvula",2,"species","cross_listed","CHIR","perennial","graminoid","c4"
+"1185","Elionurus barbiculmis",10,"species","cross_listed","CHIR",NA,"graminoid",NA
+"1186","Aristida divaricata",2,"species","cross_listed","CHIR","perennial","graminoid","c4"
+"1187","Bouteloua repens",6,"species","cross_listed","CHIR","perennial","graminoid","c4"
+"1188","Artemisia ludoviciana",28,"species","cross_listed","CHIR","perennial","forb","c3"
+"1189","Cheilanthes fendleri",4,"species","cross_listed","CHIR","perennial","forb",NA
+"1190","Eragrostis lehmanniana",10513,"species","most_abundant, cross_listed","CORO","perennial","graminoid","c4"
+"1191","Bouteloua curtipendula",512,"species","most_abundant, manual_soi, cross_listed","CORO","perennial","graminoid","c4"
+"1192","Eragrostis intermedia",453,"species","most_abundant, manual_soi, cross_listed","CORO","perennial","graminoid","c4"
+"1193","Eragrostis curvula",275,"species","most_abundant, cross_listed","CORO","perennial","graminoid","c4"
+"1194","Leptochloa dubia",248,"species","most_abundant, cross_listed","CORO","perennial","graminoid",NA
+"1195","Aristida schiedeana",229,"species","most_abundant, cross_listed","CORO","perennial","graminoid","c4"
+"1196","Heteropogon contortus",195,"species","most_abundant, manual_soi, cross_listed","CORO","perennial","graminoid",NA
+"1197","Aristida ternipes",167,"species","most_abundant, cross_listed","CORO","perennial","graminoid","c4"
+"1198","Schizachyrium cirratum",148,"species","most_abundant, cross_listed","CORO","perennial","graminoid","c4"
+"1199","Melinis repens",147,"species","most_abundant","CORO","annual","graminoid",NA
+"1200","Bothriochloa barbinodis",137,"species","most_abundant, cross_listed","CORO","perennial","graminoid",NA
+"1201","Muhlenbergia emersleyi",84,"species","most_abundant, cross_listed","CORO","perennial","graminoid","c4"
+"1202","Elionurus barbiculmis",75,"species","most_abundant","CORO",NA,"graminoid",NA
+"1203","Heliomeris multiflora",58,"species","most_abundant, cross_listed","CORO","perennial","forb","c3"
+"1204","Aristida divaricata",52,"species","most_abundant","CORO","perennial","graminoid","c4"
+"1205","Aristida purpurea",2,"species","cross_listed","CORO","perennial","graminoid","c4"
+"1206","Bouteloua gracilis",16,"species","cross_listed","CORO","perennial","graminoid","c4"
+"1207","Erigeron divergens",32,"species","cross_listed","CORO","perennial","forb","c3"
+"1208","Hesperidanthus linearifolius",1,"species","cross_listed","CORO","perennial","forb",NA
+"1209","Ipomopsis longiflora",15,"species","cross_listed","CORO","annual","forb","c3"
+"1210","Solanum elaeagnifolium",7,"species","cross_listed","CORO","perennial","forb",NA
+"1211","Erigeron flagellaris",2,"species","cross_listed","CORO","perennial","forb",NA
+"1212","Evolvulus nuttallianus",1,"species","cross_listed","CORO","perennial","forb","c3"
+"1213","Digitaria cognata",2,"species","cross_listed","CORO","perennial","graminoid","c4"
+"1214","Digitaria californica",51,"species","cross_listed","CORO","perennial","graminoid","c4"
+"1215","Bouteloua hirsuta",48,"species","cross_listed","CORO","perennial","graminoid","c4"
+"1216","Sida abutilifolia",3,"species","cross_listed","CORO",NA,NA,NA
+"1217","Muhlenbergia alopecuroides",37,"species","cross_listed","CORO","perennial","graminoid",NA
+"1218","Bouteloua repens",6,"species","cross_listed","CORO","perennial","graminoid","c4"
+"1219","Bouteloua chondrosioides",1,"species","cross_listed","CORO","perennial","graminoid","c4"
+"1220","Acmispon wrightii",17,"species","cross_listed","CORO",NA,NA,NA
+"1221","Artemisia ludoviciana",28,"species","cross_listed","CORO","perennial","forb","c3"
+"1222","Stephanomeria pauciflora",1,"species","cross_listed","CORO","perennial","forb",NA
+"1223","Bouteloua eriopoda",1111,"species","most_abundant, manual_soi, cross_listed","FOBO","perennial","graminoid","c4"
+"1224","Bouteloua curtipendula",903,"species","most_abundant, manual_soi, cross_listed","FOBO","perennial","graminoid","c4"
+"1225","Eragrostis lehmanniana",799,"species","most_abundant, cross_listed","FOBO","perennial","graminoid","c4"
+"1226","Aristida ternipes",413,"species","most_abundant, manual_soi, cross_listed","FOBO","perennial","graminoid","c4"
+"1227","Muhlenbergia emersleyi",408,"species","most_abundant, manual_soi, cross_listed","FOBO","perennial","graminoid","c4"
+"1228","Bouteloua hirsuta",289,"species","most_abundant, cross_listed","FOBO","perennial","graminoid","c4"
+"1229","Bothriochloa barbinodis",180,"species","most_abundant, cross_listed","FOBO","perennial","graminoid",NA
+"1230","Heteropogon contortus",167,"species","most_abundant, cross_listed","FOBO","perennial","graminoid",NA
+"1231","Bouteloua gracilis",114,"species","most_abundant, cross_listed","FOBO","perennial","graminoid","c4"
+"1232","Aristida purpurea",105,"species","most_abundant, cross_listed","FOBO","perennial","graminoid","c4"
+"1233","Bouteloua repens",99,"species","most_abundant, cross_listed","FOBO","perennial","graminoid","c4"
+"1234","Leptochloa dubia",61,"species","most_abundant, cross_listed","FOBO","perennial","graminoid",NA
+"1235","Eragrostis intermedia",56,"species","most_abundant, cross_listed","FOBO","perennial","graminoid","c4"
+"1236","Digitaria californica",46,"species","most_abundant, cross_listed","FOBO","perennial","graminoid","c4"
+"1237","Schizachyrium cirratum",39,"species","most_abundant, cross_listed","FOBO","perennial","graminoid","c4"
+"1238","Glandularia bipinnatifida",1,"species","cross_listed","FOBO","annual","forb",NA
+"1239","Hesperidanthus linearifolius",1,"species","cross_listed","FOBO","perennial","forb",NA
+"1240","Bouteloua barbata",11,"species","cross_listed","FOBO","annual","graminoid","c4"
+"1241","Solanum elaeagnifolium",19,"species","cross_listed","FOBO","perennial","forb",NA
+"1242","Zinnia grandiflora",11,"species","cross_listed","FOBO","perennial","forb","c3"
+"1243","Muhlenbergia porteri",31,"species","cross_listed","FOBO","perennial","graminoid","c4"
+"1244","Dasyochloa pulchella",1,"species","cross_listed","FOBO","perennial","graminoid","c4"
+"1245","Sporobolus cryptandrus",3,"species","cross_listed","FOBO","perennial","graminoid","c4"
+"1246","Sporobolus airoides",7,"species","cross_listed","FOBO","perennial","graminoid","c4"
+"1247","Panicum hallii",2,"species","cross_listed","FOBO","perennial","graminoid",NA
+"1248","Aristida schiedeana",7,"species","cross_listed","FOBO","perennial","graminoid","c4"
+"1249","Muhlenbergia alopecuroides",26,"species","cross_listed","FOBO","perennial","graminoid",NA
+"1250","Hilaria belangeri",1,"species","cross_listed","FOBO",NA,"graminoid",NA
+"1251","Eragrostis curvula",8,"species","cross_listed","FOBO","perennial","graminoid","c4"
+"1252","Bouteloua chondrosioides",2,"species","cross_listed","FOBO","perennial","graminoid","c4"
+"1253","Muhlenbergia phleoides",1,"species","cross_listed","FOBO","perennial","graminoid","c4"
+"1254","Artemisia ludoviciana",1,"species","cross_listed","FOBO","perennial","forb","c3"
+"1255","Bouteloua curtipendula",1010,"species","most_abundant, manual_soi, cross_listed","FODA","perennial","graminoid","c4"
+"1256","Heteropogon contortus",283,"species","most_abundant, manual_soi, cross_listed","FODA","perennial","graminoid",NA
+"1257","Bouteloua gracilis",217,"species","most_abundant, manual_soi, cross_listed","FODA","perennial","graminoid","c4"
+"1258","Bouteloua eriopoda",204,"species","most_abundant, manual_soi, cross_listed","FODA","perennial","graminoid","c4"
+"1259","Bothriochloa barbinodis",164,"species","most_abundant, cross_listed","FODA","perennial","graminoid",NA
+"1260","Muhlenbergia emersleyi",144,"species","most_abundant, cross_listed","FODA","perennial","graminoid","c4"
+"1261","Aristida ternipes",121,"species","most_abundant, cross_listed","FODA","perennial","graminoid","c4"
+"1262","Bouteloua spp.",100,"genus","most_abundant, cross_listed","FODA","perennial","graminoid","c4"
+"1263","Bouteloua hirsuta",89,"species","most_abundant, cross_listed","FODA","perennial","graminoid","c4"
+"1264","Schizachyrium scoparium",60,"species","most_abundant, cross_listed","FODA","perennial","graminoid",NA
+"1265","Eragrostis intermedia",59,"species","most_abundant, cross_listed","FODA","perennial","graminoid","c4"
+"1266","Leptochloa dubia",52,"species","most_abundant, cross_listed","FODA","perennial","graminoid",NA
+"1267","Bouteloua chondrosioides",40,"species","most_abundant, cross_listed","FODA","perennial","graminoid","c4"
+"1268","Muhlenbergia phleoides",37,"species","most_abundant","FODA","perennial","graminoid","c4"
+"1269","Aristida purpurea",34,"species","most_abundant, cross_listed","FODA","perennial","graminoid","c4"
+"1270","Salsola tragus",2,"species","cross_listed","FODA","annual","forb","c4"
+"1271","Solanum elaeagnifolium",17,"species","cross_listed","FODA","perennial","forb",NA
+"1272","Evolvulus nuttallianus",1,"species","cross_listed","FODA","perennial","forb","c3"
+"1273","Zinnia grandiflora",5,"species","cross_listed","FODA","perennial","forb","c3"
+"1274","Dasyochloa pulchella",1,"species","cross_listed","FODA","perennial","graminoid","c4"
+"1275","Sporobolus cryptandrus",12,"species","cross_listed","FODA","perennial","graminoid","c4"
+"1276","Panicum hallii",8,"species","cross_listed","FODA","perennial","graminoid",NA
+"1277","Digitaria cognata",23,"species","cross_listed","FODA","perennial","graminoid","c4"
+"1278","Digitaria californica",13,"species","cross_listed","FODA","perennial","graminoid","c4"
+"1279","Dalea formosa",3,"species","cross_listed","FODA","perennial","forb",NA
+"1280","Sida abutilifolia",1,"species","cross_listed","FODA",NA,NA,NA
+"1281","Schizachyrium cirratum",10,"species","cross_listed","FODA","perennial","graminoid","c4"
+"1282","Aristida schiedeana",23,"species","cross_listed","FODA","perennial","graminoid","c4"
+"1283","Aristida divaricata",23,"species","cross_listed","FODA","perennial","graminoid","c4"
+"1284","Enneapogon desvauxii",6,"species","cross_listed","FODA","perennial","graminoid","c4"
+"1285","Artemisia ludoviciana",28,"species","cross_listed","FODA","perennial","forb","c3"
+"1286","Menodora scabra",1,"species","cross_listed","FODA","perennial","forb","c3"
+"1287","Bouteloua gracilis",784,"species","most_abundant, manual_soi, cross_listed","GICL","perennial","graminoid","c4"
+"1288","Bouteloua curtipendula",147,"species","most_abundant, manual_soi, cross_listed","GICL","perennial","graminoid","c4"
+"1289","Aristida schiedeana",107,"species","most_abundant, manual_soi, cross_listed","GICL","perennial","graminoid","c4"
+"1290","Bouteloua hirsuta",101,"species","most_abundant, cross_listed","GICL","perennial","graminoid","c4"
+"1291","Sporobolus cryptandrus",95,"species","most_abundant, cross_listed","GICL","perennial","graminoid","c4"
+"1292","Muhlenbergia spp.",90,"genus","most_abundant","GICL","perennial","graminoid","c4"
+"1293","Muhlenbergia alopecuroides",81,"species","most_abundant, cross_listed","GICL","perennial","graminoid",NA
+"1294","Muhlenbergia dubia",69,"species","most_abundant, cross_listed","GICL","perennial","graminoid","c4"
+"1295","Erigeron flagellaris",63,"species","most_abundant, cross_listed","GICL","perennial","forb",NA
+"1296","Poa fendleriana",60,"species","most_abundant, cross_listed","GICL","perennial","graminoid","c3"
+"1297","Aristida ternipes",35,"species","most_abundant, cross_listed","GICL","perennial","graminoid","c4"
+"1298","Elymus elymoides",28,"species","most_abundant, cross_listed","GICL","perennial","graminoid","c3"
+"1299","Artemisia carruthii",19,"species","most_abundant, cross_listed","GICL","perennial","forb",NA
+"1300","Acmispon wrightii",17,"species","most_abundant","GICL",NA,NA,NA
+"1301","Aristida purpurea",17,"species","most_abundant, cross_listed","GICL","perennial","graminoid","c4"
+"1302","Chaetopappa ericoides",7,"species","cross_listed","GICL","perennial","forb","c3"
+"1303","Koeleria macrantha",2,"species","cross_listed","GICL","perennial","graminoid","c3"
+"1304","Achillea millefolium",1,"species","cross_listed","GICL","perennial","forb",NA
+"1305","Verbascum thapsus",1,"species","cross_listed","GICL","biennial","forb",NA
+"1306","Penstemon barbatus",1,"species","cross_listed","GICL","perennial","forb",NA
+"1307","Sporobolus contractus",11,"species","cross_listed","GICL","perennial","graminoid","c4"
+"1308","Lupinus argenteus",1,"species","cross_listed","GICL","perennial","forb",NA
+"1309","Bouteloua chondrosioides",1,"species","cross_listed","GICL","perennial","graminoid","c4"
+"1310","Artemisia ludoviciana",6,"species","cross_listed","GICL","perennial","forb","c3"
+"1311","Menodora scabra",15,"species","cross_listed","GICL","perennial","forb","c3"
+"1312","Bouteloua eriopoda",961,"species","most_abundant, manual_soi, cross_listed","GUMO","perennial","graminoid","c4"
+"1313","Bouteloua curtipendula",543,"species","most_abundant, manual_soi, cross_listed","GUMO","perennial","graminoid","c4"
+"1314","Aristida purpurea",448,"species","most_abundant, manual_soi, cross_listed","GUMO","perennial","graminoid","c4"
+"1315","Muhlenbergia setifolia",380,"species","most_abundant, manual_soi, cross_listed","GUMO","perennial","graminoid","c4"
+"1316","Bouteloua hirsuta",340,"species","most_abundant, cross_listed","GUMO","perennial","graminoid","c4"
+"1317","Dasyochloa pulchella",263,"species","most_abundant, cross_listed","GUMO","perennial","graminoid","c4"
+"1318","Bouteloua warnockii",181,"species","most_abundant","GUMO","perennial","graminoid","c4"
+"1319","Bouteloua gracilis",168,"species","most_abundant, cross_listed","GUMO","perennial","graminoid","c4"
+"1320","Enneapogon desvauxii",138,"species","most_abundant, cross_listed","GUMO","perennial","graminoid","c4"
+"1321","Sporobolus cryptandrus",137,"species","most_abundant, cross_listed","GUMO","perennial","graminoid","c4"
+"1322","Tridens muticus",124,"species","most_abundant, cross_listed","GUMO","perennial","graminoid",NA
+"1323","Tiquilia hispidissima",122,"species","most_abundant, cross_listed","GUMO","perennial","forb",NA
+"1324","Panicum hallii",102,"species","most_abundant, cross_listed","GUMO","perennial","graminoid",NA
+"1325","Eragrostis intermedia",100,"species","most_abundant, cross_listed","GUMO","perennial","graminoid","c4"
+"1326","Muhlenbergia dubia",86,"species","most_abundant, cross_listed","GUMO","perennial","graminoid","c4"
+"1327","Chaetopappa ericoides",8,"species","cross_listed","GUMO","perennial","forb","c3"
+"1328","Elymus elymoides",2,"species","cross_listed","GUMO","perennial","graminoid","c3"
+"1329","Poa fendleriana",6,"species","cross_listed","GUMO","perennial","graminoid","c3"
+"1330","Schizachyrium scoparium",1,"species","cross_listed","GUMO","perennial","graminoid",NA
+"1331","Hymenopappus filifolius",1,"species","cross_listed","GUMO","perennial","forb","c3"
+"1332","Mentzelia multiflora",1,"species","cross_listed","GUMO","perennial","forb","c3"
+"1333","Erigeron flagellaris",1,"species","cross_listed","GUMO","perennial","forb",NA
+"1334","Hesperostipa neomexicana",22,"species","cross_listed","GUMO","perennial","graminoid","c3"
+"1335","Evolvulus nuttallianus",3,"species","cross_listed","GUMO","perennial","forb","c3"
+"1336","Muhlenbergia porteri",37,"species","cross_listed","GUMO","perennial","graminoid","c4"
+"1337","Euphorbia fendleri",5,"species","cross_listed","GUMO","perennial","forb","c4"
+"1338","Tetraclea coulteri",4,"species","cross_listed","GUMO","perennial","forb",NA
+"1339","Sporobolus contractus",33,"species","cross_listed","GUMO","perennial","graminoid","c4"
+"1340","Sporobolus airoides",19,"species","cross_listed","GUMO","perennial","graminoid","c4"
+"1341","Heteropogon contortus",2,"species","cross_listed","GUMO","perennial","graminoid",NA
+"1342","Eragrostis lehmanniana",26,"species","cross_listed","GUMO","perennial","graminoid","c4"
+"1343","Digitaria cognata",8,"species","cross_listed","GUMO","perennial","graminoid","c4"
+"1344","Digitaria californica",21,"species","cross_listed","GUMO","perennial","graminoid","c4"
+"1345","Dalea formosa",37,"species","cross_listed","GUMO","perennial","forb",NA
+"1346","Leptochloa dubia",8,"species","cross_listed","GUMO","perennial","graminoid",NA
+"1347","Erioneuron pilosum",17,"species","cross_listed","GUMO","perennial","graminoid",NA
+"1348","Sida abutilifolia",15,"species","cross_listed","GUMO",NA,NA,NA
+"1349","Muhlenbergia emersleyi",26,"species","cross_listed","GUMO","perennial","graminoid","c4"
+"1350","Bothriochloa barbinodis",66,"species","cross_listed","GUMO","perennial","graminoid",NA
+"1351","Muhlenbergia alopecuroides",6,"species","cross_listed","GUMO","perennial","graminoid",NA
+"1352","Aristida divaricata",66,"species","cross_listed","GUMO","perennial","graminoid","c4"
+"1353","Muhlenbergia phleoides",36,"species","cross_listed","GUMO","perennial","graminoid","c4"
+"1354","Artemisia ludoviciana",5,"species","cross_listed","GUMO","perennial","forb","c3"
+"1355","Allionia incarnata",29,"species","cross_listed","GUMO","annual","forb",NA
+"1356","Menodora scabra",15,"species","cross_listed","GUMO","perennial","forb","c3"
+"1357","Bouteloua breviseta",5,"species","cross_listed","GUMO","perennial","graminoid","c4"
+"1358","Sporobolus nealleyi",7,"species","cross_listed","GUMO","perennial","graminoid","c4"
+"1359","Sporobolus flexuosus",55,"species","cross_listed","GUMO","perennial","graminoid","c4"
+"1360","Muhlenbergia torreyi",11,"species","cross_listed","GUMO","perennial","graminoid","c4"
+"1361","Muhlenbergia emersleyi",1534,"species","most_abundant, manual_soi, cross_listed","SAGE","perennial","graminoid","c4"
+"1362","Bouteloua curtipendula",540,"species","most_abundant, manual_soi, cross_listed","SAGE","perennial","graminoid","c4"
+"1363","Eragrostis lehmanniana",353,"species","most_abundant, cross_listed","SAGE","perennial","graminoid","c4"
+"1364","Aristida ternipes",259,"species","most_abundant, cross_listed","SAGE","perennial","graminoid","c4"
+"1365","Muhlenbergia porteri",177,"species","most_abundant, manual_soi, cross_listed","SAGE","perennial","graminoid","c4"
+"1366","Selaginella rupincola",144,"species","most_abundant","SAGE","perennial","forb","c3"
+"1367","Muhlenbergia alopecuroides",134,"species","most_abundant, cross_listed","SAGE","perennial","graminoid",NA
+"1368","Aristida schiedeana",126,"species","most_abundant, cross_listed","SAGE","perennial","graminoid","c4"
+"1369","Heteropogon contortus",120,"species","most_abundant, cross_listed","SAGE","perennial","graminoid",NA
+"1370","Digitaria californica",110,"species","most_abundant, manual_soi, cross_listed","SAGE","perennial","graminoid","c4"
+"1371","Artemisia ludoviciana",96,"species","most_abundant, cross_listed","SAGE","perennial","forb","c3"
+"1372","Bouteloua hirsuta",86,"species","most_abundant, cross_listed","SAGE","perennial","graminoid","c4"
+"1373","Eragrostis intermedia",83,"species","most_abundant, cross_listed","SAGE","perennial","graminoid","c4"
+"1374","Eragrostis curvula",80,"species","most_abundant, cross_listed","SAGE","perennial","graminoid","c4"
+"1375","Bouteloua repens",75,"species","most_abundant, cross_listed","SAGE","perennial","graminoid","c4"
+"1376","Aristida purpurea",50,"species","cross_listed","SAGE","perennial","graminoid","c4"
+"1377","Glandularia bipinnatifida",4,"species","cross_listed","SAGE","annual","forb",NA
+"1378","Erigeron divergens",4,"species","cross_listed","SAGE","perennial","forb","c3"
+"1379","Penstemon barbatus",1,"species","cross_listed","SAGE","perennial","forb",NA
+"1380","Hesperidanthus linearifolius",1,"species","cross_listed","SAGE","perennial","forb",NA
+"1381","Comandra umbellata",1,"species","cross_listed","SAGE","perennial","forb","c3"
+"1382","Bouteloua eriopoda",47,"species","cross_listed","SAGE","perennial","graminoid","c4"
+"1383","Dasyochloa pulchella",1,"species","cross_listed","SAGE","perennial","graminoid","c4"
+"1384","Sporobolus cryptandrus",2,"species","cross_listed","SAGE","perennial","graminoid","c4"
+"1385","Tridens muticus",2,"species","cross_listed","SAGE","perennial","graminoid",NA
+"1386","Dalea formosa",1,"species","cross_listed","SAGE","perennial","forb",NA
+"1387","Leptochloa dubia",30,"species","cross_listed","SAGE","perennial","graminoid",NA
+"1388","Schizachyrium cirratum",46,"species","cross_listed","SAGE","perennial","graminoid","c4"
+"1389","Muhlenbergia longiligula",16,"species","cross_listed","SAGE","perennial","graminoid","c4"
+"1390","Bothriochloa barbinodis",49,"species","cross_listed","SAGE","perennial","graminoid",NA
+"1391","Hilaria belangeri",1,"species","cross_listed","SAGE",NA,"graminoid",NA
+"1392","Heliomeris multiflora",44,"species","cross_listed","SAGE","perennial","forb","c3"
+"1393","Melinis repens",3,"species","cross_listed","SAGE","annual","graminoid",NA
+"1394","Bouteloua chondrosioides",22,"species","cross_listed","SAGE","perennial","graminoid","c4"
+"1395","Acmispon wrightii",5,"species","cross_listed","SAGE",NA,NA,NA
+"1396","Enneapogon desvauxii",17,"species","cross_listed","SAGE","perennial","graminoid","c4"
+"1397","Selaginella arizonica",42,"species","cross_listed","SAGE","perennial","forb","c3"
+"1398","Allionia incarnata",10,"species","cross_listed","SAGE","annual","forb",NA
+"1399","Bromus rubens",67,"species","cross_listed","SAGE","annual","graminoid","c3"
+"1400","Haplophyton cimicidum",1,"species","cross_listed","SAGE",NA,NA,NA
+"1401","Euphorbia melanadenia",16,"species","cross_listed","SAGE","perennial","forb",NA
+"1402","Cheilanthes fendleri",11,"species","cross_listed","SAGE","perennial","forb",NA
+"1403","Selaginella arizonica",220,"species","most_abundant, cross_listed","SAGW","perennial","forb","c3"
+"1404","Muhlenbergia porteri",111,"species","most_abundant, manual_soi, cross_listed","SAGW","perennial","graminoid","c4"
+"1405","Bouteloua repens",83,"species","most_abundant, cross_listed","SAGW","perennial","graminoid","c4"
+"1406","Bouteloua curtipendula",66,"species","most_abundant, manual_soi, cross_listed","SAGW","perennial","graminoid","c4"
+"1407","Artemisia ludoviciana",52,"species","most_abundant, cross_listed","SAGW","perennial","forb","c3"
+"1408","Digitaria californica",46,"species","most_abundant, manual_soi, cross_listed","SAGW","perennial","graminoid","c4"
+"1409","Allionia incarnata",32,"species","most_abundant, cross_listed","SAGW","annual","forb",NA
+"1410","Bouteloua chondrosioides",21,"species","most_abundant, cross_listed","SAGW","perennial","graminoid","c4"
+"1411","Aristida ternipes",20,"species","most_abundant, cross_listed","SAGW","perennial","graminoid","c4"
+"1412","Bromus rubens",20,"species","most_abundant, cross_listed","SAGW","annual","graminoid","c3"
+"1413","Hyptis emoryi",19,"species","most_abundant","SAGW",NA,NA,NA
+"1414","Hilaria belangeri",14,"species","most_abundant, cross_listed","SAGW",NA,"graminoid",NA
+"1415","Menodora scabra",10,"species","most_abundant","SAGW","perennial","forb","c3"
+"1416","Haplophyton cimicidum",9,"species","most_abundant","SAGW",NA,NA,NA
+"1417","Lycium spp.",9,"genus","most_abundant","SAGW",NA,NA,NA
+"1418","Erodium cicutarium",3,"species","cross_listed","SAGW","annual","forb","c3"
+"1419","Aristida purpurea",1,"species","cross_listed","SAGW","perennial","graminoid","c4"
+"1420","Tridens muticus",5,"species","cross_listed","SAGW","perennial","graminoid",NA
+"1421","Heteropogon contortus",6,"species","cross_listed","SAGW","perennial","graminoid",NA
+"1422","Hilaria mutica",1,"species","cross_listed","SAGW","perennial","graminoid",NA
+"1423","Leptochloa dubia",3,"species","cross_listed","SAGW","perennial","graminoid",NA
+"1424","Eragrostis intermedia",1,"species","cross_listed","SAGW","perennial","graminoid","c4"
+"1425","Enneapogon desvauxii",2,"species","cross_listed","SAGW","perennial","graminoid","c4"
+"1426","Bromus rubens",548,"species","most_abundant, cross_listed","TONT","annual","graminoid","c3"
+"1427","Bouteloua curtipendula",500,"species","most_abundant, manual_soi, cross_listed","TONT","perennial","graminoid","c4"
+"1428","Sphaeralcea spp.",110,"genus","most_abundant, cross_listed","TONT","perennial","forb","c3"
+"1429","Pappostipa speciosa",102,"species","most_abundant, manual_soi","TONT","perennial","graminoid","c3"
+"1430","Eragrostis lehmanniana",61,"species","most_abundant, cross_listed","TONT","perennial","graminoid","c4"
+"1431","Artemisia ludoviciana",47,"species","most_abundant, cross_listed","TONT","perennial","forb","c3"
+"1432","Euphorbia melanadenia",46,"species","most_abundant","TONT","perennial","forb",NA
+"1433","Cheilanthes fendleri",30,"species","most_abundant","TONT","perennial","forb",NA
+"1434","Poa fendleriana",24,"species","most_abundant, cross_listed","TONT","perennial","graminoid","c3"
+"1435","Selaginella arizonica",23,"species","most_abundant, cross_listed","TONT","perennial","forb","c3"
+"1436","Tridens muticus",23,"species","most_abundant, cross_listed","TONT","perennial","graminoid",NA
+"1437","Muhlenbergia porteri",20,"species","most_abundant, manual_soi, cross_listed","TONT","perennial","graminoid","c4"
+"1438","Stephanomeria pauciflora",17,"species","most_abundant","TONT","perennial","forb",NA
+"1439","Euphorbia arizonica",9,"species","most_abundant","TONT",NA,NA,NA
+"1440","Agave chrysantha",8,"species","most_abundant","TONT",NA,NA,NA
+"1441","Bromus tectorum",1,"species","cross_listed","TONT","annual","graminoid","c3"
+"1442","Erodium cicutarium",2,"species","cross_listed","TONT","annual","forb","c3"
+"1443","Elymus elymoides",3,"species","cross_listed","TONT","perennial","graminoid","c3"
+"1444","Aristida purpurea",3,"species","cross_listed","TONT","perennial","graminoid","c4"
+"1445","Glandularia bipinnatifida",4,"species","cross_listed","TONT","annual","forb",NA
+"1446","Erigeron divergens",4,"species","cross_listed","TONT","perennial","forb","c3"
+"1447","Heteropogon contortus",1,"species","cross_listed","TONT","perennial","graminoid",NA
+"1448","Hilaria mutica",1,"species","cross_listed","TONT","perennial","graminoid",NA
+"1449","Digitaria californica",2,"species","cross_listed","TONT","perennial","graminoid","c4"
+"1450","Leptochloa dubia",7,"species","cross_listed","TONT","perennial","graminoid",NA
+"1451","Bothriochloa barbinodis",3,"species","cross_listed","TONT","perennial","graminoid",NA
+"1452","Eragrostis curvula",2,"species","cross_listed","TONT","perennial","graminoid","c4"
+"1453","Allionia incarnata",1,"species","cross_listed","TONT","annual","forb",NA
+"1454","Menodora scabra",6,"species","cross_listed","TONT","perennial","forb","c3"
+"1455","Sporobolus airoides",1743,"species","most_abundant, manual_soi, cross_listed","WHSA","perennial","graminoid","c4"
+"1456","Bouteloua breviseta",1054,"species","most_abundant, manual_soi","WHSA","perennial","graminoid","c4"
+"1457","Tiquilia hispidissima",899,"species","most_abundant, cross_listed","WHSA","perennial","forb",NA
+"1458","Bouteloua spp.",859,"genus","most_abundant, cross_listed","WHSA","perennial","graminoid","c4"
+"1459","Sporobolus nealleyi",574,"species","most_abundant","WHSA","perennial","graminoid","c4"
+"1460","Sporobolus flexuosus",105,"species","most_abundant","WHSA","perennial","graminoid","c4"
+"1461","Muhlenbergia torreyi",71,"species","most_abundant","WHSA","perennial","graminoid","c4"
+"1462","Muhlenbergia porteri",55,"species","most_abundant, cross_listed","WHSA","perennial","graminoid","c4"
+"1463","Amsonia tomentosa",51,"species","most_abundant","WHSA","perennial","forb","c3"
+"1464","Allionia incarnata",47,"species","most_abundant, cross_listed","WHSA","annual","forb",NA
+"1465","Bouteloua barbata",47,"species","most_abundant, cross_listed","WHSA","annual","graminoid","c4"
+"1466","Enneapogon desvauxii",44,"species","most_abundant, cross_listed","WHSA","perennial","graminoid","c4"
+"1467","Acleisanthes lanceolata",33,"species","most_abundant","WHSA",NA,NA,NA
+"1468","Sporobolus contractus",33,"species","most_abundant, cross_listed","WHSA","perennial","graminoid","c4"
+"1469","Schizachyrium scoparium",32,"species","most_abundant, cross_listed","WHSA","perennial","graminoid",NA
+"1470","Achnatherum hymenoides",4,"species","cross_listed","WHSA","perennial","graminoid","c3"
+"1471","Oenothera pallida",2,"species","cross_listed","WHSA","perennial","forb","c3"
+"1472","Mentzelia multiflora",3,"species","cross_listed","WHSA","perennial","forb","c3"
+"1473","Dasyochloa pulchella",7,"species","cross_listed","WHSA","perennial","graminoid","c4"
+"1474","Sporobolus cryptandrus",7,"species","cross_listed","WHSA","perennial","graminoid","c4"
+"1475","Muhlenbergia pungens",13,"species","cross_listed","WHSA","perennial","graminoid","c4"
+"1476","Pascopyrum smithii",8896,"species","most_abundant, manual_soi, cross_listed","LIBI","perennial","graminoid","c3"
+"1477","Bromus arvensis",8063,"species","most_abundant","LIBI","annual","graminoid",NA
+"1478","Poa pratensis",5618,"species","most_abundant, cross_listed","LIBI","perennial","graminoid","c3"
+"1479","Pseudoroegneria spicata",5199,"species","most_abundant, manual_soi, cross_listed","LIBI","perennial","graminoid","c3"
+"1480","Bromus tectorum",3198,"species","most_abundant, cross_listed","LIBI","annual","graminoid","c3"
+"1481","Tragopogon dubius",2116,"species","most_abundant","LIBI","biennial","forb","c3"
+"1482","Melilotus officinalis",1768,"species","most_abundant","LIBI","annual","forb",NA
+"1483","Alyssum alyssoides",1510,"species","most_abundant","LIBI","annual","forb",NA
+"1484","Bouteloua curtipendula",1170,"species","most_abundant, manual_soi, cross_listed","LIBI","perennial","graminoid","c4"
+"1485","Achillea millefolium",882,"species","most_abundant, cross_listed","LIBI","perennial","forb",NA
+"1486","Vicia americana",770,"species","most_abundant, cross_listed","LIBI","perennial","forb",NA
+"1487","Nassella viridula",761,"species","most_abundant","LIBI","perennial","graminoid",NA
+"1488","Koeleria macrantha",571,"species","most_abundant, cross_listed","LIBI","perennial","graminoid","c3"
+"1489","Poa secunda",514,"species","most_abundant, cross_listed","LIBI","perennial","graminoid","c3"
+"1490","Phlox hoodii",484,"species","most_abundant, cross_listed","LIBI","perennial","forb",NA
+"1491","Descurainia pinnata",1,"species","cross_listed","LIBI","annual","forb","c3"
+"1492","Aristida purpurea",12,"species","cross_listed","LIBI","perennial","graminoid","c4"
+"1493","Taraxacum officinale",255,"species","cross_listed","LIBI","perennial","forb","c3"
+"1494","Campanula rotundifolia",3,"species","cross_listed","LIBI","perennial","forb",NA
+"1495","Bouteloua gracilis",338,"species","cross_listed","LIBI","perennial","graminoid","c4"
+"1496","Artemisia campestris",3,"species","cross_listed","LIBI","perennial","forb",NA
+"1497","Plantago patagonica",33,"species","cross_listed","LIBI","annual","forb","c3"
+"1498","Hesperostipa comata",410,"species","cross_listed","LIBI","perennial","graminoid","c3"
+"1499","Heterotheca villosa",18,"species","cross_listed","LIBI","perennial","forb",NA
+"1500","Antennaria parvifolia",3,"species","cross_listed","LIBI","perennial","forb",NA
+"1501","Carex",16,"species","cross_listed","LIBI",NA,NA,NA
+"1502","Sporobolus airoides",2,"species","cross_listed","LIBI","perennial","graminoid","c4"
+"1503","Lupinus argenteus",25,"species","cross_listed","LIBI","perennial","forb",NA
+"1504","Sphaeralcea coccinea",160,"species","cross_listed","LIBI","perennial","forb",NA
+"1505","Artemisia ludoviciana",356,"species","cross_listed","LIBI","perennial","forb","c3"

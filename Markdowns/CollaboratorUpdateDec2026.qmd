@@ -103,7 +103,7 @@ For this project, we want to extend detection error models that Kiona developed 
 
 - This fall, Ana developed a manuscript outline exploring how detection error varies 1. across these datasets (SCPN/GCMRC), 2. across years, with increasing quadrat size (SCPN), and with increasing number of observers (GCMRC), and 3. when examining species- versus genus-level detection error
 
-#### Next steps 
+#### Next steps
 
 - Ana intends to wrap up analyses for this project by January and start writing the manuscript for submission (spring 2027)
 
@@ -166,6 +166,15 @@ knitr::include_graphics(here('Pictures',
                              'spei_studies.png'))
 ```
 
+```{r}
+#| echo: FALSE
+#| fig.cap: "Figure 8: SPEI timescales and directions of effects across a sample set of species. More species respond at longer (12-24 month) timescales to drought. More effects correspond to higher presence with wetter previous conditions; dry conditions over the past 2 years meant greater presence of some plants."
+
+knitr::include_graphics(here('Pictures',
+                             'fall26_collabupdate',
+                             'speieffect_direction.png'))
+```
+
 # Bonus - species selection workflow {#workflow}
 
 Prompted by needs for the random forest analysis, Eva has produced a reproducible and flexible workflow to choose species to analyze from each network.
@@ -186,7 +195,7 @@ Prompted by needs for the random forest analysis, Eva has produced a reproducibl
 
 data <- read_csv(here('Pictures',
                       'fall26_collabupdate',
-                      'ncpn_scpn_finallist.csv')) %>%
+                      'allnetworks_finallist.csv')) %>%
   dplyr::select(-`...1`) %>%
   mutate(across(is.character, as.factor))
 

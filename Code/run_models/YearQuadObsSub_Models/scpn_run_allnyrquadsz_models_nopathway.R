@@ -249,16 +249,16 @@ jags_run_fun <- function(list_element){
                           model.file = model_file,
                           n.chains = 3,
                           #n.iter = 1,
-                          n.iter = 1500,
-                          #n.burnin = 5000,
-                          #n.thin = 10,
+                          n.iter = 60000,
+                          n.burnin = 5000,
+                          n.thin = 10,
                           parallel = T)
   
   rhat <- det_mod$Rhat
-  
+
   rhat2 <- unlist(rhat)
-  
-  if(all(rhat2 <= 1.1)){
+
+  if(all(rhat2 <= 1.1, na.rm = T)){
     print(paste0("Model ", list_element, " converged"))
   } else {
     print(paste0("Model ", list_element, " has not converged"))
@@ -268,21 +268,18 @@ jags_run_fun <- function(list_element){
   
   
 }
-start <- Sys.time()
-testrun <- jags_run_fun(30)
-end <- Sys.time()
-end-start
+
 element_vect <- 1:30
 start <- Sys.time()
-#converged elements:  2,3 ,4, 7,10,13,14,16,17, 19, 20, 22, 23,24,25
-## 26, 27, 28,38
-#non-converged elements: 1,5,6,8,9,11,12,15,18,21,29
+#converged elements: 1,2 ,3,4, 5, 8, 10, 11, 12
+#non-converged elements: 6, 7, 9, 13, 14,15 ,16, 17,18,19, 20,21,22,23,24, 25,26
+##27,28
 mod_list <- lapply(element_vect, jags_run_fun)
 end <- Sys.time()
 end-start
 
 #not converged
-vect_2 <- c(1,5,6,8,9,11,12,15,18,21,29)
+vect_2 <- c()
 
 jags_run_fun2 <- function(list_element){
   
@@ -306,7 +303,7 @@ jags_run_fun2 <- function(list_element){
   
   rhat2 <- unlist(rhat)
   
-  if(all(rhat2 <= 1.1)){
+  if(all(rhat2 <= 1.1, na.rm = T)){
     print(paste0("Model ", list_element, " converged"))
   } else {
     print(paste0("Model ", list_element, " has not converged"))
@@ -320,8 +317,8 @@ jags_run_fun2 <- function(list_element){
 
 
 start <- Sys.time()
-#converged elements: 1, 5, 8, 15, 18, 21
-#not-converged elements: 6, 9, 11,  12
+#converged elements:
+#not-converged elements: 
 mod_list2 <- lapply(vect_2, jags_run_fun2)
 end <- Sys.time()
 end-start
@@ -360,11 +357,11 @@ jags_run_fun3 <- function(list_element){
 }
 
 #has not converged still
-vect3 <- c(6, 9, 11,  12)
+vect3 <- c()
 
 start <- Sys.time()
-#converged: 9, 11
-#not converged: 6, 12
+#converged:
+#not converged: 
 mod_list3 <- lapply(vect3, jags_run_fun3)
 end <- Sys.time()
 end-start
@@ -401,15 +398,15 @@ jags_run_fun4 <- function(list_element){
   
 }
 
-vect4 <- c(6, 12)
+vect4 <- c()
 start <- Sys.time()
-#converged: 12
-#not converged: 6
+#converged: 
+#not converged: 
 mod_list4 <- lapply(vect4, jags_run_fun4)
 end <- Sys.time()
 end-start
 
-vect5 <- c(6)
+vect5 <- c()
 start <- Sys.time()
 #converged: 
 #not converged: 
@@ -428,30 +425,29 @@ end-start
 #converged elements: 
 #mod_list <- lapply(element_vect, jags_run_fun)
 names(mod_list) <- element_vect
-keep1 <- c(2,3 ,4, 7,10,13,14,16,17, 19, 20, 22, 23,24,25,
-           26, 27, 28,30)
+keep1 <- c()
 mod_listsub <- mod_list[names(mod_list) %in% keep1]
 
 # vect_2 <- c()
 #converged elements: 
 #mod_list2 <- lapply(vect_2, jags_update_fun)
 names(mod_list2) <- vect_2
-keep2 <- c(1, 5, 8, 15, 18, 21, 29)
+keep2 <- c()
 mod_list2sub <- mod_list2[names(mod_list2) %in% keep2]
 
 # vect3 <- c()
 #converged: 
 #mod_list3 <- lapply(vect3, jags_run_fun)
 names(mod_list3) <- vect3
-keep3 <- c(9, 11)
+keep3 <- c()
 mod_list3sub <- mod_list3[names(mod_list3) %in% keep3]
 
 names(mod_list4) <- vect4
-keep4 <- c(12)
+keep4 <- c()
 mod_list4sub <- mod_list4[names(mod_list4) %in% keep4]
 
 names(mod_list5) <- vect5
-keep5 <- c(6)
+keep5 <- c()
 mod_list5sub <- mod_list5[names(mod_list5) %in% keep5]
 
 # names(mod_list6) <- vect6
